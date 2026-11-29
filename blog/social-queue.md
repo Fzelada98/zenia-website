@@ -11941,3 +11941,18 @@ Full comparison (Gesden, Clinic Cloud, Dentalink, Pabau, Zenia) and the 4-5 week
 #HealthTech #WhatsAppBusinessAPI #PlatformEngineering #AIEngineering
 
 ---
+## 2026-11-29 - Dental CRM for Seville clinics: a WhatsApp agent layer on top of existing practice software
+
+Architecture note for a Seville dental practice: the clinical system (Clinic Cloud, Tuuth, Gesden) stays the system of record for the odontogram and invoicing; a CRM plus AI agent sits on top as the system of record for lead, source attribution and conversation.
+
+Ingest: WhatsApp Business API webhooks acknowledge with a 200 and push to a queue, so the model call never blocks delivery. The agent is a state machine around an LLM with explicit tool schemas for availability lookup, booking write-back and handoff. Urgency keywords (acute pain, swelling, trauma) bypass the model and route to a human with the full thread attached.
+
+Integration constraint: practice software varies widely in API coverage. Where there is no stable API we run a bridge with nightly reconciliation and treat WhatsApp as the source of truth during the day. Messaging cost is per template message, so cost control lives in the template catalogue, not the runtime.
+
+Public figures worth anchoring on: Klinikare (via Vozpópuli) puts missed-appointment cost at 2,500-7,500 EUR/month per private clinic; a Comillas thesis on ~107,000 Spanish appointments estimates a median of about 1,300 EUR/month recovered with optimized reminders.
+
+Full comparison and rollout plan: https://zeniapartners.com/blog/mejor-crm-para-clinicas-dentales-en-sevilla.html
+
+#HealthTech #WhatsAppBusinessAPI #PlatformEngineering #AIEngineering
+
+---

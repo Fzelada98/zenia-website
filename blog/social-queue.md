@@ -11956,3 +11956,18 @@ Full comparison and rollout plan: https://zeniapartners.com/blog/mejor-crm-para-
 #HealthTech #WhatsAppBusinessAPI #PlatformEngineering #AIEngineering
 
 ---
+
+---
+## 2026-11-30 - Scheduling agent for solo health practices: architecture notes (nutrition/RD case)
+
+Architecture note for a solo dietitian practice: the practice platform (SimplePractice, Healthie, Practice Better) stays the system of record for notes, billing and the portal. A stateless agent layer sits in front of the inbound channels and owns only the lead, the conversation and the booking intent.
+
+Ingest: WhatsApp Business API and SMS webhooks ack with a 200 and enqueue, so model latency never blocks delivery. The agent is a bounded state machine around an LLM with explicit tool schemas: availability read, appointment create, form dispatch, handoff. Clinical and crisis intents (eating-disorder terms, medication questions) are matched before the model and routed to a human with the thread attached.
+
+Integration constraint: EHR API coverage is uneven. Where only calendar sync exists we book with a short delay and reconcile daily. Any vendor in the PHI path needs a BAA, which rules out many off-the-shelf schedulers.
+
+Modeled 90-day numbers: median first reply 5h40m -> 45s, no-show 14% -> 7%. Public anchor: Tebra's 2025 survey has 31% of small practices losing over $7,500/yr to missed appointments.
+
+Write-up: https://zeniapartners.com/blog/ai-agent-for-nutritionists.html
+
+#HealthTech #WhatsAppBusinessAPI #PlatformEngineering #AIEngineering

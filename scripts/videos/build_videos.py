@@ -37,9 +37,16 @@ N = {
     'gimnasios': dict(tu='vuestro centro', un='un gimnasio', cerrada='cuando no hay nadie en recepción', seg=33, enlace='/es/'),
     'estudios': dict(tu='vuestro estudio', un='un estudio', cerrada='cuando el estudio está cerrado', seg=33, enlace='/es/'),
     'coches': dict(tu='vuestra exposición', un='una compraventa', cerrada='cuando la exposición está cerrada', seg=33, enlace='/es/'),
+    # 1-dic-2026: nichos hermanos de coches (misma venta por WhatsApp, mismo tipo de dueño)
+    'motos': dict(tu='vuestra tienda', un='una tienda de motos', cerrada='cuando la tienda está cerrada', seg=33, enlace='/es/'),
+    'autocaravanas': dict(tu='vuestra exposición', un='un concesionario de autocaravanas', cerrada='cuando la exposición está cerrada', seg=33, enlace='/es/'),
+    'campers': dict(tu='vuestra empresa', un='una empresa de alquiler de campers', cerrada='fuera del horario de oficina', seg=33, enlace='/es/'),
 }
 NOCHE = {'clinicas': '21:45', 'talleres': '21:00', 'autoescuelas': '23:00', 'inmobiliarias': '22:30', 'veterinarias': '22:00',   # hora del mensaje en el vídeo B
-         'academias': '22:30', 'estetica': '22:15', 'laser': '22:15', 'gimnasios': '22:45', 'estudios': '22:20', 'coches': '22:40'}
+         'academias': '22:30', 'estetica': '22:15', 'laser': '22:15', 'gimnasios': '22:45', 'estudios': '22:20', 'coches': '22:40',
+         'motos': '22:40', 'autocaravanas': '22:30', 'campers': '22:30'}
+# 1-dic-2026: la demo ya es un agente en vivo (desde el 26-nov); la página lo dice. A quién atiende el agente, por nicho.
+QUIEN = {'autoescuelas': 'un alumno', 'academias': 'un alumno', 'estudios': 'un alumno', 'estetica': 'una clienta', 'laser': 'una clienta', 'gimnasios': 'alguien que quiere apuntarse'}
 CF = '<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "eceeed460f6d465bba3b970417d5f6b0"}\'></script>'
 MARK = ('<svg viewBox="0 0 140 140" aria-hidden="true"><defs><linearGradient id="zb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/>'
         '<stop offset="1" stop-color="#3B82F6"/></linearGradient><linearGradient id="zv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/>'
@@ -174,7 +181,7 @@ def pagina_gratis(p, n, datos, noche, seg, med, og):
     mail = ('mailto:fabrizzio.zelada@zeniapartners.com?subject=' + urllib.parse.quote(f'Demo gratis para {nombre}')
             + '&body=' + urllib.parse.quote(f'Hola, Fabrizzio:\n\nHe visto el vídeo. Quiero la demo gratis con {nombre}.\n\n'))
     cta = (f'''<p class="q">Pruébalo gratis con {e(nombre)}</p>
-      <p class="s">En 48 horas, con el equipo te preparamos una demo con la información de la web de {e(nombre)}, para que la pruebes en el móvil. Gratis y sin compromiso.</p>
+      <p class="s">En 48 horas, con el equipo te preparamos un agente de IA de verdad con la información de la web de {e(nombre)}, para que le escribas desde el móvil lo que te preguntaría {QUIEN.get(p['nicho'], 'un cliente')}. Gratis y sin compromiso.</p>
       <div class="btns"><a class="btn wa" href="{e(wa)}" target="_blank" rel="noopener">{WA_ICO}Quiero mi demo gratis</a><a class="btn ghost" href="{e(mail)}">Pedirla por correo</a></div>''')
     return f'''<!DOCTYPE html>
 <html lang="es">

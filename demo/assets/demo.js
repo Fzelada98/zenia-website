@@ -118,7 +118,7 @@
     enviarBtn.onclick = mandar;
     campo.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); mandar(); } });
     var pista = document.querySelector('.hint span:last-child');
-    if (pista) pista.innerHTML = '<b>Pruébalo:</b> escribe lo que preguntaría un alumno, lo que quieras, o toca una sugerencia. Contesta un agente de IA de verdad.';
+    if (pista) pista.innerHTML = '<b>Pruébalo:</b> escribe lo que preguntaría un ' + ({clinica:'paciente', taller:'cliente', estetica:'cliente', gimnasio:'socio', coches:'comprador'}[D.vertical] || 'alumno') + ', lo que quieras, o toca una sugerencia. Contesta un agente de IA de verdad.';
     var aviso = body.querySelectorAll('.chat-day'); if (aviso.length) aviso[aviso.length - 1].textContent = 'Escribe abajo o toca una sugerencia';
   }
 

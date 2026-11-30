@@ -11971,3 +11971,19 @@ Modeled 90-day numbers: median first reply 5h40m -> 45s, no-show 14% -> 7%. Publ
 Write-up: https://zeniapartners.com/blog/ai-agent-for-nutritionists.html
 
 #HealthTech #WhatsAppBusinessAPI #PlatformEngineering #AIEngineering
+
+## 2026-11-30 - Chatbot WhatsApp en Valencia
+
+Most "WhatsApp bots" fail at the same layer: they are a decision tree in front of a template sender, with no read access to the calendar or CRM.
+
+The architecture we build instead: WhatsApp Business Platform (official Cloud API) via a BSP, a webhook receiving inbound messages, an LLM agent grounded on a per-client knowledge base, and tool calls into the booking system and CRM so availability is read live rather than guessed.
+
+Two constraints drive the design. Cost: Meta has billed per delivered message since July 2025, so utility templates (about EUR 0.008 to 0.017 in Spain) and service replies have to be budgeted separately from the agent. Reliability: every conversation has an explicit escalation path to a human with a summarized context, and unofficial APIs are excluded because a banned number is an outage.
+
+Target first-response time is under one minute, 24/7.
+
+Pricing and architecture breakdown: https://zeniapartners.com/blog/chatbot-whatsapp-en-valencia.html
+
+#WhatsAppBusinessAPI #AIAgents #Integration #B2B
+
+---

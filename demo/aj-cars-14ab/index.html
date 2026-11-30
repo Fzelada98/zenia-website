@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Demo para AJ Cars · Zenia Partners</title>
+<meta name="description" content="Demo privada: así contestaría el WhatsApp de AJ Cars un agente de IA.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/assets/demo.css?v=1">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eceeed460f6d465bba3b970417d5f6b0"}'></script>
+</head>
+<body>
+<header class="wrap top"><a class="wordmark" href="https://zeniapartners.com/es/">ZENIA</a><small>Demo privada<span class="largo"> para AJ Cars</span></small></header>
+<main>
+<section class="wrap hero">
+  <p class="eyebrow">Preparada para AJ Cars</p>
+  <h1>Así contestaría el WhatsApp de <em>AJ Cars</em></h1>
+  <p class="lead">Un agente de IA que responde en segundos a quien pregunta por un coche, también de noche y en fin de semana, con la información de tu web, y concierta la visita.</p>
+  <p class="hint"><span class="dot"></span><span><b>Pruébalo:</b> toca una pregunta debajo del chat, como haría un comprador desde el móvil.</span></p>
+</section>
+<div class="wrap scene">
+  <div class="crm" aria-label="CRM a medida de AJ Cars">
+    <div class="crm-top"><span class="crm-brand">AJ Cars <span>· CRM a medida</span></span><span class="crm-live">En directo</span></div>
+    <div class="crm-kpis">
+      <div class="crm-kpi"><small>Respondidas por el agente</small><strong id="kOk">0</strong></div>
+      <div class="crm-kpi"><small>Citas reservadas</small><strong id="kCita">0</strong></div>
+      <div class="crm-kpi"><small>Pasadas a tu equipo</small><strong id="kEsc">0</strong></div>
+    </div>
+    <div class="crm-section">
+      <p class="crm-title"><b>Conversaciones de esta visita</b><em>ajcarspamplona.com</em></p>
+      <table class="crm-table"><thead><tr><th>Hora</th><th>Motivo</th><th class="opt">Detalle</th><th>Estado</th></tr></thead>
+      <tbody id="crmRows"><tr class="crm-empty"><td colspan="4">Aún no hay conversaciones: toca una pregunta en el WhatsApp.</td></tr></tbody></table>
+    </div>
+    <div class="crm-card" id="crmCard" hidden>
+      <div><small>Contacto</small>Laura Gómez (ejemplo)</div>
+      <div><small>Origen</small>WhatsApp · atendido por el agente</div>
+      <div><small>Servicio</small><span data-k="servicio"></span></div>
+      <div><small>Sede</small><span data-k="sede"></span></div>
+      <div><small>Cuándo</small><span data-k="cuando"></span></div>
+      <div><small>Recordatorio</small>El día antes, por WhatsApp</div>
+    </div>
+  </div>
+  <div class="phone" style="--brand:#2563EB">
+    <div class="phone-status" aria-hidden="true"><span id="phoneTime">9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
+    <div class="chat">
+      <div class="chat-head"><span class="chat-avatar" aria-hidden="true">A</span><div class="chat-who"><strong>AJ Cars</strong><span class="chat-status" id="chatStatus">en línea</span></div></div>
+      <div class="chat-body" id="chatBody" aria-live="polite">
+        <div class="chat-day">Hoy</div>
+        <div class="chat-lock">Los mensajes están cifrados de extremo a extremo.</div>
+        <div class="chat-day">Toca una pregunta de abajo para empezar</div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+      <div class="chat-input" aria-hidden="true"><span>Mensaje</span><i></i></div>
+    </div>
+    <noscript><p style="color:#fff;padding:12px">Activa JavaScript para probar la demo.</p></noscript>
+  </div>
+</div>
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Qué cambia</p>
+  <h2>Lo que cambia en <em>AJ Cars</em></h2>
+  <div class="grid3">
+    <div class="glass"><h3>Hoy</h3><p>Abren de lunes a viernes de 9:30 a 19:30 y el sábado solo de 10:00 a 13:00. Quien mira un coche el sábado por la tarde, el domingo o a las once de la noche, o quien compra desde otra provincia, escribe por WhatsApp y espera hasta el día siguiente. Mientras tanto, sigue mirando el mismo modelo en otras compraventas.</p></div>
+    <div class="glass"><h3>Con el agente</h3><p>Contesta en segundos a cualquier hora y reserva sin que nadie tenga que coger el teléfono.</p></div>
+    <div class="glass"><h3>Tu equipo</h3><p>Ve cada conversación en el CRM, con su sede y su motivo, y solo entra en lo que necesita una persona.</p></div>
+  </div>
+  
+</div></section>
+<section class="band cta"><div class="wrap">
+  <h2>¿Lo vemos con <em>tus preguntas</em>?</h2>
+  <p class="lead">Dime a qué hora te viene bien a partir de las 19:00 y te llamo yo: en 30 minutos te enseño cómo quedaría conectado a tu agenda y a tu WhatsApp, con las preguntas que de verdad les hacen tus compradores. Sin compromiso.</p>
+  <div class="btns"><a class="btn btn-primary" href="https://wa.me/34677612799?text=Hola%20Fabrizzio%2C%20he%20visto%20la%20demo%20de%20AJ%20Cars%20y%20me%20gustar%C3%ADa%20verlo%20con%20m%C3%A1s%20calma." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-ghost" href="mailto:fabrizzio.zelada@zeniapartners.com?subject=Demo%20de%20AJ%20Cars">Responder por correo</a></div>
+  <p class="note">Demo preparada por Zenia Partners con la información pública de ajcarspamplona.com, consultada en noviembre de 2026. No está conectada a la agenda de AJ Cars: los huecos y el nombre del comprador son de ejemplo. En el agente real, lo que no sabe lo pasa a una persona de tu equipo.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Zenia Partners · Madrid</span><a href="https://zeniapartners.com/es/">zeniapartners.com</a></div></footer>
+<script type="application/json" id="demo-data">{"nombre": "AJ Cars", "vertical": "coches", "conversacion": [{"pregunta": "Hola, ¿sigue disponible el Audi S3 Sportback?", "respuesta": "¡Hola! Sí, lo tenemos: Audi A3 S3 Sportback TFSI 228kW quattro S tronic de 2023, gasolina, automático, 310 CV y 36.000 km. Sale a 41.900 € al contado, IVA incluido. ¿Te gustaría venir a verlo?", "tipo": "precio"}, {"pregunta": "Busco un SUV automático por menos de 25.000 €", "respuesta": "Tenemos bastantes. Por ejemplo: SEAT Arona FR Special Edition DSG de 2025 con 14.000 km (19.500 €), Volkswagen T-Roc Life 1.0 TSI de 2023 con 10.000 km (21.900 €), BMW X1 sDrive18d de 2021 con 72.000 km (22.900 €) y Volkswagen Taigo R-Line 1.5 TSI DSG de 2023 con 45.000 km (23.900 €). Son precios al contado. ¿Lo prefieres gasolina o diésel, y cuántos kilómetros te encajan?", "tipo": "precio"}, {"pregunta": "¿Lo puedo financiar? ¿Cuánto me quedaría al mes?", "respuesta": "Sí, financiamos hasta el 100 % y a tu medida. La cuota depende de la entrada y del plazo, así que te la calcula un compañero del equipo con tu caso. ¿Para qué coche sería y a qué hora te va bien que te llamemos?", "tipo": "derivar"}, {"pregunta": "¿Me cogéis mi coche como parte de pago? ¿Cuánto me daríais?", "respuesta": "Sí, aceptamos tu coche como parte de pago. La valoración es sin compromiso y se cierra viéndolo aquí, mirando año, kilómetros, estado y mantenimiento, así que no te doy una cifra a ciegas. Pásame marca, modelo, año y kilómetros y se lo dejo al equipo para que te diga algo.", "tipo": "info"}, {"pregunta": "¿Qué garantía llevan los coches?", "respuesta": "Todos llevan como mínimo 12 meses de garantía, y se puede ampliar hasta 3 años. Varios tienen además garantía oficial de marca en vigor. La de cada coche te la confirmamos por escrito. ¿Cuál te interesa?", "tipo": "info"}, {"pregunta": "Estoy en Madrid, ¿me lo podéis enviar?", "respuesta": "Sí, enviamos a toda España. El coste y el plazo del transporte te los concreta el equipo según dónde estés. ¿Qué coche te interesa?", "tipo": "info"}, {"pregunta": "¿Cómo lo reservo? ¿La transferencia va aparte?", "respuesta": "Lo puedes reservar con 500 € desde el botón «Reservar» de la ficha del coche en la web, o si prefieres te llama un compañero y lo dejáis hecho. El cambio de nombre te lo tramitamos nosotros; en los anuncios figuran 150 € de gastos de transferencia. ¿Qué coche quieres apartar?", "tipo": "info"}, {"pregunta": "¿Abrís los sábados?", "respuesta": "Sí, el sábado de 10:00 a 13:00, y de lunes a viernes de 9:30 a 19:30. Estamos en el Polígono Talluntxe II, Calle B, Nave 55, en Noáin. Por aquí te contesto a cualquier hora. ¿Te dejo ya la visita apuntada?", "tipo": "horario"}], "cita_demo": {"pregunta": "Quiero ver el Skoda Karoq 4x4 y probarlo", "servicio": "visita y prueba del Skoda Karoq 2.0 TDI DSG 4X4 Sportline", "sede": "AJ Cars (Polígono Talluntxe II, Calle B, Nave 55, Noáin)", "respuesta_intro": "¡Genial! Te dejo el Karoq preparado para que lo veas sin esperas. Tengo estos huecos:", "chip": "Quiero verlo", "horas": ["10:00", "11:00", "12:00"], "dias": [1, 2, 3, 4, 5, 6]}, "ia": true}</script>
+<script src="/demo/assets/demo.js?v=3"></script>
+</body>
+</html>

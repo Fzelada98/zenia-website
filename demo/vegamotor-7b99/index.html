@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Demo para Vegamotor · Zenia Partners</title>
+<meta name="description" content="Demo privada: así contestaría el WhatsApp de Vegamotor un agente de IA.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/assets/demo.css?v=1">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eceeed460f6d465bba3b970417d5f6b0"}'></script>
+</head>
+<body>
+<header class="wrap top"><a class="wordmark" href="https://zeniapartners.com/es/">ZENIA</a><small>Demo privada<span class="largo"> para Vegamotor</span></small></header>
+<main>
+<section class="wrap hero">
+  <p class="eyebrow">Preparada para Vegamotor</p>
+  <h1>Así contestaría el WhatsApp de <em>Vegamotor</em></h1>
+  <p class="lead">Un agente de IA que responde en segundos a quien pregunta por un coche, también de noche y en fin de semana, con la información de tu web, y concierta la visita.</p>
+  <p class="hint"><span class="dot"></span><span><b>Pruébalo:</b> toca una pregunta debajo del chat, como haría un comprador desde el móvil.</span></p>
+</section>
+<div class="wrap scene">
+  <div class="crm" aria-label="CRM a medida de Vegamotor">
+    <div class="crm-top"><span class="crm-brand">Vegamotor <span>· CRM a medida</span></span><span class="crm-live">En directo</span></div>
+    <div class="crm-kpis">
+      <div class="crm-kpi"><small>Respondidas por el agente</small><strong id="kOk">0</strong></div>
+      <div class="crm-kpi"><small>Citas reservadas</small><strong id="kCita">0</strong></div>
+      <div class="crm-kpi"><small>Pasadas a tu equipo</small><strong id="kEsc">0</strong></div>
+    </div>
+    <div class="crm-section">
+      <p class="crm-title"><b>Conversaciones de esta visita</b><em>vegamotor.es</em></p>
+      <table class="crm-table"><thead><tr><th>Hora</th><th>Motivo</th><th class="opt">Detalle</th><th>Estado</th></tr></thead>
+      <tbody id="crmRows"><tr class="crm-empty"><td colspan="4">Aún no hay conversaciones: toca una pregunta en el WhatsApp.</td></tr></tbody></table>
+    </div>
+    <div class="crm-card" id="crmCard" hidden>
+      <div><small>Contacto</small>Laura Gómez (ejemplo)</div>
+      <div><small>Origen</small>WhatsApp · atendido por el agente</div>
+      <div><small>Servicio</small><span data-k="servicio"></span></div>
+      <div><small>Sede</small><span data-k="sede"></span></div>
+      <div><small>Cuándo</small><span data-k="cuando"></span></div>
+      <div><small>Recordatorio</small>El día antes, por WhatsApp</div>
+    </div>
+  </div>
+  <div class="phone" style="--brand:#2563EB">
+    <div class="phone-status" aria-hidden="true"><span id="phoneTime">9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
+    <div class="chat">
+      <div class="chat-head"><span class="chat-avatar" aria-hidden="true">V</span><div class="chat-who"><strong>Vegamotor</strong><span class="chat-status" id="chatStatus">en línea</span></div></div>
+      <div class="chat-body" id="chatBody" aria-live="polite">
+        <div class="chat-day">Hoy</div>
+        <div class="chat-lock">Los mensajes están cifrados de extremo a extremo.</div>
+        <div class="chat-day">Toca una pregunta de abajo para empezar</div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+      <div class="chat-input" aria-hidden="true"><span>Mensaje</span><i></i></div>
+    </div>
+    <noscript><p style="color:#fff;padding:12px">Activa JavaScript para probar la demo.</p></noscript>
+  </div>
+</div>
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Qué cambia</p>
+  <h2>Lo que cambia en <em>Vegamotor</em></h2>
+  <div class="grid3">
+    <div class="glass"><h3>Hoy</h3><p>Abren de lunes a viernes, de 9:00 a 13:00 y de 16:00 a 20:00, y cierran el fin de semana. Quien mira un coche el sábado, a la hora de comer o a las diez de la noche, o quien escribe desde otra isla o desde la península, manda su WhatsApp y se queda esperando hasta la mañana o hasta el lunes. Mientras tanto, sigue mirando el mismo coche en otros concesionarios.</p></div>
+    <div class="glass"><h3>Con el agente</h3><p>Contesta en segundos a cualquier hora y reserva sin que nadie tenga que coger el teléfono.</p></div>
+    <div class="glass"><h3>Tu equipo</h3><p>Ve cada conversación en el CRM, con su sede y su motivo, y solo entra en lo que necesita una persona.</p></div>
+  </div>
+  
+</div></section>
+<section class="band cta"><div class="wrap">
+  <h2>¿Lo vemos con <em>tus preguntas</em>?</h2>
+  <p class="lead">Dime a qué hora te viene bien a partir de las 19:00 y te llamo yo: en 30 minutos te enseño cómo quedaría conectado a tu agenda y a tu WhatsApp, con las preguntas que de verdad les hacen tus compradores. Sin compromiso.</p>
+  <div class="btns"><a class="btn btn-primary" href="https://wa.me/34677612799?text=Hola%20Fabrizzio%2C%20he%20visto%20la%20demo%20de%20Vegamotor%20y%20me%20gustar%C3%ADa%20verlo%20con%20m%C3%A1s%20calma." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-ghost" href="mailto:fabrizzio.zelada@zeniapartners.com?subject=Demo%20de%20Vegamotor">Responder por correo</a></div>
+  <p class="note">Demo preparada por Zenia Partners con la información pública de vegamotor.es, consultada en noviembre de 2026. No está conectada a la agenda de Vegamotor: los huecos y el nombre del comprador son de ejemplo. En el agente real, lo que no sabe lo pasa a una persona de tu equipo.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Zenia Partners · Madrid</span><a href="https://zeniapartners.com/es/">zeniapartners.com</a></div></footer>
+<script type="application/json" id="demo-data">{"nombre": "Vegamotor", "vertical": "coches", "conversacion": [{"pregunta": "Hola, ¿sigue disponible el Toyota C-HR?", "respuesta": "¡Hola! Sí, lo tenemos: Toyota C-HR Advanced de 2024, híbrido, automático y con 49.000 km. Sale a 26.990 €, y es el mismo precio si pagas al contado o si lo financias. Lleva 1 año de garantía y el cambio de titularidad incluidos. ¿Te gustaría venir a verlo?", "tipo": "precio"}, {"pregunta": "Busco un automático por menos de 30.000 €", "respuesta": "Ahora mismo tenemos cinco: Mercedes CLS 350 CGI AMG de 2008 (19.990 €), Infiniti Q60 de 2017 (23.990 €), Mercedes Clase A 180 AMG de 2022 (24.990 €), Mercedes Clase B 200 AMG de 2019 (25.990 €) y Toyota C-HR Advanced híbrido de 2024 (26.990 €). El precio es el mismo al contado o financiado. ¿Cuál te llama más?", "tipo": "precio"}, {"pregunta": "¿Cuánto me quedaría al mes si lo financio?", "respuesta": "Financiamos hasta el 100 % y hasta 10 años, y el precio del coche no cambia por financiarlo. La cuota exacta depende de tu caso, así que te la prepara un compañero del equipo. ¿Para qué coche sería y a qué hora te va bien que te llamemos?", "tipo": "derivar"}, {"pregunta": "¿Os quedáis mi coche como parte de pago?", "respuesta": "Sí, recogemos tu coche como parte de pago. La tasación es gratis y sin compromiso, y el cambio de titularidad corre de nuestra cuenta. Pásame marca, modelo, año y kilómetros, y si puedes unas fotos, y te preparamos la oferta. ¿Qué coche tienes?", "tipo": "info"}, {"pregunta": "¿Qué garantía llevan los coches?", "respuesta": "Todos nuestros coches llevan 1 año de garantía, ya incluida en el precio junto con el cambio de titularidad. Además, se revisan todos y se entregan en perfecto estado. Si quieres el detalle de lo que cubre, te lo pasa un compañero del equipo. ¿Qué coche estás mirando?", "tipo": "info"}, {"pregunta": "Estoy en Madrid, ¿me lo podéis mandar?", "respuesta": "Sí, enviamos entre islas y también a la península. Para la península hay que sumar el 21 % de IVA y el transporte, que no van incluidos en el precio. El importe exacto te lo calcula un compañero del equipo. ¿Qué coche te interesa?", "tipo": "info"}, {"pregunta": "Busco un Audi Q5 y no lo veo en la web", "respuesta": "Ahora mismo no tenemos ningún Audi Q5, pero si no lo tenemos, te lo buscamos: hacemos vehículos por encargo, nacionales o de importación, y nos ocupamos de todos los trámites. Dime año, versión y presupuesto aproximado y se lo paso a un compañero del equipo para que te lo busque.", "tipo": "derivar"}, {"pregunta": "¿Abrís los sábados?", "respuesta": "Los sábados y domingos cerramos. Abrimos de lunes a viernes, de 9:00 a 13:00 y de 16:00 a 20:00, en el polígono de Los Tarahales. Por aquí te contesto a cualquier hora, y si quieres te dejo ya la visita para el lunes. ¿Te va mejor mañana o tarde?", "tipo": "horario"}], "cita_demo": {"pregunta": "Quiero ver el Volkswagen Tiguan R-Line y probarlo", "servicio": "visita y prueba del Volkswagen Tiguan R-Line", "sede": "Vegamotor (C/ Alfred Nobel, 7, Los Tarahales, Las Palmas de Gran Canaria)", "respuesta_intro": "¡Genial! Te dejo el Tiguan preparado para que lo veas sin esperas. Tengo estos huecos:", "chip": "Quiero verlo", "horas": ["10:30", "17:00", "18:30"], "dias": [1, 2, 3, 4, 5]}, "ia": true}</script>
+<script src="/demo/assets/demo.js?v=3"></script>
+</body>
+</html>

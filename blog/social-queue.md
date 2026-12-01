@@ -11987,3 +11987,19 @@ Pricing and architecture breakdown: https://zeniapartners.com/blog/chatbot-whats
 #WhatsAppBusinessAPI #AIAgents #Integration #B2B
 
 ---
+
+## 2026-12-01 - Coexistencia de WhatsApp Business
+
+Meta's coexistence mode lets one phone number run on the WhatsApp Business app and the Cloud API at the same time, which changes the integration design for small-business deployments.
+
+The agent sits on the API side: inbound messages arrive on a webhook, an LLM agent grounded on a per-client knowledge base answers, and tool calls read availability from the booking system and CRM. Messages typed by a human in the app are forwarded to the BSP by webhook, so the agent can detect a manual reply and hold off, avoiding contradictory answers.
+
+Provider docs report roughly six months of 1:1 text history synced, a single history-sharing window at onboarding (24 hours), and no sync for group chats. One provider cites up to 20 messages per second per number; we could not confirm it elsewhere, so we do not size capacity on it.
+
+Design rule: treat the app and the API as two writers on one conversation, with an explicit silence window after human replies and a summarized handoff.
+
+Write-up: https://zeniapartners.com/blog/coexistencia-whatsapp-business-app-api.html
+
+#WhatsAppBusinessAPI #AIAgents #Integration #B2B
+
+---

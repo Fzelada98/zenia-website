@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-11-30",
+  "lastRun": "2026-12-01",
   "posts": [
     {
       "slug": "mejor-crm-para-clinicas-dentales-en-sevilla",
@@ -5400,6 +5400,15 @@
       "status": "published",
       "date": "2026-11-30",
       "source": "striking"
+    },
+    {
+      "slug": "coexistencia-whatsapp-business-app-api",
+      "keyword": "coexistencia whatsapp business app y api",
+      "tier": 2,
+      "cluster": "whatsapp-api",
+      "status": "published",
+      "date": "2026-12-01",
+      "source": "generated"
     }
   ]
 }

@@ -12019,3 +12019,16 @@ Write-up: https://zeniapartners.com/blog/ai-agent-for-med-aesthetics-clinics.htm
 #AIAgents #HIPAA #WhatsAppBusinessAPI #HealthTech
 
 ---
+
+## 2026-12-02 - Mejor CRM para clinicas dentales en Bilbao
+
+Most clinic software stores the chart and the invoice. None of it answers a WhatsApp message at 22:00.
+The architecture we deploy keeps the practice management system (Clinic Cloud, Tuuth, Gesden) as the system of record and adds a conversational layer on top.
+WhatsApp Business API webhooks feed an AI agent that classifies intent (new patient, recall, urgency), reads availability through the dental software API or a bridge, and writes the booking back.
+Urgency keywords trigger a priority handoff to staff with the full thread attached; messages are first-answered in under a minute and logged against the patient record with channel attribution.
+Language routing is per conversation, which matters for bilingual regions where patients switch between Spanish and Basque mid-thread.
+Write-up with the comparison table and implementation timeline: https://zeniapartners.com/blog/mejor-crm-para-clinicas-dentales-en-bilbao.html
+
+#AIAgents #WhatsAppBusinessAPI #HealthTech #SystemsIntegration
+
+---

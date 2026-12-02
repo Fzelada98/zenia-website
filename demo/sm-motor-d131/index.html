@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Demo para SM Motor · Zenia Partners</title>
+<meta name="description" content="Demo privada: así contestaría el WhatsApp de SM Motor un agente de IA.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/assets/demo.css?v=1">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eceeed460f6d465bba3b970417d5f6b0"}'></script>
+</head>
+<body>
+<header class="wrap top"><a class="wordmark" href="https://zeniapartners.com/es/">ZENIA</a><small>Demo privada<span class="largo"> para SM Motor</span></small></header>
+<main>
+<section class="wrap hero">
+  <p class="eyebrow">Preparada para SM Motor</p>
+  <h1>Así contestaría el WhatsApp de <em>SM Motor</em></h1>
+  <p class="lead">Un agente de IA que responde en segundos a quien pregunta por un coche, también de noche y en fin de semana, con la información de tu web, y concierta la visita.</p>
+  <p class="hint"><span class="dot"></span><span><b>Pruébalo:</b> toca una pregunta debajo del chat, como haría un comprador desde el móvil.</span></p>
+</section>
+<div class="wrap scene">
+  <div class="crm" aria-label="CRM a medida de SM Motor">
+    <div class="crm-top"><span class="crm-brand">SM Motor <span>· CRM a medida</span></span><span class="crm-live">En directo</span></div>
+    <div class="crm-kpis">
+      <div class="crm-kpi"><small>Respondidas por el agente</small><strong id="kOk">0</strong></div>
+      <div class="crm-kpi"><small>Citas reservadas</small><strong id="kCita">0</strong></div>
+      <div class="crm-kpi"><small>Pasadas a tu equipo</small><strong id="kEsc">0</strong></div>
+    </div>
+    <div class="crm-section">
+      <p class="crm-title"><b>Conversaciones de esta visita</b><em>smmotor.es</em></p>
+      <table class="crm-table"><thead><tr><th>Hora</th><th>Motivo</th><th class="opt">Detalle</th><th>Estado</th></tr></thead>
+      <tbody id="crmRows"><tr class="crm-empty"><td colspan="4">Aún no hay conversaciones: toca una pregunta en el WhatsApp.</td></tr></tbody></table>
+    </div>
+    <div class="crm-card" id="crmCard" hidden>
+      <div><small>Contacto</small>Laura Gómez (ejemplo)</div>
+      <div><small>Origen</small>WhatsApp · atendido por el agente</div>
+      <div><small>Servicio</small><span data-k="servicio"></span></div>
+      <div><small>Sede</small><span data-k="sede"></span></div>
+      <div><small>Cuándo</small><span data-k="cuando"></span></div>
+      <div><small>Recordatorio</small>El día antes, por WhatsApp</div>
+    </div>
+  </div>
+  <div class="phone" style="--brand:#2563EB">
+    <div class="phone-status" aria-hidden="true"><span id="phoneTime">9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
+    <div class="chat">
+      <div class="chat-head"><span class="chat-avatar" aria-hidden="true">S</span><div class="chat-who"><strong>SM Motor</strong><span class="chat-status" id="chatStatus">en línea</span></div></div>
+      <div class="chat-body" id="chatBody" aria-live="polite">
+        <div class="chat-day">Hoy</div>
+        <div class="chat-lock">Los mensajes están cifrados de extremo a extremo.</div>
+        <div class="chat-day">Toca una pregunta de abajo para empezar</div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+      <div class="chat-input" aria-hidden="true"><span>Mensaje</span><i></i></div>
+    </div>
+    <noscript><p style="color:#fff;padding:12px">Activa JavaScript para probar la demo.</p></noscript>
+  </div>
+</div>
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Qué cambia</p>
+  <h2>Lo que cambia en <em>SM Motor</em></h2>
+  <div class="grid3">
+    <div class="glass"><h3>Hoy</h3><p>Atienden de lunes a viernes de 9:30 a 13:30 y de 16:00 a 20:00, y el sábado solo de 10:00 a 13:00. Con 243 vehículos publicados, quien pregunta por uno a mediodía, a las diez de la noche, el sábado por la tarde o el domingo escribe al WhatsApp y espera. Mientras tanto, sigue mirando el mismo coche en otras compraventas de Zaragoza.</p></div>
+    <div class="glass"><h3>Con el agente</h3><p>Contesta en segundos a cualquier hora y reserva sin que nadie tenga que coger el teléfono.</p></div>
+    <div class="glass"><h3>Tu equipo</h3><p>Ve cada conversación en el CRM, con su sede y su motivo, y solo entra en lo que necesita una persona.</p></div>
+  </div>
+  
+</div></section>
+<section class="band cta"><div class="wrap">
+  <h2>¿Lo vemos con <em>tus preguntas</em>?</h2>
+  <p class="lead">Dime a qué hora te viene bien a partir de las 19:00 y te llamo yo: en 30 minutos te enseño cómo quedaría conectado a tu agenda y a tu WhatsApp, con las preguntas que de verdad les hacen tus compradores. Sin compromiso.</p>
+  <div class="btns"><a class="btn btn-primary" href="https://wa.me/34677612799?text=Hola%20Fabrizzio%2C%20he%20visto%20la%20demo%20de%20SM%20Motor%20y%20me%20gustar%C3%ADa%20verlo%20con%20m%C3%A1s%20calma." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-ghost" href="mailto:fabrizzio.zelada@zeniapartners.com?subject=Demo%20de%20SM%20Motor">Responder por correo</a></div>
+  <p class="note">Demo preparada por Zenia Partners con la información pública de smmotor.es, consultada en noviembre de 2026. No está conectada a la agenda de SM Motor: los huecos y el nombre del comprador son de ejemplo. En el agente real, lo que no sabe lo pasa a una persona de tu equipo.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Zenia Partners · Madrid</span><a href="https://zeniapartners.com/es/">zeniapartners.com</a></div></footer>
+<script type="application/json" id="demo-data">{"nombre": "SM Motor", "vertical": "coches", "conversacion": [{"pregunta": "Hola, ¿sigue disponible el Tesla Model 3?", "respuesta": "¡Hola! Sí, lo tenemos: Tesla Model 3 Gran Autonomía AWD de 2022, eléctrico, automático, con 65.435 km y en color negro. Está a 29.990 €. Lleva etiqueta CERO y control de crucero adaptativo. ¿Te gustaría venir a verlo y probarlo?", "tipo": "precio"}, {"pregunta": "Busco un SUV automático por menos de 15.000 €, ¿qué tenéis?", "respuesta": "Te encajan estos tres: SsangYong Tivoli Grand G15T Urban Plus de 2021, gasolina y 68.920 km (12.990 €); SEAT Ateca 1.4 EcoTSI DSG7 de 2018, gasolina y 229.873 km (13.990 €); y Mitsubishi Outlander PHEV de 2017, híbrido enchufable y 202.000 km (12.500 €). Los tres son automáticos. ¿Cuál te llama más?", "tipo": "precio"}, {"pregunta": "¿Cuánto me quedaría al mes si lo financio?", "respuesta": "Depende de la entrada, del plazo y de la financiera, así que la cuota exacta te la calcula Sergio con tu caso. Financiamos hasta el 100 % del coche, sin entrada si lo prefieres. ¿Para qué coche sería y a qué hora te va bien que te llame?", "tipo": "derivar"}, {"pregunta": "¿Me cogéis mi coche como parte de pago?", "respuesta": "Sí, puedes entregar tu coche a cambio y se descuenta del precio del que te lleves. La tasación es gratis y sin compromiso. ¿Qué coche tienes, de qué año y con cuántos kilómetros?", "tipo": "info"}, {"pregunta": "¿Qué garantía llevan los coches?", "respuesta": "Llevan 12 meses de garantía con cobertura nacional, salvo los que se indiquen como venta en estado o para uso profesional. Además se entregan revisados en nuestro taller y con el certificado CARFAX. ¿Qué coche te interesa y te confirmo la suya?", "tipo": "info"}, {"pregunta": "Soy autónomo y busco una furgoneta pequeña, ¿me puedo deducir el IVA?", "respuesta": "Sí, en estas tres el precio ya lleva el IVA incluido y es deducible para autónomos y empresas: Renault Express Advance 1.5 Blue dCi de 2022 con 139.816 km (10.990 €), Peugeot Partner Premium BlueHDi de 2019 con 171.597 km (9.490 €) y Nissan NV200 1.5 dCi de 2018 con 289.765 km (7.490 €). Las tres son diésel, manuales y de un solo propietario anterior. ¿Cuál te encaja más?", "tipo": "precio"}, {"pregunta": "Vengo desde Madrid en tren, ¿cómo llego hasta vosotros?", "respuesta": "No te preocupes, te recogemos nosotros en la estación de tren de Zaragoza (también en la de autobuses o en el aeropuerto). Dime qué día y a qué hora llegas y lo dejamos organizado. ¿Qué coche vienes a ver?", "tipo": "info"}, {"pregunta": "¿Abrís los sábados? Quiero ir a ver un coche", "respuesta": "Sí, los sábados abrimos de 10:00 a 13:00. De lunes a viernes, de 9:30 a 13:30 y de 16:00 a 20:00. Estamos en el Polígono La Casaza, calle Dinamarca, nave 9, en Utebo. Si quieres te dejo ya la cita reservada y el coche preparado. ¿Qué día te va bien?", "tipo": "horario"}], "cita_demo": {"pregunta": "Quiero ver el Cupra Formentor y probarlo", "servicio": "visita y prueba del Cupra Formentor", "sede": "SM Motor (C/ Dinamarca, nave 9, Polígono La Casaza, Utebo)", "respuesta_intro": "¡Genial! Te dejo el Formentor preparado para que lo veas y lo pruebes sin esperas. Tengo estos huecos:", "chip": "Quiero verlo", "horas": ["10:30", "11:30", "12:30"], "dias": [1, 2, 3, 4, 5, 6]}, "ia": true}</script>
+<script src="/demo/assets/demo.js?v=3"></script>
+</body>
+</html>

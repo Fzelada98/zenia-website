@@ -12003,3 +12003,19 @@ Write-up: https://zeniapartners.com/blog/coexistencia-whatsapp-business-app-api.
 #WhatsAppBusinessAPI #AIAgents #Integration #B2B
 
 ---
+
+---
+
+## 2026-12-02 - AI agent for medical aesthetics clinics
+
+Architecture note for a clinic-facing agent: the hard part is not the language model, it is the permission boundary.
+
+Our design splits the agent into two lanes. Lane one is deterministic scheduling: read appointment types and provider rules from the booking system (Zenoti, Boulevard, Phorest class APIs), write a client record and a booking, confirm over the WhatsApp Business API, with an end-to-end write target of under 10 seconds. Lane two is a clinical-escalation classifier: any message mentioning pregnancy, medications, swelling, or pain is recorded verbatim and routed to a licensed clinician, never answered.
+
+Compliance is a stack property: every hop that touches PHI (voice, messaging, transcription, LLM) needs its own signed BAA, and consumer channels carry only scheduling language plus a portal link.
+
+Write-up: https://zeniapartners.com/blog/ai-agent-for-med-aesthetics-clinics.html
+
+#AIAgents #HIPAA #WhatsAppBusinessAPI #HealthTech
+
+---

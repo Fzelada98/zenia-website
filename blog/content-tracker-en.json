@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-11-30T00:00Z",
+  "lastRun": "2026-12-02T00:00Z",
   "market": "US/UK small business",
   "posts": [
     {
@@ -69,7 +69,9 @@
       "keyword": "ai agent for medical aesthetics clinics",
       "tier": 2,
       "cluster": "beauty",
-      "status": "pending"
+      "status": "published",
+      "date": "2026-12-02",
+      "note": "Tracker run 2026-12-02; all English striking queries already covered. ~2,300 words, HIPAA/BAA checklist, EMR integration table, illustrative ROI model, 2-week rollout."
     },
     {
       "slug": "ai-agent-for-hair-restoration-clinics",

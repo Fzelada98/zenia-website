@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Demo para MotoSevilla · Zenia Partners</title>
+<meta name="description" content="Demo privada: así contestaría el WhatsApp de MotoSevilla un agente de IA.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/assets/demo.css?v=1">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eceeed460f6d465bba3b970417d5f6b0"}'></script>
+</head>
+<body>
+<header class="wrap top"><a class="wordmark" href="https://zeniapartners.com/es/">ZENIA</a><small>Demo privada<span class="largo"> para MotoSevilla</span></small></header>
+<main>
+<section class="wrap hero">
+  <p class="eyebrow">Preparada para MotoSevilla</p>
+  <h1>Así contestaría el WhatsApp de <em>MotoSevilla</em></h1>
+  <p class="lead">Un agente de IA que responde en segundos a quien pregunta por una moto, también de noche y en fin de semana, con la información de tu web, y concierta la visita.</p>
+  <p class="hint"><span class="dot"></span><span><b>Pruébalo:</b> toca una pregunta debajo del chat, como haría un comprador desde el móvil.</span></p>
+</section>
+<div class="wrap scene">
+  <div class="crm" aria-label="CRM a medida de MotoSevilla">
+    <div class="crm-top"><span class="crm-brand">MotoSevilla <span>· CRM a medida</span></span><span class="crm-live">En directo</span></div>
+    <div class="crm-kpis">
+      <div class="crm-kpi"><small>Respondidas por el agente</small><strong id="kOk">0</strong></div>
+      <div class="crm-kpi"><small>Citas reservadas</small><strong id="kCita">0</strong></div>
+      <div class="crm-kpi"><small>Pasadas a tu equipo</small><strong id="kEsc">0</strong></div>
+    </div>
+    <div class="crm-section">
+      <p class="crm-title"><b>Conversaciones de esta visita</b><em>3 sedes</em></p>
+      <table class="crm-table"><thead><tr><th>Hora</th><th>Motivo</th><th class="opt">Detalle</th><th>Estado</th></tr></thead>
+      <tbody id="crmRows"><tr class="crm-empty"><td colspan="4">Aún no hay conversaciones: toca una pregunta en el WhatsApp.</td></tr></tbody></table>
+    </div>
+    <div class="crm-card" id="crmCard" hidden>
+      <div><small>Contacto</small>Laura Gómez (ejemplo)</div>
+      <div><small>Origen</small>WhatsApp · atendido por el agente</div>
+      <div><small>Servicio</small><span data-k="servicio"></span></div>
+      <div><small>Sede</small><span data-k="sede"></span></div>
+      <div><small>Cuándo</small><span data-k="cuando"></span></div>
+      <div><small>Recordatorio</small>El día antes, por WhatsApp</div>
+    </div>
+  </div>
+  <div class="phone" style="--brand:#2563EB">
+    <div class="phone-status" aria-hidden="true"><span id="phoneTime">9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
+    <div class="chat">
+      <div class="chat-head"><span class="chat-avatar" aria-hidden="true">M</span><div class="chat-who"><strong>MotoSevilla</strong><span class="chat-status" id="chatStatus">en línea</span></div></div>
+      <div class="chat-body" id="chatBody" aria-live="polite">
+        <div class="chat-day">Hoy</div>
+        <div class="chat-lock">Los mensajes están cifrados de extremo a extremo.</div>
+        <div class="chat-day">Toca una pregunta de abajo para empezar</div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+      <div class="chat-input" aria-hidden="true"><span>Mensaje</span><i></i></div>
+    </div>
+    <noscript><p style="color:#fff;padding:12px">Activa JavaScript para probar la demo.</p></noscript>
+  </div>
+</div>
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Qué cambia</p>
+  <h2>Lo que cambia en <em>MotoSevilla</em></h2>
+  <div class="grid3">
+    <div class="glass"><h3>Hoy</h3><p>Atienden de lunes a viernes de 9:00 a 14:00 y de 16:00 a 20:30, y el sábado solo de 10:00 a 14:00. Quien pregunta por una moto a la hora de comer, por la noche, el sábado por la tarde o el domingo escribe al WhatsApp y espera hasta que alguien pueda contestar. Con 107 motos publicadas y tres tiendas, mientras espera sigue mirando la misma moto en otros concesionarios de Sevilla.</p></div>
+    <div class="glass"><h3>Con el agente</h3><p>Contesta en segundos a cualquier hora, reparte cada consulta a su sede y reserva sin que nadie tenga que coger el teléfono.</p></div>
+    <div class="glass"><h3>Tu equipo</h3><p>Ve cada conversación en el CRM, con su sede y su motivo, y solo entra en lo que necesita una persona.</p></div>
+  </div>
+  <div class="sedes" aria-label="Sedes"><span>MotoSevilla A-92</span><span>MotoSevilla Juan XXIII</span><span>MotoSevilla Parsi</span></div>
+</div></section>
+<section class="band cta"><div class="wrap">
+  <h2>¿Lo vemos con <em>tus preguntas</em>?</h2>
+  <p class="lead">Dime a qué hora te viene bien a partir de las 19:00 y te llamo yo: en 30 minutos te enseño cómo quedaría conectado a tu agenda y a tu WhatsApp, con las preguntas que de verdad les hacen tus compradores. Sin compromiso.</p>
+  <div class="btns"><a class="btn btn-primary" href="https://wa.me/34677612799?text=Hola%20Fabrizzio%2C%20he%20visto%20la%20demo%20de%20MotoSevilla%20y%20me%20gustar%C3%ADa%20verlo%20con%20m%C3%A1s%20calma." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-ghost" href="mailto:fabrizzio.zelada@zeniapartners.com?subject=Demo%20de%20MotoSevilla">Responder por correo</a></div>
+  <p class="note">Demo preparada por Zenia Partners con la información pública de motosevilla.com, consultada en noviembre de 2026. No está conectada a la agenda de MotoSevilla: los huecos y el nombre del comprador son de ejemplo. En el agente real, lo que no sabe lo pasa a una persona de tu equipo.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Zenia Partners · Madrid</span><a href="https://zeniapartners.com/es/">zeniapartners.com</a></div></footer>
+<script type="application/json" id="demo-data">{"nombre": "MotoSevilla", "vertical": "motos", "conversacion": [{"pregunta": "Hola, ¿tenéis todavía la SYM GTS 125?", "respuesta": "¡Hola! Sí, la tenemos: SYM GTS 125 EVO de 2011, con 25.000 km, por 1.300 €. Se entrega con revisión completa y 12 meses de garantía, y la puedes llevar con el carnet B si tienes más de 3 años de antigüedad. ¿Quieres pasarte a verla?", "tipo": "precio"}, {"pregunta": "Tengo el carnet de coche, ¿qué tenéis de 125 de segunda mano por menos de 2.000 €?", "respuesta": "Con el B y más de 3 años de carnet te encajan, por ejemplo: MITT GT-MAX 125 de 2022, scooter con 16.000 km (1.800 €); Macbor 125 de 2019 con 11.000 km (1.850 €); y Kawasaki Eliminator 125 de 2005, custom con 13.998 km (1.400 €). Todas con revisión completa y garantía. ¿Buscas scooter o moto de marchas?", "tipo": "precio"}, {"pregunta": "Me acabo de sacar el A2, ¿qué tenéis nuevo por menos de 6.000 €?", "respuesta": "¡Enhorabuena! Para A2 tienes, por ejemplo: Royal Enfield HNTR 350, desde 4.187 € con matriculación incluida; Royal Enfield Himalayan 450, trail de 40 CV, desde 5.887 € también con matriculación; y CF Moto 450MT, trail de 42 CV, a 5.995 € más matriculación y gestoría. Las nuevas son bajo pedido: el plazo y el color te los confirma Sergio. ¿Qué uso le vas a dar?", "tipo": "precio"}, {"pregunta": "¿Cuánto me quedaría al mes la Kawasaki Z900?", "respuesta": "Depende del plazo y de lo que apruebe la entidad, así que la cuota exacta te la prepara Sergio con tu caso. Financiamos hasta 120 meses y sin entrada, siempre sujeto a aprobación. Tenemos dos Z900, la de 2023 (7.200 €) y la de 2019 (5.750 €). ¿Cuál te interesa y a qué hora te va bien que te llame?", "tipo": "derivar"}, {"pregunta": "¿Me cogéis mi scooter como parte del pago?", "respuesta": "Sí, recogemos tu moto como parte del pago y se descuenta de la que te lleves. Cuánto te damos te lo dice Sergio cuando la vea. ¿Qué moto es, de qué año y cuántos kilómetros tiene?", "tipo": "info"}, {"pregunta": "¿Qué garantía llevan las de segunda mano?", "respuesta": "Todas salen con revisión completa y garantía de 12 meses. Algunas casi nuevas conservan además la garantía oficial de la marca, como la Voge 900 de 2025 (hasta 2030) o la MITT GTK 750 de 2026 (hasta 2031). ¿Qué moto te interesa y te confirmo la suya?", "tipo": "info"}, {"pregunta": "¿Abrís el sábado por la tarde? Quiero ir a la tienda de la A-92", "respuesta": "El sábado abrimos solo por la mañana, de 10:00 a 14:00. De lunes a viernes, de 9:00 a 14:00 y de 16:00 a 20:30. La tienda está en la Autovía A-92, km 6, local 9 (Carretera de Alcalá, 10). Dime qué moto quieres ver y te confirmo que esté en esa tienda.", "tipo": "horario"}, {"pregunta": "¿Me podéis hacer la revisión de mi moto?", "respuesta": "Sí, somos taller oficial: revisiones, cambio de aceite y filtros, neumáticos, frenos, baterías, diagnosis y pre-ITV, con piezas originales. Dime qué moto tienes y qué necesitas, y Sergio te da cita y presupuesto. También puedes llamar al taller al 954 655 400.", "tipo": "derivar"}], "cita_demo": {"pregunta": "Quiero ver la Kawasaki Z900 de 2023 y probarla", "servicio": "visita para ver (y, si se puede, probar) la Kawasaki Z900 de 2023", "sede": "MotoSevilla A-92 (Autovía A-92 km 6, local 9, Carretera de Alcalá, 10, Sevilla)", "respuesta_intro": "¡Genial! Te dejo la Z900 preparada en la tienda de la A-92 para que la veas con calma; si se puede probar te lo confirma Sergio al cerrar la cita. Tengo estos huecos:", "chip": "Quiero verla", "horas": ["10:30", "12:00", "13:00"], "dias": [1, 2, 3, 4, 5, 6]}, "ia": true}</script>
+<script src="/demo/assets/demo.js?v=4"></script>
+</body>
+</html>

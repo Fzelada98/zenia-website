@@ -24,9 +24,9 @@ WA = '34677612799'
 
 PERSONA = {'clinica': ('paciente', 'pacientes'), 'taller': ('cliente', 'clientes'), 'autoescuela': ('alumno', 'alumnos'),
            # 24-nov-2026: sectores de la semana de la demo gratis
-           'academia': ('alumno', 'alumnos'), 'estetica': ('cliente', 'clientes'), 'gimnasio': ('socio', 'socios'), 'estudio': ('alumno', 'alumnos'), 'coches': ('comprador', 'compradores')}
+           'academia': ('alumno', 'alumnos'), 'estetica': ('cliente', 'clientes'), 'gimnasio': ('socio', 'socios'), 'estudio': ('alumno', 'alumnos'), 'coches': ('comprador', 'compradores'), 'motos': ('comprador', 'compradores')}
 CHIP_CITA = {'clinica': 'Pedir cita', 'taller': 'Pedir cita en el taller', 'autoescuela': 'Quiero apuntarme',
-             'academia': 'Quiero matricularme', 'estetica': 'Pedir cita', 'gimnasio': 'Probar un día', 'estudio': 'Reservar clase de prueba', 'coches': 'Quiero verlo'}
+             'academia': 'Quiero matricularme', 'estetica': 'Pedir cita', 'gimnasio': 'Probar un día', 'estudio': 'Reservar clase de prueba', 'coches': 'Quiero verlo', 'motos': 'Quiero verla'}
 
 
 def codigo(slug):
@@ -76,6 +76,7 @@ def pagina(d):
         'gimnasio': 'Un agente de IA que responde en segundos a quien pregunta por tus cuotas, también de noche y en fin de semana, con la información de tu web, y le reserva la sesión de prueba.',
         'estudio': 'Un agente de IA que responde en segundos a quien pregunta por tus clases, también de noche y en fin de semana, con la información de tu web, y le reserva la clase de prueba.',
         'coches': 'Un agente de IA que responde en segundos a quien pregunta por un coche, también de noche y en fin de semana, con la información de tu web, y concierta la visita.',
+        'motos': 'Un agente de IA que responde en segundos a quien pregunta por una moto, también de noche y en fin de semana, con la información de tu web, y concierta la visita.',
     }[vert]
     con_agente = (f'Contesta en segundos a cualquier hora, reparte cada consulta a su sede y reserva sin que nadie tenga que coger el teléfono.'
                   if n_sedes > 1 else 'Contesta en segundos a cualquier hora y reserva sin que nadie tenga que coger el teléfono.')

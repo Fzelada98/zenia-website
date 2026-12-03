@@ -24,6 +24,18 @@ E = lambda s: html.escape(str(s), quote=True)
 WA_NUM = '34677612799'
 CALENDLY = 'https://calendly.com/zeladauriartef/30min'
 CF = 'eceeed460f6d465bba3b970417d5f6b0'
+# Precio público en las páginas de nicho (bloque «Precio», pregunta «¿Cuánto cuesta?» y oferta del
+# JSON-LD). Pendiente de que Fabrizzio confirme si quiere el precio a la vista: con False desaparece
+# de las cuatro páginas a la vez y vuelve la respuesta genérica de «precio a medida».
+MOSTRAR_PRECIO = True
+# Precios (sin IVA), iguales para todos los nichos. Decisión de Fabrizzio del 3-dic-2026.
+PRECIOS = {
+    'agente': {'nombre': 'Agente de WhatsApp', 'alta': 390, 'mes': 149, 'alta_sedes': 590, 'mes_sedes': 199},
+    'oficina': {'nombre': 'Oficina de IA', 'alta': 1490, 'mes': 349},
+}
+# La portada sigue con sus tres sectores de ejemplo en el WhatsApp y en el CRM; los nichos nuevos
+# entran en la portada solo como tarjetas y enlaces del pie.
+PORTADA_NICHOS = ['clinica', 'taller', 'autoescuela']
 
 
 def wa(texto):
@@ -44,6 +56,8 @@ ICO = {
     'clinica': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2 0-3.5 1.6-3.5 4 0 3 1.4 4.6 2.3 8.3.5 2 1 5.7 2.4 5.7 1.6 0 1.3-5 3.8-5s2.2 5 3.8 5c1.4 0 1.9-3.7 2.4-5.7.9-3.7 2.3-5.3 2.3-8.3 0-2.4-1.5-4-3.5-4-1.9 0-2.9 1-5 1S8.9 3 7 3z"/></svg>',
     'taller': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></svg>',
     'autoescuela': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 14v7M10 11.5 3.5 9.5M14 11.5l6.5-2"/></svg>',
+    'compraventa': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h11l3 5h2v5h-2"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5M5 12h14"/></svg>',
+    'academia': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></svg>',
 }
 INTEG = json.load(open(os.path.join(AQUI, 'iconos-integraciones.json'), encoding='utf-8'))
 
@@ -81,6 +95,28 @@ NEGOCIOS = {
             {'p': '¿El teórico se puede hacer online?', 'r': 'Sí: tests desde el móvil y, si quieres, clases en la autoescuela por la tarde.'},
             {'p': '¿Cuántas prácticas voy a necesitar?', 'r': 'Depende de cada alumno. Lo vemos en la primera práctica y te decimos cuántas te recomendamos.'},
             {'p': 'Quiero cambiar mi examen de fecha', 'r': 'Eso lo gestiona secretaría con la DGT. Les paso tu nombre y te llaman hoy para ver la nueva fecha.'},
+        ]},
+    'compraventa': {
+        'nombre': 'Compraventa de coches · ejemplo', 'inicial': 'C', 'vertical': 'compraventa',
+        'saludo': '¡Hola! Soy el asistente de la compraventa. Te cuento qué coches y motos tenemos, sus precios y cuándo puedes venir a verlos. ¿Qué buscas?',
+        'cita': {'chip': 'Quiero ver un coche', 'p': 'Hola, me interesa el Golf blanco de 2019 que tenéis en la web. ¿Puedo ir a verlo?',
+                 'intro': 'Sigue disponible. Te reservo la visita para verlo y probarlo. Tengo estos huecos:', 'servicio': 'visita para ver y probar el Golf'},
+        'preguntas': [
+            {'p': '¿Tenéis algún SUV por menos de 15.000 €?', 'r': 'Ahora mismo hay tres en el stock: un Kia Sportage, un Nissan Qashqai y un Peugeot 3008. Te paso el enlace de cada uno con fotos, año y kilómetros.'},
+            {'p': '¿Se puede financiar?', 'r': 'Sí, trabajamos con financiación. La cuota depende de la entrada y del plazo: le paso tus datos al comercial para que te haga el cálculo.'},
+            {'p': '¿Os quedáis mi coche como parte del pago?', 'r': 'Sí, lo tasamos. Pásame marca, modelo, año, kilómetros y un par de fotos, y el tasador te da una cifra orientativa antes de que vengas.'},
+            {'p': '¿Tenéis motos para el carné A2?', 'r': 'Sí, ahora hay cuatro motos limitables para A2. Te mando las fichas con precio y kilómetros, y si quieres te reservo hueco para verlas.'},
+        ]},
+    'academia': {
+        'nombre': 'Academia · ejemplo', 'inicial': 'A', 'vertical': 'academia',
+        'saludo': '¡Hola! Soy el asistente de la academia. Te cuento cursos, precios, horarios y cómo matricularte. ¿Qué te interesa?',
+        'cita': {'chip': 'Hacer la prueba de nivel', 'p': 'Hola, quiero apuntarme a inglés. ¿Cómo hago la prueba de nivel?',
+                 'intro': 'La prueba de nivel es gratis y dura unos 30 minutos. Tengo estos huecos:', 'servicio': 'prueba de nivel de inglés'},
+        'preguntas': [
+            {'p': '¿Cuánto cuesta el curso de inglés B2?', 'r': 'El B2 es en grupo, 4 horas a la semana. Te paso la cuota al mes, la matrícula y lo que incluye, para que lo veas con calma.'},
+            {'p': '¿Qué horarios tenéis por la tarde?', 'r': 'Lunes y miércoles de 18:00 a 20:00, o martes y jueves de 19:00 a 21:00. ¿Cuál te va mejor?'},
+            {'p': '¿Preparáis las oposiciones de Policía Nacional?', 'r': 'Sí, con temario, test semanales y clases de repaso. Te cuento el precio y cuándo empieza el próximo grupo.'},
+            {'p': '¿Se puede pagar por meses?', 'r': 'Sí: la matrícula al apuntarte y después una cuota al mes. Si necesitas otra forma de pago, se lo paso a secretaría.'},
         ]},
 }
 
@@ -146,11 +182,51 @@ GUION = {
             {'dir': 'in', 't': 'Vale. Y si ya suspendí el teórico en otra autoescuela, ¿cambia algo?', 'paso': 5},
             {'dir': 'out', 't': 'Eso te lo explica secretaría con tu caso delante. Les paso tu pregunta para que lo tengan listo esta tarde.', 'paso': 5},
         ]},
+    'compraventa': {'nombre': 'Compraventa de coches · ejemplo', 'pasos': [
+        ('El comprador escribe desde el anuncio', 'Un domingo a las 22:30, con la exposición cerrada.'),
+        ('El agente contesta con tu stock', 'Precio, año y kilómetros del coche por el que pregunta, sacados de tu web.'),
+        ('Le cita para verlo y probarlo', 'Con huecos reales de la exposición.'),
+        ('Lo apunta en tu CRM', 'Con el coche que le interesa, si financia y si entrega el suyo.'),
+        ('Recuerda la visita', 'Esa misma mañana. Si ya no puede venir, la cambia por el mismo chat.'),
+        ('Financiación y tasación, al comercial', 'El agente recoge los datos; la cifra la da una persona.')],
+        'mensajes': [
+            {'dir': 'tag', 't': 'Domingo · 22:30', 'paso': 0},
+            {'dir': 'in', 't': 'Hola, ¿sigue disponible el Golf blanco de 2019?', 'paso': 0},
+            {'dir': 'out', 't': '¡Hola! Sí, sigue disponible: Volkswagen Golf 1.5 TSI de 2019, 68.000 km, 16.900 €. Revisado y con un año de garantía.', 'paso': 1},
+            {'dir': 'in', 't': '¿Se puede ver mañana por la tarde?', 'paso': 1},
+            {'dir': 'out', 't': 'Claro. Tengo estos huecos para verlo y probarlo:', 'botones': ['Lunes 17:00', 'Lunes 18:30', 'Martes 17:30'], 'elegido': 0, 'paso': 2},
+            {'dir': 'in', 't': 'Lunes a las 17. Soy Javier Gómez', 'paso': 2},
+            {'dir': 'out', 't': 'Hecho, Javier: lunes a las 17:00 para ver el Golf blanco. Te esperamos en la exposición.', 'paso': 3},
+            {'dir': 'tag', 't': 'Lunes · 10:00', 'paso': 4},
+            {'dir': 'out', 't': 'Hola, Javier: te recuerdo la visita de hoy a las 17:00 para ver el Golf. Contesta «sí» para confirmarla.', 'paso': 4},
+            {'dir': 'in', 't': 'Sí. ¿Os quedáis mi Ibiza de 2012 como parte del pago? Y el resto, ¿se puede financiar?', 'paso': 5},
+            {'dir': 'out', 't': 'Sí a las dos cosas. Le paso tus datos al comercial para que tenga la tasación y la cuota preparadas esta tarde.', 'paso': 5},
+        ]},
+    'academia': {'nombre': 'Academia · ejemplo', 'pasos': [
+        ('El futuro alumno escribe', 'Un domingo por la noche, comparando academias.'),
+        ('El agente contesta con tus cursos', 'Precios, horarios, niveles y fechas de inicio de tu web.'),
+        ('Le reserva la prueba de nivel', 'O la clase de prueba, con huecos reales.'),
+        ('Lo apunta en tu CRM', 'Con el curso que le interesa, su nivel y cómo te encontró.'),
+        ('Recuerda la prueba', 'El mismo día. Si no puede venir, la cambia por el chat.'),
+        ('Lo especial pasa a secretaría', 'Descuentos, becas o convalidaciones, con la conversación entera.')],
+        'mensajes': [
+            {'dir': 'tag', 't': 'Domingo · 21:50', 'paso': 0},
+            {'dir': 'in', 't': 'Hola, ¿cuánto cuesta el inglés para sacarme el B2?', 'paso': 0},
+            {'dir': 'out', 't': '¡Hola! El B2 es en grupo, 4 horas a la semana. Te paso la cuota al mes, la matrícula y lo que incluye. ¿Sabes qué nivel tienes ahora?', 'paso': 1},
+            {'dir': 'in', 't': 'Creo que un B1, pero hace años que no estudio', 'paso': 1},
+            {'dir': 'out', 't': 'Lo mejor es hacer la prueba de nivel: es gratis y dura unos 30 minutos. Tengo estos huecos:', 'botones': ['Martes 18:00', 'Miércoles 17:00', 'Jueves 19:30'], 'elegido': 0, 'paso': 2},
+            {'dir': 'in', 't': 'Martes a las 6. Me llamo Lucía Ferrer', 'paso': 3},
+            {'dir': 'out', 't': 'Apuntada, Lucía: prueba de nivel el martes a las 18:00. Con el resultado te decimos en qué grupo encajas.', 'paso': 3},
+            {'dir': 'tag', 't': 'Martes · 10:00', 'paso': 4},
+            {'dir': 'out', 't': 'Hola, Lucía: te esperamos hoy a las 18:00 para la prueba de nivel. Si no puedes venir, dímelo y la cambiamos.', 'paso': 4},
+            {'dir': 'in', 't': 'Allí estaré. ¿Hay descuento si me apunto con mi hermana?', 'paso': 5},
+            {'dir': 'out', 't': 'Eso lo decide secretaría. Les paso tu pregunta para que te lo digan esta tarde, cuando vengas.', 'paso': 5},
+        ]},
 }
 
 NICHOS = {
     'clinica': {
-        'slug': 'clinicas', 'menu': 'Clínicas', 'sector': 'Clínica', 'quien': 'pacientes',
+        'slug': 'clinicas', 'menu': 'Clínicas', 'sector': 'Clínica', 'quien': 'pacientes', 'persona': 'paciente',
         'title': 'Agente de IA para clínicas: WhatsApp, citas y CRM | Zenia',
         'desc': 'Un agente de IA en el WhatsApp de tu clínica: responde al momento, reserva por sede y especialidad, recuerda la cita y pasa lo clínico a tu equipo.',
         'label': 'Para clínicas dentales y estéticas',
@@ -174,12 +250,14 @@ NICHOS = {
                  ('¿Se conecta con mi programa de gestión de la clínica?', 'Depende del programa. Si permite conectarse, lo conectamos; si no, el agente trabaja con un calendario compartido y tu equipo confirma. Lo vemos en la demo con tu caso.'),
                  ('¿Y si tengo varias clínicas?', 'El agente sabe qué sede le queda mejor a cada paciente y reserva en la agenda de esa sede. Puede ser un solo número para todas o uno por clínica.')]},
     'taller': {
-        'slug': 'talleres', 'menu': 'Talleres', 'sector': 'Taller', 'quien': 'clientes',
+        'slug': 'talleres', 'menu': 'Talleres', 'sector': 'Taller', 'quien': 'clientes', 'persona': 'cliente',
+        'lo_tuyo': 'tus tarifas',
+        'precio': {'caso': None},
         'title': 'Agente de IA para talleres: WhatsApp, citas y CRM | Zenia',
-        'desc': 'Un agente de IA en el WhatsApp de tu taller: pide marca y modelo, da presupuestos con tus precios, reserva hueco por centro y avisa cuando el coche está listo.',
+        'desc': 'Un agente de IA en el WhatsApp de tu taller: pide marca y modelo, da presupuestos con tus precios, reserva hueco y avisa cuando el coche está listo.',
         'label': 'Para talleres y centros de neumáticos',
         'h1': ('Tu taller da presupuestos y citas por WhatsApp', 'mientras tú estás con el coche'),
-        'lead': 'Un agente de IA en el WhatsApp de tu taller que pide marca, modelo y matrícula, contesta con tus precios, reserva hueco por centro y avisa al cliente cuando el coche está listo. Tú sigues trabajando.',
+        'lead': 'Un ingeniero de nuestro equipo se mete en tu taller (tus tarifas, tu web, cómo atiendes hoy y tus horarios) y monta un agente de IA conectado a todo eso. Empieza por el WhatsApp: pide marca y modelo, da el presupuesto con tus precios y reserva hueco. Después crece hacia los avisos de «coche listo», las ITV y la memoria de cada cliente.',
         'tarjeta': ('Talleres y neumáticos', 'Presupuestos, citas de taller y avisos de «tu coche está listo».',
                     ['Pide marca, modelo y matrícula', 'Huecos de taller por centro', 'Aviso cuando el coche está listo'],
                     '¿Cuánto me cobráis por las pastillas de freno?', '¿Me dices marca, modelo y año? Te paso el precio exacto.'),
@@ -198,12 +276,14 @@ NICHOS = {
                  ('¿Puede avisar cuando el coche está listo?', 'Sí. Tu equipo marca el trabajo como terminado en el CRM (o en tu programa, si se puede conectar) y el agente avisa al cliente por WhatsApp.'),
                  ('¿Sirve para varios talleres?', 'Sí: sabe qué centro hace cada trabajo y reserva en la agenda de ese centro.')]},
     'autoescuela': {
-        'slug': 'autoescuelas', 'menu': 'Autoescuelas', 'sector': 'Autoescuela', 'quien': 'alumnos',
+        'slug': 'autoescuelas', 'menu': 'Autoescuelas', 'sector': 'Autoescuela', 'quien': 'alumnos', 'persona': 'alumno',
+        'lo_tuyo': 'tus packs',
+        'precio': {'caso': 'Ya trabajamos con una autoescuela de cuatro oficinas.'},
         'title': 'Agente de IA para autoescuelas: WhatsApp y CRM | Zenia',
         'desc': 'Un agente de IA en el WhatsApp de tu autoescuela: contesta precios y packs, reserva matrícula y prácticas y vuelve a escribir a quien no se apuntó.',
         'label': 'Para autoescuelas',
         'h1': ('Tu autoescuela matricula por WhatsApp', 'también a las once de la noche'),
-        'lead': 'Un agente de IA en el WhatsApp de tu autoescuela que contesta precios y packs, reserva la matrícula y las prácticas, y escribe de nuevo a quien preguntó y no se apuntó. Secretaría se queda con lo importante.',
+        'lead': 'Un ingeniero de nuestro equipo se mete en tu autoescuela (tus packs, tu web, cómo atiendes hoy y los horarios de cada oficina) y monta un agente de IA conectado a todo eso. Empieza por el WhatsApp: contesta precios y packs en segundos y reserva la matrícula. Después crece hacia las prácticas, el seguimiento y la memoria de cada alumno.',
         'tarjeta': ('Autoescuelas', 'Matrículas, precios de carné y prácticas, contestados al momento.',
                     ['Precios y packs de tu web', 'Reserva de matrícula y prácticas', 'Seguimiento a quien no se apuntó'],
                     'Hola! Cuánto cuesta sacarse el B?', 'Tenemos tres packs. Te mando el precio de cada uno 👇'),
@@ -221,6 +301,58 @@ NICHOS = {
         'faqs': [('¿Puede manejar las prácticas de varios profesores?', 'Sí, si la agenda de prácticas está en un calendario o un programa que se pueda conectar. Si la llevas en papel o en un Excel, lo vemos en la demo.'),
                  ('¿Y los alumnos menores de edad?', 'El agente contesta igual y, para la matrícula, indica lo que pide tu autoescuela (por ejemplo, autorización). Los casos especiales pasan a secretaría.'),
                  ('¿Sirve para varias oficinas?', 'Sí: sabe qué oficina le queda mejor a cada alumno y reserva en la suya.')]},
+    'compraventa': {
+        'slug': 'compraventas', 'menu': 'Compraventas', 'sector': 'Compraventa', 'quien': 'compradores', 'persona': 'comprador',
+        'lo_tuyo': 'tu stock',
+        'precio': {'caso': 'Ya trabajamos con una compraventa de Galicia.'},
+        'title': 'WhatsApp con IA para compraventas de coches y motos | Zenia',
+        'desc': 'Un agente de IA contesta el WhatsApp de tu compraventa en segundos, con tu stock y tus precios, y cita para ver el coche. También de noche. Demo en 48 h.',
+        'label': 'Para compraventas y concesionarios de ocasión',
+        'h1': ('Tu compraventa contesta cada WhatsApp', 'con tu stock, también de noche'),
+        'lead': 'Un ingeniero de nuestro equipo se mete en tu compraventa (tu stock, tu web, cómo atiendes hoy y tus horarios) y monta un agente de IA conectado a todo eso. Empieza por el WhatsApp: contesta en segundos por cada coche o moto y cierra la visita. Después crece hacia la agenda, el seguimiento comercial y la memoria de cada comprador.',
+        'tarjeta': ('Compraventas de coches y motos', 'Preguntas por un coche concreto, precios y visitas para verlo, contestadas al momento.',
+                    ['Contesta con el stock de tu web', 'Cita para ver y probar el coche', 'Financiación y tasación, a tu comercial'],
+                    '¿Sigue disponible el Golf blanco?', 'Sí: 2019, 68.000 km, 16.900 €. ¿Quieres verlo mañana?'),
+        'dolor_h2': 'Lo que pasa hoy en el WhatsApp de una compraventa',
+        'dolores': [('«¿Sigue disponible?» a cualquier hora', 'Los anuncios traen mensajes a las once de la noche y en domingo. Quien no recibe respuesta escribe al anuncio siguiente.'),
+                    ('Las mismas preguntas, coche por coche', 'Precio final, kilómetros, financiación, si se quedan su coche como parte del pago. Lo mismo cada día, con cada anuncio.'),
+                    ('El comercial está enseñando un coche', 'Y mientras, el móvil acumula mensajes que nadie apunta en ningún sitio.')],
+        'feats_h2': 'Lo que hace el agente en tu compraventa',
+        'feats': [('Contesta por el coche concreto', 'Precio, año, kilómetros, combustible y fotos, sacados del stock de tu web.'),
+                  ('Propone alternativas', 'Si ese coche ya se vendió o se sale de su presupuesto, ofrece otros parecidos de tu stock.'),
+                  ('Cita para verlo y probarlo', 'Con huecos reales de la exposición y un recordatorio el mismo día.'),
+                  ('Recoge la financiación', 'Entrada, plazo y cuota que busca el comprador, y se lo pasa al comercial para el cálculo.'),
+                  ('Prepara la tasación', 'Pide marca, modelo, año, kilómetros y fotos del coche que entrega. La cifra la da tu tasador.'),
+                  ('Cada comprador, en tu CRM', 'Qué coche busca, cuánto quiere gastar, si financia y de qué anuncio llegó.')],
+        'faqs': [('¿Sirve con mi stock aunque cambie cada semana?', 'Sí. El agente trabaja con los coches y motos publicados en tu web y se mantiene al día con ella: cuando un vehículo se vende y sale de la web, deja de ofrecerlo. Si el stock está en un programa de gestión o en un portal, vemos en la demo cómo leerlo.'),
+                 ('¿Da cuotas de financiación o tasa coches?', 'No da cifras que no le tocan. Recoge lo que necesita tu comercial (entrada, plazo, el coche que entrega con sus kilómetros y fotos) y se lo pasa para que la cuota y la tasación las dé una persona.'),
+                 ('¿Sirve también para motos?', 'Sí. Contesta igual por una moto que por un coche, con sus datos (cilindrada, si vale para el A2, kilómetros) y cita para verla.')]},
+    'academia': {
+        'slug': 'academias', 'menu': 'Academias', 'sector': 'Academia', 'quien': 'alumnos', 'persona': 'alumno',
+        'lo_tuyo': 'tus cursos',
+        'precio': {'caso': 'Ya trabajamos con una academia de idiomas de Barcelona.'},
+        'title': 'Agente de IA para academias de idiomas y oposiciones | Zenia',
+        'desc': 'Un agente de IA contesta el WhatsApp de tu academia en segundos: precios, horarios, matrícula y prueba de nivel, también de noche. Demo gratis en 48 h.',
+        'label': 'Para academias de oposiciones e idiomas',
+        'h1': ('Tu academia contesta precios y horarios', 'y reserva la prueba de nivel'),
+        'lead': 'Un ingeniero de nuestro equipo se mete en tu academia (tus cursos, tu web, cómo atiendes hoy y tus horarios) y monta un agente de IA conectado a todo eso. Empieza por el WhatsApp: contesta precios y horarios en segundos y reserva la prueba de nivel. Después crece hacia la matrícula, el seguimiento y la memoria de cada alumno.',
+        'tarjeta': ('Academias de oposiciones e idiomas', 'Precios de cursos, horarios, matrícula y prueba de nivel, contestados al momento.',
+                    ['Precios y horarios de tu web', 'Reserva de la prueba de nivel', 'Seguimiento antes de que empiece el grupo'],
+                    '¿Cuánto cuesta el inglés B2?', 'Te paso la cuota y la matrícula. ¿Qué nivel tienes ahora?'),
+        'dolor_h2': 'Lo que pasa hoy en el WhatsApp de una academia',
+        'dolores': [('Septiembre y enero', 'En los picos de matrícula, el WhatsApp se llena de las mismas preguntas justo cuando secretaría tiene más trabajo.'),
+                    ('Preguntan después de trabajar', 'Quien compara academias lo hace por la noche. Si nadie contesta, se matricula en la que sí lo hizo.'),
+                    ('Interesados que se pierden', 'Pidieron precio, no se apuntaron y nadie les volvió a escribir antes de que empezara el grupo.')],
+        'feats_h2': 'Lo que hace el agente en tu academia',
+        'feats': [('Precios, horarios y fechas de inicio', 'De cada curso, con la matrícula y lo que incluye, tal como están en tu web.'),
+                  ('Prueba de nivel o clase de prueba', 'La reserva en huecos reales y la recuerda el mismo día.'),
+                  ('Oposiciones', 'Temario, convocatoria, modalidad presencial u online y próximo grupo, con tu información.'),
+                  ('Matrícula paso a paso', 'Explica qué hace falta y deja la matrícula preparada para secretaría.'),
+                  ('Seguimiento a quien no se apuntó', 'Le vuelve a escribir antes de que empiece el grupo, con lo que preguntó.'),
+                  ('Lo especial, a secretaría', 'Descuentos, becas, convalidaciones o pagos fuera de lo normal pasan a una persona.')],
+        'faqs': [('¿Sirve para oposiciones y para idiomas a la vez?', 'Sí. El agente conoce cada curso por separado (precio, horarios, niveles, temario) y contesta según lo que pregunte cada persona.'),
+                 ('¿Puede reservar la prueba de nivel?', 'Sí, en los huecos que nos digas: en un calendario compartido o en tu programa de gestión, si se puede conectar. También puede reservar clases de prueba.'),
+                 ('¿Y si en septiembre escriben cien personas el mismo día?', 'Contesta a todas a la vez, sin colas. Secretaría solo ve las conversaciones que necesitan a una persona.')]},
 }
 
 FAQ_GENERAL = [
@@ -231,6 +363,24 @@ FAQ_GENERAL = [
     ('¿Cuánto cuesta?', 'Depende de tu volumen de conversaciones y de lo que haya que conectar. Después de enseñarte la demo con tu negocio te pasamos una propuesta cerrada, con el precio al mes.'),
     ('¿Cómo es la demo en 48 h?', 'Nos dejas la web de tu negocio y preparamos un agente con su información pública. Te mandamos un enlace para probarlo como si fueras un cliente, sin instalar nada.'),
 ]
+# Preguntas que se repiten en todas las páginas de nicho (además de las suyas y de FAQ_GENERAL).
+FAQ_NICHO = [
+    ('¿Cuánto tarda en estar funcionando?', 'La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días: lo que más puede alargarlo es la verificación del número de WhatsApp con Meta, que no depende de nosotros. En la propuesta te damos la fecha.'),
+    ('¿Se nota que es una IA?', 'Escribe como lo haría tu equipo: frases cortas, tu tono y respuestas concretas, nada de mensajes de manual. Aun así, no se hace pasar por una persona: si alguien lo pregunta, dice que es el asistente del negocio y le ofrece hablar con alguien del equipo.'),
+]
+
+
+def euros(n):
+    return f'{n:,}'.replace(',', '.') + ' €'
+
+
+def faq_precio(n):
+    if not (MOSTRAR_PRECIO and n.get('precio')):
+        return FAQ_GENERAL[4]
+    a, o = PRECIOS['agente'], PRECIOS['oficina']
+    return ('¿Cuánto cuesta?', f'La demo es gratis. El agente de WhatsApp cuesta {euros(a["alta"])} de puesta en marcha y {euros(a["mes"])} al mes para una sede '
+            f'({euros(a["alta_sedes"])} y {euros(a["mes_sedes"])} al mes con dos o tres sedes). La «Oficina de IA», con hasta cuatro agentes conectados a lo tuyo, '
+            f'{euros(o["alta"])} y {euros(o["mes"])} al mes. El primer mes de cuota es gratis. Precios sin IVA, con un compromiso mínimo de tres meses.')
 
 
 # ---------------------------------------------------------------- piezas
@@ -433,6 +583,62 @@ PANELES = {
                     ('Cambiar prácticas por chat', 'Solo con 24 h de antelación.', 1),
                     ('Seguimiento a quien no se matriculó', 'A los 3 días, con lo que preguntó.', 1),
                     ('Avisos de examen', 'El día antes, con hora y lugar.', 0)]},
+    'compraventa': {
+        'marca': 'Tu compraventa', 'fichas': 'Compradores', 'agenda': 'Visitas',
+        'convs': [('Miguel T.', 'esc', 'Tasación', 'Entrega su León de 2015'),
+                  ('Javier Gómez', 'cita', 'Visita', 'Golf blanco · lunes 17:00'),
+                  ('Álvaro S.', 'ok', 'Respondido', '¿SUV por menos de 15.000 €?'),
+                  ('+34 6•• ••• 519', 'ok', 'Respondido', '¿Motos para el A2?'),
+                  ('Nerea P.', 'esc', 'Comercial', 'Financiación a 60 meses')],
+        'hilo': [('in', 'Hola, ¿sigue disponible el Golf blanco de 2019?'), ('out', 'Sí: Golf 1.5 TSI de 2019, 68.000 km, 16.900 €. Revisado y con un año de garantía.'),
+                 ('in', '¿Se puede ver mañana por la tarde?'), ('out', 'Claro: lunes a las 17:00 o a las 18:30, o martes a las 17:30.'),
+                 ('in', 'Lunes a las 17. Soy Javier Gómez'), ('out', 'Hecho, Javier: lunes a las 17:00 para ver el Golf. Te lo recuerdo por la mañana.')],
+        'tag': 'Visita creada · VW Golf 2019 · origen: anuncio',
+        'kpis': [('Contactos esta semana', '46'), ('Visitas citadas por el agente', '12'), ('Pasados al comercial', '9'), ('Tasaciones pedidas', '5')],
+        'agenda_cols': ['Cuándo', 'Comprador', 'Vehículo', 'Motivo', 'Comercial', 'Estado'],
+        'agenda_rows': [['Lun 17:00', 'Javier Gómez', 'VW Golf 2019 · 16.900 €', 'Ver y probar', 'Rubén', ('cita', 'Por el agente')],
+                        ['Lun 18:30', 'Nerea Prieto', 'Toyota C-HR 2020 · 21.500 €', 'Financiación', 'Rubén', ('esc', 'Comercial')],
+                        ['Mar 10:00', 'Miguel Torres', 'Seat León 2015 (el suyo)', 'Tasación', 'Ana', ('esc', 'Tasador')],
+                        ['Mar 12:00', 'Álvaro Sanz', 'Kia Sportage 2018 · 14.900 €', 'Ver y probar', 'Ana', ('ok', 'Confirmada')],
+                        ['Mar 17:30', 'Lucía Vega', 'Yamaha MT-07 2021 · 6.400 €', 'Ver y probar', 'Rubén', ('cita', 'Por el agente')]],
+        'fichas_cols': ['Comprador', 'Le interesa', 'Presupuesto', 'Financia', 'Entrega su coche', 'Origen'],
+        'fichas_rows': [['Javier Gómez', 'VW Golf 2019', 'Hasta 17.000 €', 'Sí', 'Seat Ibiza 2012', 'Anuncio'],
+                        ['Nerea Prieto', 'Toyota C-HR 2020', 'Cuota de 300 €', 'Sí', 'No', 'WhatsApp'],
+                        ['Álvaro Sanz', 'SUV', 'Hasta 15.000 €', 'Por ver', 'No', 'Google'],
+                        ['Lucía Vega', 'Moto A2', 'Hasta 7.000 €', 'No', 'No', 'Instagram']],
+        'toggles': [('Contestar con el stock de tu web', 'Precio, año y kilómetros de cada vehículo.', 1),
+                    ('Citar visitas y pruebas', 'En los huecos de la exposición.', 1),
+                    ('Recordatorio de la visita', 'Esa misma mañana, con opción de cambiarla.', 1),
+                    ('Pasar financiación y tasación al comercial', 'Con los datos ya recogidos.', 1),
+                    ('Avisar si entra un coche parecido', 'A quien preguntó por uno que ya se vendió.', 0)]},
+    'academia': {
+        'marca': 'Tu academia', 'fichas': 'Alumnos', 'agenda': 'Pruebas',
+        'convs': [('Pablo M.', 'esc', 'Secretaría', '¿Convalidan el B2 oficial?'),
+                  ('Lucía Ferrer', 'cita', 'Prueba', 'Prueba de nivel · martes 18:00'),
+                  ('Sergio R.', 'ok', 'Respondido', '¿Temario de Policía Nacional?'),
+                  ('+34 6•• ••• 384', 'ok', 'Respondido', '¿Horarios de tarde?'),
+                  ('Elena V.', 'cita', 'Matrícula', 'Grupo de francés A2')],
+        'hilo': [('in', 'Hola, ¿cuánto cuesta el inglés para sacarme el B2?'), ('out', 'El B2 es en grupo, 4 horas a la semana. Te paso la cuota y la matrícula. ¿Qué nivel tienes ahora?'),
+                 ('in', 'Creo que un B1'), ('out', 'Lo mejor es la prueba de nivel: es gratis. ¿Te va el martes a las 18:00?'),
+                 ('in', 'Sí. Me llamo Lucía Ferrer'), ('out', 'Apuntada, Lucía: prueba de nivel el martes a las 18:00.')],
+        'tag': 'Prueba de nivel creada · inglés B2 · origen: Google',
+        'kpis': [('Interesados esta semana', '37'), ('Pruebas de nivel reservadas', '14'), ('Matrículas de la semana', '9'), ('En seguimiento', '11')],
+        'agenda_cols': ['Cuándo', 'Alumno', 'Curso', 'Tipo', 'Profesor', 'Estado'],
+        'agenda_rows': [['Mar 18:00', 'Lucía Ferrer', 'Inglés B2', 'Prueba de nivel', 'Kate', ('cita', 'Por el agente')],
+                        ['Mar 19:00', 'Elena Vidal', 'Francés A2', 'Clase de prueba', 'Claire', ('ok', 'Confirmada')],
+                        ['Mié 17:00', 'Sergio Ruiz', 'Policía Nacional', 'Entrevista', 'Andrés', ('cita', 'Por el agente')],
+                        ['Mié 18:30', 'Pablo Marín', 'Inglés C1', 'Convalidación', 'Secretaría', ('esc', 'Secretaría')],
+                        ['Jue 19:30', 'Irene Gil', 'Alemán A1', 'Prueba de nivel', 'Jonas', ('ok', 'Confirmada')]],
+        'fichas_cols': ['Alumno', 'Curso de interés', 'Nivel', 'Grupo', 'Estado', 'Origen'],
+        'fichas_rows': [['Lucía Ferrer', 'Inglés B2', 'B1 (por confirmar)', 'Sin grupo', 'Prueba el martes', 'Google'],
+                        ['Sergio Ruiz', 'Policía Nacional', 'No aplica', 'Enero', 'Interesado', 'Instagram'],
+                        ['Elena Vidal', 'Francés A2', 'A1', 'Martes y jueves', 'Matriculada', 'WhatsApp'],
+                        ['Pablo Marín', 'Inglés C1', 'B2 oficial', 'Sin grupo', 'Secretaría', 'Recomendación']],
+        'toggles': [('Contestar precios y horarios', 'Con la matrícula y lo que incluye cada curso.', 1),
+                    ('Reservar la prueba de nivel', 'En los huecos de cada profesor.', 1),
+                    ('Recordatorio de la prueba o la clase', 'El mismo día, con opción de cambiarla.', 1),
+                    ('Seguimiento a quien no se matriculó', 'Antes de que empiece el grupo.', 1),
+                    ('Avisar de plazas libres', 'A quien se quedó sin grupo.', 0)]},
 }
 
 CRM_PASOS = {
@@ -442,6 +648,10 @@ CRM_PASOS = {
                (4, 'Estado: listo para recoger · aviso enviado'), (5, 'Al jefe de taller: ruido en la dirección')],
     'autoescuela': [(0, 'Nuevo interesado: WhatsApp · 22:55'), (1, 'Interés: pack de 15 prácticas'), (3, 'Alumna creada: Marta Ruiz · matrícula viernes'),
                     (4, 'Recordatorio enviado: traer DNI'), (5, 'A secretaría: teórico suspendido en otra autoescuela')],
+    'compraventa': [(0, 'Nuevo comprador: WhatsApp · 22:30'), (1, 'Interés: VW Golf 2019 · 16.900 €'), (3, 'Visita: lunes 17:00 · ver y probar el Golf'),
+                    (4, 'Recordatorio enviado · visita confirmada'), (5, 'Al comercial: tasación del Ibiza y financiación')],
+    'academia': [(0, 'Nuevo interesado: WhatsApp · 21:50'), (1, 'Interés: inglés B2 · dice tener B1'), (3, 'Prueba de nivel: martes 18:00'),
+                 (4, 'Recordatorio enviado · prueba confirmada'), (5, 'A secretaría: descuento por hermanos')],
 }
 
 
@@ -560,19 +770,71 @@ def integraciones():
 
 def precio():
     return f'''<section class="band" id="precio"><div class="wrap"><div class="price">
-<div><span class="label">Precio a medida</span><h2>Cada negocio es distinto. Tu precio también.</h2>
-<p class="lead">No vendemos planes cerrados. Primero te enseñamos la demo con tu negocio; después te pasamos una propuesta cerrada: qué hace el agente, qué se conecta y cuánto cuesta al mes.</p>
+<div><span class="label">Precio</span><h2>{'Desde 149 € al mes. <em>Sin sorpresas.</em>' if MOSTRAR_PRECIO else 'Cada negocio es distinto. Tu precio también.'}</h2>
+<p class="lead">{'El agente de WhatsApp: 390 € de puesta en marcha y 149 € al mes por sede. La Oficina de IA, con hasta cuatro agentes conectados a tu negocio: 1.490 € y 349 € al mes. Sin IVA, primer mes gratis y compromiso de solo 3 meses. Antes de nada, te enseñamos la demo con tu negocio.' if MOSTRAR_PRECIO else 'No vendemos planes cerrados. Primero te enseñamos la demo con tu negocio; después te pasamos una propuesta cerrada: qué hace el agente, qué se conecta y cuánto cuesta al mes.'}</p>
 <div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo</a><a class="btn btn-wa" href="{E(wa('Hola, quiero ver una propuesta de Zenia para mi negocio'))}" target="_blank" rel="noopener">{WA_ICO}Escríbenos por WhatsApp</a></div>
 <p class="check">Te respondemos en menos de 24 h · Sin compromiso</p></div>
-<ul><li><span><b>Según tu volumen</b>Pagas por lo que tu negocio necesita, no por un plan que te sobra.</span></li>
+<ul><li><span><b>Un ingeniero, no una plantilla</b>Alguien de nuestro equipo se mete en tu negocio y monta el agente sobre lo tuyo.</span></li>
 <li><span><b>Hecho con tu información</b>Precios, horarios y normas de tu negocio, revisados por ti antes de activarlo.</span></li>
 <li><span><b>Acompañamiento cercano</b>En español y por WhatsApp, con alguien que conoce tu caso.</span></li></ul>
 </div></div></section>
 '''
 
 
-def form_demo(sector=None, quien='clientes'):
-    opts = ''.join(f'<option{" selected" if s == sector else ""}>{s}</option>' for s in ['Clínica', 'Taller', 'Autoescuela', 'Otro'])
+def precio_nicho(n):
+    """Precio en prosa, a dos columnas. Solo si MOSTRAR_PRECIO y el nicho lleva bloque de precio."""
+    p = n.get('precio')
+    if not (MOSTRAR_PRECIO and p):
+        return ''
+    a, o = PRECIOS['agente'], PRECIOS['oficina']
+    s = n['sector'].lower()
+    caso = f'<li><span><b>Caso real</b>{E(p["caso"])}</span></li>' if p.get('caso') else ''
+    return f'''<section class="band" id="precio"><div class="wrap"><div class="price">
+<div><span class="label">Precio</span><h2>Tu agente de WhatsApp, desde {E(euros(a["mes"]))} al mes</h2>
+<p class="lead">Montar un agente así suele costar miles de euros. Lo hacemos por menos porque lo construimos sobre tu web en días, no en meses. Y antes de pagar nada, te preparamos gratis la demo con la web de tu {E(s)} en 48 horas.</p>
+<p class="muted" style="margin:16px 0 0;max-width:58ch">Precios sin IVA. El primer mes de cuota es gratis y el compromiso mínimo es de tres meses.</p>
+<div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo gratis</a><a class="btn btn-wa" href="{E(wa(f'Hola, quiero ver Zenia para mi {s}'))}" target="_blank" rel="noopener">{WA_ICO}Escríbenos por WhatsApp</a></div></div>
+<ul><li><span><b>{E(a["nombre"])}</b>{E(euros(a["alta"]))} de puesta en marcha y {E(euros(a["mes"]))} al mes, para una sede. Con dos o tres sedes, {E(euros(a["alta_sedes"]))} y {E(euros(a["mes_sedes"]))} al mes. Contesta en segundos con {E(n.get("lo_tuyo", "tu información"))}, cierra la visita y lo deja todo en tu CRM.</span></li>
+<li><span><b>{E(o["nombre"])}</b>{E(euros(o["alta"]))} de puesta en marcha y {E(euros(o["mes"]))} al mes. Montamos hasta cuatro agentes conectados a lo tuyo y trabajando juntos: WhatsApp, agenda, seguimiento comercial y memoria de cada {E(n["persona"])}.</span></li>
+{caso}</ul>
+</div></div></section>
+'''
+
+
+def como_trabajamos(n):
+    s = n['sector'].lower()
+    pasos = [('Nos metemos en tu negocio', f'Vemos tu web, {n.get("lo_tuyo", "tu información")}, cómo atiendes hoy por WhatsApp y tus horarios, antes de montar nada.'),
+             ('Construimos sobre tus datos reales', f'En 48 horas tienes una demo hecha con tu web, para probarla como lo haría uno de tus {n["quien"]}.'),
+             ('Lo dejamos funcionando', 'Conectado a tu WhatsApp, tu agenda y tu CRM. Antes de activarlo, lo revisas tú.'),
+             ('Seguimos ajustándolo cada semana', f'Con lo que de verdad preguntan tus {n["quien"]}. Cuando el WhatsApp va solo, lo llevamos a la agenda, al seguimiento comercial y a la memoria de cada {n["persona"]}.')]
+    li = ''.join(f'<li><i>{i}</i><span><b>{E(a)}</b>{E(b)}</span></li>' for i, (a, b) in enumerate(pasos, 1))
+    return f'''<section class="band" id="como-trabajamos"><div class="wrap"><div class="demo-box">
+<div><span class="label">Cómo trabajamos</span><h2>Sin plantillas: trabajamos dentro de tu {E(s)}</h2>
+<p class="lead">Otros te dan una herramienta y te dejan solo con ella. Nosotros montamos los agentes sobre lo que ya tienes y nos quedamos ajustándolos contigo.</p></div>
+<ol class="how-demo" style="margin-top:0">{li}</ol>
+</div></div></section>
+'''
+
+
+def service_ld(n, canon):
+    t = n['tarjeta'][0]
+    d = {'@context': 'https://schema.org', '@type': 'Service', 'name': f'Agente de IA para el WhatsApp de {t[0].lower() + t[1:]}',
+         'serviceType': 'Agente de IA para WhatsApp con agenda y CRM', 'description': n['desc'], 'url': canon, 'inLanguage': 'es',
+         'areaServed': {'@type': 'Country', 'name': 'España'}, 'audience': {'@type': 'BusinessAudience', 'audienceType': t},
+         'provider': {'@type': 'Organization', '@id': 'https://zeniapartners.com/#organization', 'name': 'Zenia Partners', 'url': 'https://zeniapartners.com/'}}
+    if MOSTRAR_PRECIO and n.get('precio'):
+        a, o = PRECIOS['agente'], PRECIOS['oficina']
+        def oferta(nombre, alta, mes):
+            return {'@type': 'Offer', 'name': nombre, 'price': str(alta), 'priceCurrency': 'EUR', 'priceSpecification': [
+                {'@type': 'PriceSpecification', 'name': 'Puesta en marcha', 'price': str(alta), 'priceCurrency': 'EUR', 'valueAddedTaxIncluded': False},
+                {'@type': 'UnitPriceSpecification', 'name': 'Cuota mensual', 'price': str(mes), 'priceCurrency': 'EUR', 'unitText': 'MONTH', 'valueAddedTaxIncluded': False}]}
+        d['offers'] = [oferta(f'{a["nombre"]} (una sede)', a['alta'], a['mes']), oferta(f'{a["nombre"]} (dos o tres sedes)', a['alta_sedes'], a['mes_sedes']),
+                       oferta(f'{o["nombre"]} (hasta cuatro agentes)', o['alta'], o['mes'])]
+    return f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>'
+
+
+def form_demo(sector=None, quien='clientes', sectores=('Clínica', 'Taller', 'Autoescuela', 'Otro')):
+    opts = ''.join(f'<option{" selected" if s == sector else ""}>{s}</option>' for s in sectores)
     return f'''<section class="band alt" id="demo"><div class="wrap"><div class="demo-box">
 <div><span class="label">Tu demo en 48 h</span><h2>Pruébalo con tu negocio antes de decidir nada</h2>
 <p class="lead">Déjanos tu web y tu contacto. Preparamos el agente con la información pública de tu negocio y te mandamos un enlace para probarlo como lo harían tus {E(quien)}.</p>
@@ -696,8 +958,9 @@ def mas_sectores():
 # ---------------------------------------------------------------- páginas
 def portada():
     canon = 'https://zeniapartners.com/es/'
-    datos = {'negocios': NEGOCIOS, 'guion': GUION['clinica']}
-    org = json.dumps({'@context': 'https://schema.org', '@type': ['Organization', 'ProfessionalService'], '@id': 'https://zeniapartners.com/#organization',
+    datos = {'negocios': {k: NEGOCIOS[k] for k in PORTADA_NICHOS}, 'guion': GUION['clinica']}
+    org_f = os.path.join(AQUI, 'org-es.json')  # el JSON-LD de la organización tal como está publicado
+    org = json.dumps(json.load(open(org_f, encoding='utf-8')), ensure_ascii=False) if os.path.exists(org_f) else json.dumps({'@context': 'https://schema.org', '@type': ['Organization', 'ProfessionalService'], '@id': 'https://zeniapartners.com/#organization',
                       'name': 'Zenia Partners', 'url': 'https://zeniapartners.com/', 'logo': 'https://zeniapartners.com/assets/logos/zenia-logo.png',
                       'email': 'fabrizzio.zelada@zeniapartners.com', 'areaServed': ['ES', 'LATAM'],
                       'description': 'Agentes de IA para el WhatsApp de negocios, con agenda y CRM a medida.'}, ensure_ascii=False)
@@ -707,7 +970,7 @@ def portada():
     cuerpo = (h + nav(True) + '<main id="main">'
               + hero('Agentes de IA para WhatsApp', 'Tu WhatsApp atiende, agenda y', 'vende 24/7',
                      'Zenia pone un agente de IA en el WhatsApp de tu negocio. Contesta en segundos con tu información, reserva en tu agenda y deja cada conversación en tu CRM. Lo que necesita a una persona, te lo pasa.',
-                     list(NICHOS.keys()), NEGOCIOS['clinica']['nombre'])
+                     PORTADA_NICHOS, NEGOCIOS['clinica']['nombre'])
               + logos() + cards_producto()
               + f'''<section class="band alt" id="soluciones"><div class="wrap"><div class="head"><span class="label">Soluciones por sector</span>
 <h2>Hecho para negocios que viven del WhatsApp</h2><p class="lead">Cada sector pregunta cosas distintas. El agente llega sabiendo las de tu negocio.</p></div>
@@ -715,7 +978,7 @@ def portada():
 <p class="other">¿Otro sector? Restaurantes, inmobiliarias, gimnasios o despachos: <a href="{E(wa('Hola, quiero ver si Zenia encaja en mi sector'))}" target="_blank" rel="noopener">escríbenos y lo vemos</a>.</p></div></section>
 '''
               + como_funciona('clinica', 'Una cita completa, sin que toques el móvil').replace('band alt', 'band')
-              + producto(list(NICHOS.keys())) + cifras() + casos() + integraciones() + precio() + form_demo()
+              + producto(PORTADA_NICHOS) + cifras() + casos() + integraciones() + precio() + form_demo()
               + faq(FAQ_GENERAL) + final('¿Lo vemos con tu negocio?', 'Te enseñamos la demo con tu información en 48 h. Sin compromiso.')
               + mas_sectores() + '</main>' + footer() + scripts(datos))
     return cuerpo
@@ -726,7 +989,9 @@ def nicho(k):
     canon = f'https://zeniapartners.com/es/{n["slug"]}/'
     datos = {'negocios': {k: NEGOCIOS[k]}, 'guion': GUION[k]}
     otros = ''.join(f'<a class="btn btn-ghost" href="{PRE}/es/{NICHOS[o]["slug"]}/">{E(NICHOS[o]["menu"])}</a>' for o in NICHOS if o != k)
-    h = head(n['title'], n['desc'], canon, og=f"og-z2-{n['slug']}.jpg")
+    h = head(n['title'], n['desc'], canon, service_ld(n, canon), og=f"og-z2-{n['slug']}.jpg")
+    fde = 'lo_tuyo' in n  # páginas con el enfoque «un ingeniero de nuestro equipo dentro de tu negocio»
+    sectores = [NICHOS[o]['sector'] for o in NICHOS] + ['Otro']
     return (h + nav(False) + '<main id="main">'
             + hero(n['label'], n['h1'][0], n['h1'][1], n['lead'], None, NEGOCIOS[k]['nombre'], foto=False).replace('<h1>', '<h1 class="largo">', 1)
             + f'''<section class="band"><div class="wrap"><div class="head"><span class="label">El problema</span><h2>{E(n['dolor_h2'])}</h2></div>
@@ -734,9 +999,10 @@ def nicho(k):
 <section class="band alt"><div class="wrap"><div class="head"><span class="label">Qué hace</span><h2>{E(n['feats_h2'])}</h2></div>
 <div class="feats">{''.join(f'<div class="feat"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in n['feats'])}</div></div></section>
 '''
-            + como_funciona(k, 'Así lo vive tu ' + {'clinica': 'paciente', 'taller': 'cliente', 'autoescuela': 'alumno'}[k]).replace('band alt', 'band')
-            + producto([k]) + integraciones() + form_demo(n['sector'], n['quien'])
-            + faq(n['faqs'] + FAQ_GENERAL[:4] + FAQ_GENERAL[5:])
+            + (como_trabajamos(n) if fde else '')
+            + (como_funciona(k, 'Así lo vive tu ' + n['persona']) if fde else como_funciona(k, 'Así lo vive tu ' + n['persona']).replace('band alt', 'band'))
+            + producto([k]) + integraciones() + precio_nicho(n) + form_demo(n['sector'], n['quien'], sectores)
+            + faq(n['faqs'] + ([faq_precio(n)] + FAQ_NICHO if fde else []) + FAQ_GENERAL[:4] + FAQ_GENERAL[5:])
             + f'''<section class="band" style="padding-top:0"><div class="wrap center"><p class="muted" style="margin:0 0 14px">También trabajamos con</p><div class="btns" style="margin-top:0">{otros}<a class="btn btn-ghost" href="{PRE}/es/">Todos los sectores</a></div></div></section>
 '''
             + final(f'¿Lo vemos con tu {n["sector"].lower()}?', 'Te enseñamos la demo con tu información en 48 h. Sin compromiso.')
@@ -776,7 +1042,7 @@ def caso_migrafacil():
 <p class="cm-nota">Diego y los comentarios que aparecen en el vídeo son ejemplos ilustrativos. Las cifras son reales, de noviembre de 2026.</p></div></section>
 '''
             + form_demo() + final('Tu audiencia ya existe. Falta el sistema.', 'Te enseñamos la demo con la información de tu negocio en 48 h. Sin compromiso.')
-            + '</main>' + footer() + scripts({'negocios': NEGOCIOS, 'guion': GUION['clinica']}))
+            + '</main>' + footer() + scripts({'negocios': {k: NEGOCIOS[k] for k in PORTADA_NICHOS}, 'guion': GUION['clinica']}))
 
 
 def escribir(ruta, txt):

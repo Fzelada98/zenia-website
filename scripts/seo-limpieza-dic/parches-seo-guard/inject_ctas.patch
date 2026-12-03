@@ -1,0 +1,51 @@
+--- ~/.zenia-seo-guard/inject_ctas.py	2026-12-03 16:29:34
++++ ~/.zenia-seo-guard/inject_ctas.py	2026-12-03 16:29:34
+@@ -66,6 +66,15 @@
+ def git(*args, **kw):
+     env = dict(os.environ, GIT_ASKPASS=ASKPASS, GIT_TERMINAL_PROMPT="0")
+     return subprocess.run(["git"] + list(args), env=env, **kw)
++
++
++def excluidas():
++    """seo/excluidas.txt (limpieza SEO del 3-dic-2026): rutas fusionadas (redirecciones) y en noindex."""
++    try:
++        return {l.split('\t')[0].lstrip('/') for l in open('seo/excluidas.txt', encoding='utf-8')
++                if l.strip() and not l.startswith('#')}
++    except FileNotFoundError:
++        return set()
+ 
+ 
+ def fetch_con_reintentos(intentos=5, espera=60):
+@@ -146,6 +155,7 @@
+         FLOAT = open(canon, encoding="utf-8").read()
+ 
+     tocados = []
++    EXCL = excluidas()
+     # 18-nov-2026: los avisos de leads van al registro propio de Zenia (zenia-leads), no a Gaia.
+     # Si alguna página o generador reaparece con la dirección antigua (una plantilla vieja, una
+     # copia restaurada), se corrige aquí sola en la siguiente pasada.
+@@ -160,6 +170,7 @@
+     for f in sorted(glob.glob("blog/*.html")):
+         if os.path.basename(f) == "index.html": continue
+         src = open(f, encoding='utf-8').read(); orig = src
++        if 'name="zenia-fusionada"' in src: continue   # redirección de una fusión SEO: no se toca
+         slug = os.path.basename(f)
+         h1 = re.search(r'<h1[^>]*>(.*?)</h1>', src, re.S)
+         tema = hm.unescape(re.sub(r'<[^>]+>', '', h1.group(1))).strip() if h1 else 'este tema'
+@@ -184,7 +195,7 @@
+             cand = [(f"es/crm-{v}.html", f'CRM con IA para {nombre}', 'Agente de IA por WhatsApp 24/7 + CRM. Implementación completa, desde €297/mes.'),
+                     (f"es/crm-{v}-madrid.html", f'CRM con IA para {nombre} en Madrid', f'Implementación local para {nombre.lower()} en Madrid. Demo gratuita por WhatsApp.'),
+                     (f"es/crm-{v}-barcelona.html", f'CRM con IA para {nombre} en Barcelona', f'Implementación local para {nombre.lower()} en Barcelona. Demo gratuita por WhatsApp.')]
+-            enlaces = [f'  <a href="/{c}">{t}<span>{d}</span></a>' for c, t, d in cand if os.path.exists(c)]
++            enlaces = [f'  <a href="/{c}">{t}<span>{d}</span></a>' for c, t, d in cand if os.path.exists(c) and c not in EXCL]
+             if not enlaces:
+                 enlaces = ['  <a href="/es/">Zenia: CRM con IA + WhatsApp<span>Agente de IA por WhatsApp 24/7 + CRM. Desde €297/mes.</span></a>']
+             bloque = ('\n<div class="blog-related" data-zenia-money-links="1">\n'
+@@ -222,6 +233,7 @@
+     # landings /es/ nuevas sin CTA
+     for f in sorted(glob.glob("es/*.html")):
+         src = open(f, encoding='utf-8').read(); orig = src
++        if 'name="zenia-fusionada"' in src: continue   # redirección de una fusión SEO: no se toca
+         if 'wa.me' in src and 'sendBeacon' in src: continue
+         h1 = re.search(r'<h1[^>]*>(.*?)</h1>', src, re.S)
+         tema = hm.unescape(re.sub(r'<[^>]+>', '', h1.group(1))).strip() if h1 else 'vuestros servicios'

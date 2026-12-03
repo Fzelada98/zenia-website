@@ -9,14 +9,14 @@
   var EN = (doc.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
   var T = EN ? {
     dias: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-    horas: { clinica: ['10:30 am', '5:00 pm', '12:00 pm'], taller: ['9:00 am', '4:30 pm', '11:00 am'], autoescuela: ['6:00 pm', '11:00 am', '7:00 pm'] },
+    horas: { clinica: ['10:30 am', '5:00 pm', '12:00 pm'], taller: ['9:00 am', '4:30 pm', '11:00 am'], autoescuela: ['6:00 pm', '11:00 am', '7:00 pm'], compraventa: ['5:00 pm', '11:00 am', '6:30 pm'], academia: ['6:00 pm', '5:00 pm', '7:30 pm'] },
     manana: 'tomorrow', el: '', a: ' at ', hoy: 'Today', escribiendo: 'typing…', linea: 'online',
     nombre: 'What name should I book it under?', cliente: 'Laura Gomez',
     listo: function (c, h) { return 'Done, Laura: ' + c + (h.indexOf('tomorrow') === 0 ? ' ' : ' on ') + h + '. I\'ll send you a reminder here the day before.'; },
     otra: 'Start again', locale: 'en'
   } : {
     dias: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'],
-    horas: { clinica: ['10:30', '17:00', '12:00'], taller: ['9:00', '16:30', '11:00'], autoescuela: ['18:00', '11:00', '19:00'] },
+    horas: { clinica: ['10:30', '17:00', '12:00'], taller: ['9:00', '16:30', '11:00'], autoescuela: ['18:00', '11:00', '19:00'], compraventa: ['17:00', '11:00', '18:30'], academia: ['18:00', '17:00', '19:30'] },
     manana: 'mañana', el: 'el ', a: ' a las ', hoy: 'Hoy', escribiendo: 'escribiendo…', linea: 'en línea',
     nombre: '¿A nombre de quién lo reservo?', cliente: 'Laura Gómez', listo: function (c, h) { return 'Listo, Laura: ' + c + ' ' + h + '. Te mando un recordatorio por aquí el día antes.'; },
     otra: 'Volver a empezar', locale: 'es'

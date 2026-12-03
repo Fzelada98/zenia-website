@@ -1,0 +1,182 @@
+{
+ "@context": "https://schema.org",
+ "@type": [
+  "Organization",
+  "ProfessionalService"
+ ],
+ "@id": "https://zeniapartners.com/#organization",
+ "name": "Zenia Partners",
+ "alternateName": [
+  "ZENIA",
+  "Zenia"
+ ],
+ "url": "https://zeniapartners.com/",
+ "logo": "https://zeniapartners.com/assets/logos/zenia-logo.png",
+ "image": "https://zeniapartners.com/assets/images/og-home-es.jpg",
+ "description": "Zenia Partners es una agencia de inteligencia artificial con sede en Madrid que construye CRM a medida y agentes de IA que atienden, agendan y venden por WhatsApp para pymes de España y Latinoamérica. Cada agente se conecta al WhatsApp Business API y a las herramientas que el negocio ya usa. La implantación lleva unas cinco semanas y los planes empiezan en 297 € al mes.",
+ "slogan": "CRM a medida y agentes de IA por WhatsApp",
+ "foundingDate": "2025",
+ "founder": {
+  "@type": "Person",
+  "name": "Fabrizzio Zelada Uriarte",
+  "jobTitle": "Fundador",
+  "sameAs": [
+   "https://www.linkedin.com/in/fabrizziozelada/"
+  ]
+ },
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Madrid",
+  "addressCountry": "ES"
+ },
+ "areaServed": [
+  {
+   "@type": "Country",
+   "name": "España"
+  },
+  {
+   "@type": "Country",
+   "name": "Perú"
+  },
+  {
+   "@type": "Country",
+   "name": "México"
+  },
+  {
+   "@type": "Country",
+   "name": "Colombia"
+  },
+  {
+   "@type": "Country",
+   "name": "Chile"
+  },
+  {
+   "@type": "Country",
+   "name": "Argentina"
+  },
+  {
+   "@type": "Country",
+   "name": "Ecuador"
+  },
+  {
+   "@type": "Country",
+   "name": "Uruguay"
+  },
+  {
+   "@type": "Country",
+   "name": "Bolivia"
+  },
+  {
+   "@type": "Country",
+   "name": "Estados Unidos"
+  }
+ ],
+ "email": "fabrizzio.zelada@zeniapartners.com",
+ "contactPoint": [
+  {
+   "@type": "ContactPoint",
+   "contactType": "sales",
+   "email": "fabrizzio.zelada@zeniapartners.com",
+   "url": "https://wa.me/34677612799",
+   "availableLanguage": [
+    "es",
+    "en"
+   ]
+  }
+ ],
+ "sameAs": [
+  "https://www.linkedin.com/company/zenia-partners/",
+  "https://www.instagram.com/zeniapartners"
+ ],
+ "knowsAbout": [
+  "CRM a medida",
+  "agentes de IA",
+  "WhatsApp Business API",
+  "automatización de WhatsApp",
+  "automatización de citas y reservas",
+  "recuperación de clientes inactivos",
+  "IA para pymes",
+  "desarrollo de SaaS con IA"
+ ],
+ "priceRange": "149 € - 349 € / mes",
+ "hasOfferCatalog": {
+  "@type": "OfferCatalog",
+  "name": "Servicios de Zenia Partners",
+  "itemListElement": [
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "CRM a medida",
+     "description": "CRM diseñado alrededor de cómo vende y atiende cada negocio, con ficha de cliente, historial y seguimiento automático."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Agente de IA por WhatsApp",
+     "description": "Agente propio sobre WhatsApp Business API que responde en segundos las 24 horas, cualifica, agenda, confirma y recupera clientes."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Automatización de citas, reservas y campañas",
+     "description": "Recordatorios, confirmaciones, reactivación de clientes inactivos y campañas por WhatsApp."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Desarrollo de plataformas SaaS a medida",
+     "description": "Productos y paneles propios con IA en el centro, del diseño al despliegue."
+    }
+   },
+   {
+    "@type": "Offer",
+    "name": "Agente de WhatsApp (una sede)",
+    "price": "149",
+    "priceCurrency": "EUR",
+    "description": "Agente de IA sobre WhatsApp Business montado por un ingeniero de nuestro equipo con la información del negocio. Puesta en marcha de 390 €, sin IVA.",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": "149",
+     "priceCurrency": "EUR",
+     "unitText": "MONTH",
+     "valueAddedTaxIncluded": false
+    }
+   },
+   {
+    "@type": "Offer",
+    "name": "Agente de WhatsApp (2 o 3 sedes)",
+    "price": "199",
+    "priceCurrency": "EUR",
+    "description": "El mismo agente para negocios con 2 o 3 sedes. Puesta en marcha de 590 €, sin IVA.",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": "199",
+     "priceCurrency": "EUR",
+     "unitText": "MONTH",
+     "valueAddedTaxIncluded": false
+    }
+   },
+   {
+    "@type": "Offer",
+    "name": "Oficina de IA",
+    "price": "349",
+    "priceCurrency": "EUR",
+    "description": "Un ingeniero de nuestro equipo monta hasta cuatro agentes conectados al negocio: WhatsApp, agenda, seguimiento comercial y memoria de cada cliente. Puesta en marcha de 1.490 €, sin IVA.",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": "349",
+     "priceCurrency": "EUR",
+     "unitText": "MONTH",
+     "valueAddedTaxIncluded": false
+    }
+   }
+  ]
+ }
+}

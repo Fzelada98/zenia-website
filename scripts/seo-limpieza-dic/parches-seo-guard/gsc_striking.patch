@@ -1,0 +1,29 @@
+--- ~/.zenia-seo-guard/gsc_striking.py	2026-12-03 16:29:34
++++ ~/.zenia-seo-guard/gsc_striking.py	2026-12-03 16:29:34
+@@ -55,6 +55,26 @@
+     r.raise_for_status()
+     rows = r.json().get("rows", [])
+ 
++    # seo/excluidas.txt (limpieza SEO del 3-dic-2026): una página fusionada cuenta como su ganadora
++    # y las que están en noindex no se refrescan ni se proponen para contenido nuevo
++    excl = {}
++    try:
++        for l in open(os.path.join(REPO, "seo", "excluidas.txt"), encoding="utf-8"):
++            if l.strip() and not l.startswith("#"):
++                c = l.rstrip("\n").split("\t")
++                excl["https://zeniapartners.com" + c[0]] = ("https://zeniapartners.com" + c[2]) if len(c) > 2 else None
++    except FileNotFoundError:
++        pass
++    filas = []
++    for x in rows:
++        q, p = x["keys"]
++        if p in excl:
++            if excl[p] is None:
++                continue
++            x = dict(x, keys=[q, excl[p]])
++        filas.append(x)
++    rows = filas
++
+     striking = [x for x in rows
+                 if 4 <= x["position"] <= 30 and x["impressions"] >= 3]
+     striking.sort(key=lambda x: -x["impressions"])

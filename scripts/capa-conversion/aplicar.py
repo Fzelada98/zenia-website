@@ -315,6 +315,8 @@ def cabecera(tipo, hoja, neg, wa_url):
 
 # ---------------------------------------------------------------- tipos de página
 def tipo_de(ruta, h):
+    if 'name="zenia-fusionada"' in h:
+        return None              # redirección de una fusión SEO (seo/excluidas.txt): no se toca
     base = os.path.basename(ruta)
     if ruta == 'blog/index.html':
         return 'indice'

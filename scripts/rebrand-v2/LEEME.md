@@ -20,3 +20,13 @@ demo como llamada a la acción), nunca su logo, textos ni clientes.
 - **14-nov-2026: portada EN** (`index.html`) con `build_en.py` (commit 35799ec). Regenerar todo:
   `python3 scripts/rebrand-v2/build.py . && python3 scripts/rebrand-v2/build_en.py .`
   La redirección de idioma va la primera en el <head> de index.html (no quitarla).
+
+- **3-dic-2026: nichos /es/compraventas/ y /es/academias/** (sin publicar). Enfoque «un ingeniero de nuestro
+  equipo dentro de tu negocio» (sección «Cómo trabajamos») en compraventas, academias, autoescuelas y talleres
+  (las que llevan `lo_tuyo` en NICHOS). Bloque «Precio» con `PRECIOS` (390 € + 149 €/mes una sede; 590 € + 199 €
+  con 2-3 sedes; Oficina de IA 1.490 € + 349 €/mes) detrás de `MOSTRAR_PRECIO`. La portada sigue con sus 3
+  sectores en el WhatsApp y el CRM (`PORTADA_NICHOS`); los nichos nuevos solo entran como tarjetas y en el pie.
+  El JSON-LD de la organización de la portada sale de `org-es.json` (copia del publicado).
+  Imágenes og de los nichos nuevos: `python3 scripts/rebrand-v2/og_nichos.py .` (fuente en `og/`).
+  OJO: `build.py` también reescribe `es/caso-migrafacil.html` con una descripción más larga que la recortada por
+  el autofix de SEO; el 3-dic se dejó la publicada tal cual.

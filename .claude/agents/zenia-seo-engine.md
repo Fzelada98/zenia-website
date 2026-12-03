@@ -80,6 +80,8 @@ The content-tracker.json has 60+ pending posts queued. The agent picks the next 
 ### Step 1: Pick Topic
 Read blog/content-tracker.json. Pick the next "pending" topic. If the file does not exist, create it from the keyword matrix below. Mark topic as "in_progress" IMMEDIATELY (write back to disk before doing anything else) so a parallel run picks a different topic.
 
+**Excluded URLs (since 3-dic-2026):** read `seo/excluidas.txt` first. Never link to, regenerate or add to `sitemap.xml` any URL listed there. A `fusionada` row is a redirect to the page in its third column: if your topic targets the same search, improve that page instead of creating a new one. Before creating any post, Grep `blog/` and `es/` for an existing page with the same keyword in its slug, title or H1; two pages for the same search are not allowed.
+
 ### Step 2: Research (TOKEN-EFFICIENT)
 Use WebSearch MAX 3 queries:
 - Query 1: target keyword → see top 3-5 results + snippets
@@ -149,7 +151,7 @@ All paths are RELATIVE to repo root.
 
 **6.1 Update supporting files:**
 1. `blog/index.html` → add post card at TOP of grid
-2. `sitemap.xml` → add URL entry with today's date, priority 0.8
+2. `sitemap.xml` → add URL entry with today's date, priority 0.8 (never for a URL listed in `seo/excluidas.txt`)
 3. `blog/content-tracker.json` → mark post as "published" with date
 4. `blog/social-queue.md` → append entry with date, slug, vertical, url, linkedin_en, instagram_es, status: pending
 

@@ -12032,3 +12032,15 @@ Write-up with the comparison table and implementation timeline: https://zeniapar
 #AIAgents #WhatsAppBusinessAPI #HealthTech #SystemsIntegration
 
 ---
+
+## 2026-12-03 - Bulk messaging over the WhatsApp Business API
+
+Bulk sends on the WhatsApp Cloud API are plain HTTP: one POST to /{phone-number-id}/messages per recipient with a pre-approved template, then status webhooks (sent, delivered, read, failed) and inbound replies on the same endpoint.
+The failure modes are operational, not syntactic. Error 131049 means Meta withheld a marketing template for ecosystem health and retrying does not help; 131026 means the number is undeliverable.
+Billing moved to per-message in July 2025. For Spain, vendor rate cards put marketing near EUR 0.0585 and utility near EUR 0.0166 per delivered template, so 1,000 sends cost roughly EUR 58 versus EUR 17 by category.
+We batch 500 to 1,000 sends per hour against the tier limit (250 unique users per 24h unverified, up to unlimited when verified), gate on the quality rating, and route replies to an AI agent that qualifies and writes back to the CRM.
+Write-up: https://zeniapartners.com/blog/mensajes-masivos-por-whatsapp-business-api.html
+
+#WhatsAppBusinessAPI #CloudAPI #AIAgents #SystemsIntegration
+
+---

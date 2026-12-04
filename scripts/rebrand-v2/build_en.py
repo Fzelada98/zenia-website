@@ -164,12 +164,17 @@ NICHOS = {
                     'How much is the licence?', 'We have three packages. Here is the price of each 👇', 'Get a demo for your school'),
 }
 
+COSTE = ('The WhatsApp agent costs €390 to set up and €149 a month for one location (€590 and €199 a month with two or three). The AI office, with up to four agents working together, costs €1,490 and €349 a month. The first month\'s fee is free. Prices exclude VAT, with a minimum commitment of three months. The demo costs nothing.'
+         if B.MOSTRAR_PRECIO else 'It depends on which desks your business needs and what has to be connected. After showing you the demo with your business, we send you a fixed proposal with the monthly price.')
+
 FAQ = [
+    ('What is an AI office?', 'A group of AI agents working together in your business, each at its own desk: one answers WhatsApp, another books the appointments, another does the follow-up, and they all share the memory of each customer. You start with one desk and add the ones your business needs.'),
+    ('What does the Zenia engineer do?', 'Embeds in your business as one more member of the team: understands how you serve customers today, builds the agents on your information, tests them with you and tunes them every week. The engineer is your direct contact on WhatsApp and takes responsibility for the agents working.'),
     ('Does the agent replace my team?', 'No. It handles the repetitive questions, books and reminds. Anything that needs a person (complaints, special cases, emergencies) goes to your team with the whole conversation, and your team can step into any chat at any time.'),
     ('Where does it get its information?', 'From your website, your prices and your rules. You review it before it goes live. What it does not know, it does not make up: it passes it to your team.'),
     ('Do I need a new WhatsApp number?', 'We work with the official WhatsApp Business API. You can use your current number or a new one; on the call we explain the options and what each one involves.'),
     ('What does it connect to?', 'WhatsApp Business API, Google Calendar, Calendly, HubSpot, Zoho CRM and Odoo, among others. If you use something else, we will look at it in the demo.'),
-    ('How much does it cost?', 'It depends on your conversation volume and what needs connecting. After showing you the demo with your business, we send you a fixed proposal with the monthly price.'),
+    ('How much does it cost?', COSTE),
     ('How does the 48-hour demo work?', 'You leave us your website and we set up an agent with your public information. We send you a link to try it as if you were a customer, nothing to install.'),
 ]
 
@@ -190,13 +195,13 @@ REDIRECT = ('<script>(function(){try{var q=new URLSearchParams(location.search).
 
 
 def head():
-    title = 'AI agent for WhatsApp with calendar and custom CRM | Zenia'
-    desc = 'Zenia puts an AI agent on your business WhatsApp: it replies instantly, books into your calendar and logs every chat in your CRM. Your demo in 48 h.'
+    title = 'AI office: agents for WhatsApp, calendar and CRM | Zenia'
+    desc = 'A Zenia engineer embeds in your business and builds your office of AI agents: WhatsApp, calendar, follow-up and a custom CRM. Your demo in 48 h.'
     canon, og = 'https://zeniapartners.com/', 'og-z2-home-en.jpg'
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow">'
     org = json.dumps({'@context': 'https://schema.org', '@type': ['Organization', 'ProfessionalService'], '@id': 'https://zeniapartners.com/#organization',
                       'name': 'Zenia Partners', 'url': 'https://zeniapartners.com/', 'logo': 'https://zeniapartners.com/assets/logos/zenia-logo.png',
-                      'email': 'fabrizzio.zelada@zeniapartners.com', 'description': 'AI agents for business WhatsApp, with calendar and a custom CRM.'}, ensure_ascii=False)
+                      'email': 'fabrizzio.zelada@zeniapartners.com', 'description': 'Offices of AI agents built by an engineer inside your business: WhatsApp, calendar, follow-up and a custom CRM.'}, ensure_ascii=False)
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -238,7 +243,7 @@ def head():
 
 
 def nav():
-    links = [('How it works', '#how-it-works'), ('Solutions', '#solutions'), ('Product', '#product'), ('Cases', '#cases'), ('FAQ', '#faq')]
+    links = [('The office', '#office'), ('How we work', '#how-we-work'), ('Solutions', '#solutions'), ('Cases', '#cases'), ('Pricing', '#pricing')]
     li = ''.join(f'<a href="{u}">{E(t)}</a>' for t, u in links)
     w = E(wa(WA_INFO))
     return f'''<header class="nav"><div class="wrap">
@@ -266,10 +271,10 @@ def hero():
     integ = ''.join(f'<span><i>{s}</i>{E(n)}</span>' for n, s in INTEG[:3])
     n = NEGOCIOS['clinica']['nombre']
     return f'''<section class="hero"><div class="hero-bg" style="background-image:url(/assets/images/hero-madrid.webp)"></div><div class="hero-glow"></div><div class="wrap">
-<div><span class="label">AI agents for WhatsApp</span>
-<h1>Your WhatsApp answers, books and <span class="hl">sells 24/7</span></h1>
-<p class="lead">Zenia puts an AI agent on your business WhatsApp. It replies in seconds with your information, books into your calendar and logs every conversation in your CRM. Whatever needs a person, it hands over to you.</p>
-<div class="btns"><a class="btn btn-white" href="#demo">Get your free demo</a><a class="btn btn-ghost" href="#how-it-works">{PLAY}See how it works</a></div>
+<div><span class="label">Forward-deployed engineers · AI offices</span>
+<h1 class="largo res">We build your AI office. <span class="hl">With an engineer inside your business.</span></h1>
+<p class="lead">One of our engineers embeds in your business and builds an office of AI agents on what you already have: your website, your stock and your calendar. Each agent is a desk with a job, and the engineer stays until they work.</p>
+<div class="btns"><a class="btn btn-white" href="#demo">Get your demo in 48 h</a><a class="btn btn-ghost" href="#office">{PLAY}See inside the office</a></div>
 <p class="check">Your demo with your business information in 48 h · No commitment</p>
 <div class="trust"><small>Works with</small><div class="trust-row">{integ}</div></div></div>
 <div class="hero-phone">{seg}{phone('live', n, n[0])}<p class="seg-note">Tap a question like a customer would. Example business.</p></div>
@@ -313,7 +318,7 @@ def soluciones():
 <div class="niche-a" aria-hidden="true">{E(q)}</div><div class="niche-q" aria-hidden="true">{E(a)}</div>
 <div class="niche-go">{E(go)} <span>→</span></div></a>'''
     return f'''<section class="band alt" id="solutions"><div class="wrap"><div class="head"><span class="label">Solutions by sector</span>
-<h2>Built for businesses that live on WhatsApp</h2><p class="lead">Every sector asks different things. The agent arrives knowing yours.</p></div>
+<h2>Built for businesses that live on WhatsApp</h2><p class="lead">Every sector asks different things. Your office arrives knowing yours.</p></div>
 <div class="niches">{out}</div>
 <p class="other">Another sector? Restaurants, real estate, gyms or law firms: <a href="{E(wa('Hi, I would like to know if Zenia fits my sector'))}" target="_blank" rel="noopener">message us and we will take a look</a>.</p></div></section>
 '''
@@ -323,7 +328,7 @@ def como_funciona():
     pasos = ''.join(f'<li><div><b>{E(a)}</b><span>{E(b)}</span></div></li>' for a, b in GUION['pasos'])
     feed = ''.join(f'<li data-paso="{n}" hidden>{E(t)}</li>' for n, t in CRM_PASOS)
     return f'''<section class="band" id="how-it-works"><div class="wrap">
-<div class="head"><span class="label">How it works</span><h2>A full booking, without touching your phone</h2>
+<div class="head"><span class="label">How it works</span><h2>The first desk: a full booking, without touching your phone</h2>
 <p class="lead">Watch a complete conversation: the agent answers, books, reminds and knows when to hand the chat to a person.</p></div>
 <div class="how"><div><ol class="steps">{pasos}</ol>
 <div class="crm-feed" aria-live="polite"><p><b>In your CRM</b><span class="crm-dot">live</span></p><ul>{feed}</ul></div>
@@ -376,7 +381,7 @@ def producto():
         f'<button type="button" data-panel="{k}" aria-pressed="{"true" if i == 0 else "false"}">{E(SECTOR_EN[k])}</button>' for i, k in enumerate(PANELES)) + '</div>'
     apps = ''.join(_app(k, i) for i, k in enumerate(PANELES))
     return f'''<section class="band" id="product"><div class="wrap">
-<div class="head center"><span class="label">Integrated, custom CRM</span><h2>Your CRM, built for your business and connected to your WhatsApp</h2>
+<div class="head center"><span class="label">The memory of your office · Custom CRM</span><h2>Your CRM, built for your business and connected to your WhatsApp</h2>
 <p class="lead">Every business gets its own CRM: with the fields, statuses and views of its sector, connected to its WhatsApp and calendar. Switch sector and see how it changes.</p></div>
 {seg}{apps}
 <div class="crm-points">
@@ -388,15 +393,83 @@ def producto():
 '''
 
 
+def problema():
+    return '''<section class="band"><div class="wrap"><div class="head center"><span class="label">The problem</span>
+<h2>Your business has more work than hands</h2>
+<p class="lead">A customer writes at 10:40 pm and nobody answers. The follow-up never gets done. What you know about each customer lives in someone's head. You are not short of customers: you are short of desks nobody covers.</p></div></div></section>
+'''
+
+
+PUESTOS = [
+    ('Replies', 'Answers whoever writes to us, within minutes.', None),
+    ('Prospecting', 'Finds businesses like the ones that already buy from us.', None),
+    ('Email', 'Writes to each business about its own case.', '1,420 emails in 30 days'),
+    ('Video', 'Records a video for each business.', '355 videos in one week'),
+    ('Demos', 'Builds the demo with each business\'s real stock.', '12 demos running'),
+    ('Content', 'Prepares and publishes on social media.', None),
+    ('SEO', 'Writes and reviews the pages for Google and ChatGPT.', None),
+    ('Reports', 'Every Monday, the numbers of the week.', None),
+    ('Invoices', 'Ready at the end of the month.', None),
+    ('Alerts', 'Every new contact, straight to the phone.', None),
+    ('Monitoring', 'Checks every day that everything keeps running.', None),
+]
+
+
+def oficina():
+    """«The office»: los doce puestos de la oficina propia de Zenia (mismo contenido que la portada española)."""
+    cel = '<div class="feat mem"><small>At the centre</small><h3>Memory</h3><p>Everything that happens gets written down. No customer slips away because someone forgot.</p></div>'
+    cel += ''.join(f'<div class="feat"><h3>{E(a)}</h3><p>{E(b)}</p>{f"<em>{E(c)}</em>" if c else ""}</div>' for a, b, c in PUESTOS)
+    return f'''<section class="band" id="office"><div class="wrap"><div class="head"><span class="label">The AI office</span>
+<h2>Not a chat. Desks, each with a job.</h2>
+<p class="lead">Zenia runs on its own office: twelve desks, each with its AI agent, and one shared memory at the centre. Our engineers built it by working inside the business until it ran. That is how we build yours.</p></div>
+<div class="feats doce">{cel}</div>
+<p class="app-note">The twelve desks of Zenia's own office. Figures from our operation, 3 November to 3 December 2026.</p>
+</div></section>
+'''
+
+
 def cifras():
-    return '''<section class="band alt"><div class="wrap">
-<div class="head center"><h2>What changes from day one</h2></div>
-<div class="stats">
-<div class="stat"><small>Availability</small><strong>24/7</strong><span>your agent never closes, not even on holidays</span></div>
-<div class="stat"><small>First reply</small><strong>&lt;1 min</strong><span>customers do not wait while you finish with someone else</span></div>
-<div class="stat"><small>Your demo</small><strong>48 h</strong><span>to try it with your business information</span></div>
-<div class="stat"><small>Real case</small><strong>831</strong><span>WhatsApp conversations handled for Global Watch Buyers</span></div>
+    """Magnitudes de los casos publicados (cada cifra está en la página de su caso) y una de la oficina propia."""
+    st = [('Throwin’ Salt', '$2M', 'of luxury watch inventory listed on eBay from a WhatsApp chat'),
+          ('Migrafácil', '€525,000', 'of potential demand nobody was answering: 175 people with real intent, found by reading 941 comments. Not sales'),
+          ('Global Watch Buyers', '33', 'countries luxury watch sellers write from: 831 WhatsApp conversations'),
+          ('Global Watch Buyers', '2,900', 'sell pages published in 13 languages'),
+          ('Croian & Hein', '1,000+', 'rare wines catalogued, 1815 to 2024, for the Swiss market'),
+          ('Our own office', '1,420', 'personalised emails in 30 days, and 355 videos in one week')]
+    cel = ''.join(f'<div class="stat"><small>{E(a)}</small><strong>{E(b)}</strong><span>{E(c)}</span></div>' for a, b, c in st)
+    return f'''<section class="band"><div class="wrap">
+<div class="head center"><span class="label">In figures</span><h2>What the offices we have built already move</h2>
+<p class="lead">Figures from the cases published on this site and from our own office.</p></div>
+<div class="stats seis mag">{cel}</div>
+<p class="app-note">Cases: figures from their pages on this site (the Migrafácil case is in Spanish). Our office: 3 November to 3 December 2026.</p>
+</div></section>
+'''
+
+
+def ingeniero():
+    """El bloque diferencial (id «how-we-work»): un ingeniero de Zenia dentro del negocio."""
+    hace = [('Understands how you serve customers today', 'What your customers ask, who answers, at what time and where conversations get lost.'),
+            ('Builds the agents on what is yours', 'On your stock or your calendar, your prices and your website. No generic templates.'),
+            ('Tests them with you', 'Before they go live, the engineer goes through what they say with you, using real questions from your business.'),
+            ('Tunes them every week', 'With what your customers actually ask: what fails gets fixed and what is missing gets added.')]
+    li = ''.join(f'<li><span><b>{E(a)}</b>{E(b)}</span></li>' for a, b in hace)
+    return f'''<section class="band" id="how-we-work"><div class="wrap"><div class="price ing">
+<div><span class="label">An engineer inside your business</span><h2>We do not hand you a tool: we stay until it works</h2>
+<p class="lead">Your Zenia engineer works as one more member of your team: embeds in your business, builds your office of AI agents on what you already have and takes responsibility for it working.</p>
+<div class="cargo"><b>What the engineer is responsible for</b><p>That it works. If something fails, the engineer fixes it, not you. And the engineer is your direct contact: you write on WhatsApp and someone who knows your business answers.</p></div>
+<div class="btns"><a class="btn btn-white" href="#demo">Get your demo in 48 h</a></div></div>
+<div><p class="ing-h">What the engineer does</p><ul>{li}</ul></div>
 </div></div></section>
+'''
+
+
+def pasos():
+    ps = [('Demo with your website in 48 h', 'You leave us your website and in 48 hours you have an agent with your information, to try on your phone the way one of your customers would.'),
+          ('We set up the first desk with you', 'We connect it to your WhatsApp, your calendar and your CRM. Before it goes live, you go through everything it says with your engineer.'),
+          ('Your office grows', 'We tune it every week with what your customers actually ask. Once WhatsApp runs on its own, we add desks: the calendar, sales follow-up and the memory of each customer.')]
+    cards = ''.join(f'<div class="pain"><b>{i:02d}</b><h3>{E(a)}</h3><p>{E(b)}</p></div>' for i, (a, b) in enumerate(ps, 1))
+    return f'''<section class="band" id="steps"><div class="wrap"><div class="head"><span class="label">How we work</span><h2>From the demo to your office, in three steps</h2></div>
+<div class="pains">{cards}</div></div></section>
 '''
 
 
@@ -430,15 +503,33 @@ def integraciones():
 '''
 
 
+def eur(n):
+    return f'€{n:,}'
+
+
 def precio():
+    """Mismos precios que la portada española (B.PRECIOS); sin cifras si B.MOSTRAR_PRECIO es False."""
+    w = E(wa('Hi, I would like to see Zenia for my business'))
+    if not B.MOSTRAR_PRECIO:
+        return f'''<section class="band" id="pricing"><div class="wrap"><div class="price">
+<div><span class="label">Pricing</span><h2>Your office starts with one desk</h2>
+<p class="lead">First we show you the demo with your business; then we send you a fixed proposal: which desks, what they connect to and the monthly cost.</p>
+<div class="btns"><a class="btn btn-white" href="#demo">Get your demo in 48 h</a><a class="btn btn-wa" href="{w}" target="_blank" rel="noopener">{WA_ICO}Message us on WhatsApp</a></div></div>
+<ul><li><span><b>One desk: WhatsApp agent</b>Replies in seconds with your information, books the visit and logs everything in your CRM.</span></li>
+<li><span><b>AI office: four desks</b>WhatsApp, calendar, sales follow-up and the memory of each customer, working together.</span></li>
+<li><span><b>Custom office</b>More desks or systems built for your business: inventory, content, reports or invoicing.</span></li></ul>
+</div></div></section>
+'''
+    a, o = B.PRECIOS['agente'], B.PRECIOS['oficina']
     return f'''<section class="band" id="pricing"><div class="wrap"><div class="price">
-<div><span class="label">Custom pricing</span><h2>Every business is different. So is your price.</h2>
-<p class="lead">We do not sell fixed plans. First we show you the demo with your business; then we send you a fixed proposal: what the agent does, what it connects to and the monthly cost.</p>
-<div class="btns"><a class="btn btn-white" href="#demo">Get your demo</a><a class="btn btn-wa" href="{E(wa('Hi, I would like a Zenia proposal for my business'))}" target="_blank" rel="noopener">{WA_ICO}Message us on WhatsApp</a></div>
-<p class="check">We reply within 24 hours · No commitment</p></div>
-<ul><li><span><b>Based on your volume</b>You pay for what your business needs, not for a plan that does not fit.</span></li>
-<li><span><b>Built with your information</b>Prices, hours and rules of your business, reviewed by you before going live.</span></li>
-<li><span><b>Hands-on support</b>On WhatsApp, with someone who knows your case.</span></li></ul>
+<div><span class="label">Pricing</span><h2>Your office starts with one desk, from {eur(a["mes"])} a month</h2>
+<p class="lead">Building agents like these usually costs thousands. We do it for less because we build them on your website in days, not months. And before you pay anything, we prepare the demo with your business's website in 48 hours.</p>
+<p class="muted" style="margin:16px 0 0;max-width:58ch">Prices exclude VAT. The first month's fee is free and the minimum commitment is three months.</p>
+<div class="btns"><a class="btn btn-white" href="#demo">Get your demo in 48 h</a><a class="btn btn-wa" href="{w}" target="_blank" rel="noopener">{WA_ICO}Message us on WhatsApp</a></div></div>
+<ul><li><span><b>One desk: WhatsApp agent</b>{eur(a["alta"])} set-up and {eur(a["mes"])} a month, for one location. With two or three locations, {eur(a["alta_sedes"])} and {eur(a["mes_sedes"])} a month. It replies in seconds with your information, books the visit and logs everything in your CRM.</span></li>
+<li><span><b>AI office: four desks</b>{eur(o["alta"])} set-up and {eur(o["mes"])} a month. We build up to four agents connected to what is yours and working together: WhatsApp, calendar, sales follow-up and the memory of each customer.</span></li>
+<li><span><b>Custom office</b>More desks or systems built for your business: inventory, content, reports or invoicing. With a fixed proposal after the demo.</span></li>
+<li><span><b>Real cases</b>Global Watch Buyers, Throwin’ Salt, Migrafácil, Croian &amp; Hein and Cicero already work with systems built by Zenia. Their figures are on this page.</span></li></ul>
 </div></div></section>
 '''
 
@@ -478,8 +569,8 @@ def faq():
 
 def final():
     return f'''<section class="wrap"><div class="final">
-<h2>Shall we look at it with your business?</h2><p class="lead">We show you the demo with your information in 48 hours. No commitment.</p>
-<div class="btns"><a class="btn btn-white" href="#demo">Get your demo</a><a class="btn btn-ghost" href="{CALENDLY}" target="_blank" rel="noopener">Book 30 minutes</a></div>
+<h2>Shall we build your office?</h2><p class="lead">We show you the demo with your information in 48 hours. No commitment.</p>
+<div class="btns"><a class="btn btn-white" href="#demo">Get your demo in 48 h</a><a class="btn btn-ghost" href="{E(wa('Hi, I am coming from the Zenia website and would like to see a demo'))}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>
 </div></section>
 '''
 
@@ -493,8 +584,8 @@ def mas():
 def footer():
     w = E(wa(WA_INFO))
     return f'''<footer><div class="wrap">
-<div class="foot"><div><a class="brand" href="/">{MARK}<span>Zenia</span></a><p>AI agents for your business WhatsApp, with your calendar and a custom CRM.</p></div>
-<div><b>Product</b><a href="#how-it-works">How it works</a><a href="#product">Custom CRM</a><a href="#pricing">Pricing</a><a href="#demo">Get your demo</a></div>
+<div class="foot"><div><a class="brand" href="/">{MARK}<span>Zenia</span></a><p>We build offices of AI agents with an engineer inside your business: WhatsApp, calendar, follow-up and a custom CRM.</p></div>
+<div><b>Product</b><a href="#office">The AI office</a><a href="#how-we-work">How we work</a><a href="#product">Custom CRM</a><a href="#pricing">Pricing</a><a href="#demo">Get your demo</a></div>
 <div><b>Zenia</b><a href="/cases/">Cases</a><a href="/blog/">Blog</a><a href="/about.html">About</a><a href="/es/" data-lang="es">Español</a></div>
 <div><b>Contact</b><a href="mailto:fabrizzio.zelada@zeniapartners.com">fabrizzio.zelada@zeniapartners.com</a><a href="{w}" target="_blank" rel="noopener">WhatsApp +34 677 612 799</a><a href="{CALENDLY}" target="_blank" rel="noopener">Book a call</a></div></div>
 <div class="foot-bottom"><span>© 2026 Zenia Partners · Madrid</span><span><a href="/privacy/" style="text-decoration:none">Privacy</a> · <a href="/es/" data-lang="es" style="text-decoration:none">Español</a></span></div>
@@ -517,8 +608,8 @@ def scripts():
 
 
 def pagina():
-    return (head() + nav() + '<main id="main">' + hero() + logos() + cards_producto() + soluciones() + como_funciona()
-            + producto() + cifras() + casos() + integraciones() + precio() + form_demo() + faq() + final() + mas()
+    return (head() + nav() + '<main id="main">' + hero() + logos() + problema() + oficina() + cifras() + ingeniero() + pasos()
+            + como_funciona() + producto() + soluciones() + casos() + integraciones() + precio() + form_demo() + faq() + final() + mas()
             + '</main>' + footer() + scripts())
 
 

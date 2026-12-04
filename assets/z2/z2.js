@@ -228,6 +228,11 @@
     a.addEventListener('click', function () { try { localStorage.setItem('zenia-lang-v2', a.getAttribute('data-lang')); } catch (e) {} });
   });
 
+  /* ---------- vídeo de la oficina: sin movimiento si el visitante lo pide así ---------- */
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    [].forEach.call(doc.querySelectorAll('.ofi-vid video'), function (v) { v.removeAttribute('autoplay'); v.pause(); });
+  }
+
   /* ---------- menú del móvil: se cierra al elegir ---------- */
   var menu = doc.querySelector('.menu');
   if (menu) [].forEach.call(menu.querySelectorAll('a'), function (a) { a.addEventListener('click', function () { menu.open = false; }); });

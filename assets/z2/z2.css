@@ -374,3 +374,31 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:clamp(72p
 .mas-cols a{color:var(--ink-2);text-decoration:none}.mas-cols a:hover{color:var(--ink)}
 .trust-row i{width:24px;height:24px;border-radius:7px;background:#fff;display:grid;place-items:center;flex:none}
 .trust-row i svg{width:15px;height:15px}
+
+/* estructura dic-2026: ingeniero, cifras a 3, confianza a 2 */
+.price.ing{align-items:start}
+.ing-h{margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3)}
+.cargo{margin:26px 0 0;padding:4px 0 4px 18px;border-left:2px solid var(--accent);max-width:58ch}
+.cargo b{display:block;color:var(--ink)}
+.cargo p{margin:6px 0 0;color:var(--ink-2)}
+@media (min-width:821px){.stats.seis{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}}
+@media (min-width:901px){.feats.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero h1.res{font-size:clamp(1.9rem,3.6vw,3rem)}
+
+/* ---------- la oficina (4-dic-2026): vídeo de la cabecera, los doce puestos y las cifras grandes ---------- */
+.hero-ofi{justify-self:center;width:100%;max-width:340px}
+.ofi-vid{position:relative;aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#0b1a3a;box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 1px #2a3346,0 0 120px -30px rgba(37,99,235,.5)}
+.ofi-vid video{width:100%;height:100%;object-fit:cover;display:block}
+.ofi-sonido{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:rgba(7,11,19,.74);color:#fff;font-family:inherit;font-weight:700;font-size:14.5px;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);white-space:nowrap}
+.ofi-sonido svg{width:17px;height:17px;flex:none}
+.ofi-sonido:hover{background:rgba(7,11,19,.92)}
+@media (max-width:980px){.hero-ofi{max-width:300px}}
+.feats.doce{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px){.feats.doce{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.feats.doce{grid-template-columns:repeat(2,minmax(0,1fr))}.feats.doce .feat{padding:18px 16px}.feats.doce .feat h3{font-size:1.02rem}.feats.doce .feat p{font-size:14px}}
+.feat em{display:block;margin-top:12px;font-style:normal;font-size:13px;font-weight:700;color:var(--accent)}
+.feat small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
+.feat.mem{background:radial-gradient(420px 240px at 0% 0%,rgba(37,99,235,.34),transparent),var(--surface)}
+.feat.mem small{color:var(--accent)}
+.stats.mag .stat strong{font-size:clamp(2.1rem,4vw,3.6rem)}
+@media (max-width:560px){.stats.mag .stat strong{font-size:1.75rem}}

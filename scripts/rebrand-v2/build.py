@@ -10,6 +10,7 @@ negocio de EJEMPLO y lo dicen."""
 import html
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -33,9 +34,13 @@ PRECIOS = {
     'agente': {'nombre': 'Agente de WhatsApp', 'alta': 390, 'mes': 149, 'alta_sedes': 590, 'mes_sedes': 199},
     'oficina': {'nombre': 'Oficina de IA', 'alta': 1490, 'mes': 349},
 }
-# La portada sigue con sus tres sectores de ejemplo en el WhatsApp y en el CRM; los nichos nuevos
-# entran en la portada solo como tarjetas y enlaces del pie.
-PORTADA_NICHOS = ['clinica', 'taller', 'autoescuela']
+# Sectores del WhatsApp de ejemplo y del CRM de la portada (los que Zenia vende hoy), y orden de las
+# tarjetas de sectores.
+PORTADA_NICHOS = ['compraventa', 'autoescuela', 'academia', 'taller']
+ORDEN_TARJETAS = ['compraventa', 'autoescuela', 'academia', 'taller', 'clinica']
+# Casos de la portada sin nombre del cliente (confirmados por Fabrizzio).
+# Solo clientes reales y ya publicados en la web (nunca leads ni demos como si fueran clientes).
+CASOS_SIN_NOMBRE = 'Global Watch Buyers, Throwin’ Salt, Migrafácil, Croian & Hein y Cicero ya trabajan con sistemas montados por Zenia. Sus cifras están en esta página.'
 
 
 def wa(texto):
@@ -278,7 +283,7 @@ NICHOS = {
     'autoescuela': {
         'slug': 'autoescuelas', 'menu': 'Autoescuelas', 'sector': 'Autoescuela', 'quien': 'alumnos', 'persona': 'alumno',
         'lo_tuyo': 'tus packs',
-        'precio': {'caso': 'Ya trabajamos con una autoescuela de cuatro oficinas.'},
+        'precio': {'caso': None},
         'title': 'Agente de IA para autoescuelas: WhatsApp y CRM | Zenia',
         'desc': 'Un agente de IA en el WhatsApp de tu autoescuela: contesta precios y packs, reserva matrícula y prácticas y vuelve a escribir a quien no se apuntó.',
         'label': 'Para autoescuelas',
@@ -304,7 +309,7 @@ NICHOS = {
     'compraventa': {
         'slug': 'compraventas', 'menu': 'Compraventas', 'sector': 'Compraventa', 'quien': 'compradores', 'persona': 'comprador',
         'lo_tuyo': 'tu stock',
-        'precio': {'caso': 'Ya trabajamos con una compraventa de Galicia.'},
+        'precio': {'caso': None},
         'title': 'WhatsApp con IA para compraventas de coches y motos | Zenia',
         'desc': 'Un agente de IA contesta el WhatsApp de tu compraventa en segundos, con tu stock y tus precios, y cita para ver el coche. También de noche. Demo en 48 h.',
         'label': 'Para compraventas y concesionarios de ocasión',
@@ -330,7 +335,7 @@ NICHOS = {
     'academia': {
         'slug': 'academias', 'menu': 'Academias', 'sector': 'Academia', 'quien': 'alumnos', 'persona': 'alumno',
         'lo_tuyo': 'tus cursos',
-        'precio': {'caso': 'Ya trabajamos con una academia de idiomas de Barcelona.'},
+        'precio': {'caso': None},
         'title': 'Agente de IA para academias de idiomas y oposiciones | Zenia',
         'desc': 'Un agente de IA contesta el WhatsApp de tu academia en segundos: precios, horarios, matrícula y prueba de nivel, también de noche. Demo gratis en 48 h.',
         'label': 'Para academias de oposiciones e idiomas',
@@ -363,6 +368,11 @@ FAQ_GENERAL = [
     ('¿Cuánto cuesta?', 'Depende de tu volumen de conversaciones y de lo que haya que conectar. Después de enseñarte la demo con tu negocio te pasamos una propuesta cerrada, con el precio al mes.'),
     ('¿Cómo es la demo en 48 h?', 'Nos dejas la web de tu negocio y preparamos un agente con su información pública. Te mandamos un enlace para probarlo como si fueras un cliente, sin instalar nada.'),
 ]
+# Las dos preguntas del concepto (4-dic-2026): qué es una oficina de IA y qué hace el ingeniero.
+FAQ_OFICINA = [
+    ('¿Qué es una oficina de IA?', 'Un grupo de agentes de IA que trabajan juntos en tu negocio, cada uno en un puesto: uno contesta el WhatsApp, otro cierra las citas, otro hace el seguimiento, y todos comparten la memoria de cada cliente. Empiezas por un puesto y sumas los que tu negocio necesite.'),
+    ('¿Qué hace el ingeniero de Zenia?', 'Se mete en tu negocio como uno más del equipo: entiende cómo atiendes hoy, monta los agentes sobre tu información, los prueba contigo y los ajusta cada semana. Es tu contacto directo por WhatsApp y se hace cargo de que funcionen.'),
+]
 # Preguntas que se repiten en todas las páginas de nicho (además de las suyas y de FAQ_GENERAL).
 FAQ_NICHO = [
     ('¿Cuánto tarda en estar funcionando?', 'La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días: lo que más puede alargarlo es la verificación del número de WhatsApp con Meta, que no depende de nosotros. En la propuesta te damos la fecha.'),
@@ -374,11 +384,11 @@ def euros(n):
     return f'{n:,}'.replace(',', '.') + ' €'
 
 
-def faq_precio(n):
-    if not (MOSTRAR_PRECIO and n.get('precio')):
+def faq_precio(n=None):
+    if not (MOSTRAR_PRECIO and (n is None or n.get('precio'))):
         return FAQ_GENERAL[4]
     a, o = PRECIOS['agente'], PRECIOS['oficina']
-    return ('¿Cuánto cuesta?', f'La demo es gratis. El agente de WhatsApp cuesta {euros(a["alta"])} de puesta en marcha y {euros(a["mes"])} al mes para una sede '
+    return ('¿Cuánto cuesta?', f'La demo no cuesta nada. El agente de WhatsApp cuesta {euros(a["alta"])} de puesta en marcha y {euros(a["mes"])} al mes para una sede '
             f'({euros(a["alta_sedes"])} y {euros(a["mes_sedes"])} al mes con dos o tres sedes). La «Oficina de IA», con hasta cuatro agentes conectados a lo tuyo, '
             f'{euros(o["alta"])} y {euros(o["mes"])} al mes. El primer mes de cuota es gratis. Precios sin IVA, con un compromiso mínimo de tres meses.')
 
@@ -431,11 +441,13 @@ def head(title, desc, canon, extra='', og='og-z2-home.jpg'):
 '''
 
 
-def nav(es_home):
+def nav(es_home, propias=()):
+    """Menú: La oficina · Cómo trabajamos · Sectores · Casos · Precio. En una página de nicho, las anclas que
+    tiene la propia página (propias) se quedan en ella; el resto lleva a la portada."""
     h = f'{PRE}/es/'
-    ancla = (lambda a: f'#{a}') if es_home else (lambda a: f'{h}#{a}')
-    links = [('Cómo funciona', ancla('como-funciona')), ('Soluciones', ancla('soluciones')),
-             ('Producto', ancla('producto')), ('Casos', ancla('casos')), ('FAQ', '#faq')]
+    ancla = lambda a: f'#{a}' if (es_home or a in propias) else f'{h}#{a}'
+    links = [('La oficina', ancla('oficina')), ('Cómo trabajamos', ancla('como-trabajamos')), ('Sectores', ancla('soluciones')),
+             ('Casos', ancla('casos')), ('Precio', ancla('precio'))]
     wa_txt = wa('Hola, vengo de la web de Zenia y quiero más información')
     li = ''.join(f'<a href="{E(u)}">{E(t)}</a>' for t, u in links)
     return f'''<header class="nav"><div class="wrap">
@@ -447,7 +459,6 @@ def nav(es_home):
 </div></header>
 '''
 
-
 def phone(kind, nombre='', inicial=''):
     return f'''<div class="phone" data-chat="{kind}">
 <div class="phone-status" aria-hidden="true"><span>9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
@@ -457,24 +468,10 @@ def phone(kind, nombre='', inicial=''):
 <div class="chat-input" aria-hidden="true"><span>Mensaje</span><i></i></div></div></div>'''
 
 
-def cards_producto():
-    return f'''<section class="band" id="canales"><div class="wrap">
-<div class="head"><span class="label">Agente + agenda + CRM</span>
-<h2>Vende donde tus clientes ya te escriben. <span class="muted">En WhatsApp, con tu agenda y tu CRM al día.</span></h2></div>
-<div class="cards3">
-<div class="card"><div class="mini" aria-hidden="true"><div class="b in">Hola, ¿cuánto cuesta un blanqueamiento?</div><div class="b out">Hola. Depende del tipo: te explico las dos opciones y lo que incluye cada una.</div><div class="b in">¿Y tenéis hueco el sábado?</div><div class="b out">Sí, a las 11:00 o a las 12:30. ¿Cuál prefieres?</div></div>
-<span class="label">WhatsApp + IA</span><h3>Tu agente contesta en segundos</h3><p>Con tu información y tu tono, también de noche y en fin de semana.</p></div>
-<div class="card"><div class="mini" aria-hidden="true"><div class="slot"><span><b>Jue 17:00</b> · Limpieza</span><span class="state cita">Reservada por el agente</span></div><div class="slot"><span><b>Jue 18:30</b> · Revisión</span><span class="state ok">Confirmada</span></div><div class="slot on"><span><b>Vie 10:00</b> · Libre</span><span class="muted">Ofrecida</span></div><div class="slot"><span><b>Vie 12:00</b> · Ortodoncia</span><span class="state ok">Confirmada</span></div></div>
-<span class="label">Agenda</span><h3>Reserva en tu calendario</h3><p>Propone solo huecos libres, confirma y recuerda la cita el día antes.</p></div>
-<div class="card"><div class="mini" aria-hidden="true"><table><tr><td>Laura G.</td><td>Cita jueves</td><td><span class="state cita">Cita</span></td></tr><tr><td>Marcos R.</td><td>Precio ortodoncia</td><td><span class="state ok">Respondido</span></td></tr><tr><td>Ana P.</td><td>Dolor de muela</td><td><span class="state esc">A tu equipo</span></td></tr><tr><td>Pedro L.</td><td>Cambio de cita</td><td><span class="state cita">Cita</span></td></tr></table></div>
-<span class="label">CRM a medida</span><h3>Cada conversación, registrada</h3><p>Quién escribió, qué quería y en qué quedó, sin teclear nada.</p></div>
-</div></div></section>
-'''
-
-
 def tarjetas_nichos():
     out = []
-    for k, n in NICHOS.items():
+    for k in ORDEN_TARJETAS:
+        n = NICHOS[k]
         t, p, lis, q, a = n['tarjeta']
         out.append(f'''<a class="niche" href="{PRE}/es/{n['slug']}/"><div class="niche-top"><span class="niche-ico">{ICO[k]}</span><h3>{E(t)}</h3><p>{E(p)}</p>
 <ul>{''.join(f'<li>{E(x)}</li>' for x in lis)}</ul></div>
@@ -701,7 +698,7 @@ def producto(claves):
     sub = ('Cada negocio tiene su CRM: con los campos, los estados y las vistas de su sector, y conectado a su WhatsApp y a su agenda. Cambia de sector y mira cómo cambia.'
            if len(claves) > 1 else 'Con los campos, los estados y las vistas de tu sector, conectado a tu WhatsApp y a tu agenda. Lo que pasa en el chat entra solo.')
     return f'''<section class="band" id="producto"><div class="wrap">
-<div class="head center"><span class="label">CRM integrado y a tu medida</span><h2>Tu CRM, hecho para tu negocio y conectado a tu WhatsApp</h2>
+<div class="head center"><span class="label">La memoria de tu oficina · CRM a tu medida</span><h2>Tu CRM, hecho para tu negocio y conectado a tu WhatsApp</h2>
 <p class="lead">{sub}</p></div>
 {seg}{apps}
 <div class="crm-points">
@@ -710,18 +707,6 @@ def producto(claves):
 <div><b>Tuyo</b><span>Tu equipo entra en cualquier chat, ve todo el historial y los datos son de tu negocio.</span></div></div>
 <p class="app-note">Panel con datos de ejemplo.</p>
 </div></section>
-'''
-
-
-def cifras():
-    return '''<section class="band alt"><div class="wrap">
-<div class="head center"><h2>Lo que cambia desde el primer día</h2></div>
-<div class="stats">
-<div class="stat"><small>Disponibilidad</small><strong>24/7</strong><span>tu agente no cierra, ni en festivos</span></div>
-<div class="stat"><small>Primera respuesta</small><strong>&lt;1 min</strong><span>el cliente no espera a que acabes con otro</span></div>
-<div class="stat"><small>Tu demo</small><strong>48 h</strong><span>para probarlo con la información de tu negocio</span></div>
-<div class="stat"><small>Caso real</small><strong>831</strong><span>conversaciones de WhatsApp atendidas para Global Watch Buyers</span></div>
-</div></div></section>
 '''
 
 
@@ -768,52 +753,163 @@ def integraciones():
 '''
 
 
-def precio():
-    return f'''<section class="band" id="precio"><div class="wrap"><div class="price">
-<div><span class="label">Precio</span><h2>{'Desde 149 € al mes. <em>Sin sorpresas.</em>' if MOSTRAR_PRECIO else 'Cada negocio es distinto. Tu precio también.'}</h2>
-<p class="lead">{'El agente de WhatsApp: 390 € de puesta en marcha y 149 € al mes por sede. La Oficina de IA, con hasta cuatro agentes conectados a tu negocio: 1.490 € y 349 € al mes. Sin IVA, primer mes gratis y compromiso de solo 3 meses. Antes de nada, te enseñamos la demo con tu negocio.' if MOSTRAR_PRECIO else 'No vendemos planes cerrados. Primero te enseñamos la demo con tu negocio; después te pasamos una propuesta cerrada: qué hace el agente, qué se conecta y cuánto cuesta al mes.'}</p>
-<div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo</a><a class="btn btn-wa" href="{E(wa('Hola, quiero ver una propuesta de Zenia para mi negocio'))}" target="_blank" rel="noopener">{WA_ICO}Escríbenos por WhatsApp</a></div>
-<p class="check">Te respondemos en menos de 24 h · Sin compromiso</p></div>
-<ul><li><span><b>Un ingeniero, no una plantilla</b>Alguien de nuestro equipo se mete en tu negocio y monta el agente sobre lo tuyo.</span></li>
-<li><span><b>Hecho con tu información</b>Precios, horarios y normas de tu negocio, revisados por ti antes de activarlo.</span></li>
-<li><span><b>Acompañamiento cercano</b>En español y por WhatsApp, con alguien que conoce tu caso.</span></li></ul>
-</div></div></section>
-'''
-
-
-def precio_nicho(n):
-    """Precio en prosa, a dos columnas. Solo si MOSTRAR_PRECIO y el nicho lleva bloque de precio."""
-    p = n.get('precio')
-    if not (MOSTRAR_PRECIO and p):
+def precio_bloque(negocio='negocio', lo_tuyo='tu información', persona='cliente', caso=None):
+    """Precio en prosa, a dos columnas. Vacío si MOSTRAR_PRECIO es False."""
+    if not MOSTRAR_PRECIO:
         return ''
     a, o = PRECIOS['agente'], PRECIOS['oficina']
-    s = n['sector'].lower()
-    caso = f'<li><span><b>Caso real</b>{E(p["caso"])}</span></li>' if p.get('caso') else ''
+    caso = f'<li><span><b>Casos reales</b>{E(caso)}</span></li>' if caso else ''
     return f'''<section class="band" id="precio"><div class="wrap"><div class="price">
-<div><span class="label">Precio</span><h2>Tu agente de WhatsApp, desde {E(euros(a["mes"]))} al mes</h2>
-<p class="lead">Montar un agente así suele costar miles de euros. Lo hacemos por menos porque lo construimos sobre tu web en días, no en meses. Y antes de pagar nada, te preparamos gratis la demo con la web de tu {E(s)} en 48 horas.</p>
+<div><span class="label">Precio</span><h2>Tu oficina empieza por un puesto, desde {E(euros(a["mes"]))} al mes</h2>
+<p class="lead">Montar agentes así suele costar miles de euros. Lo hacemos por menos porque los construimos sobre tu web en días, no en meses. Y antes de pagar nada, te preparamos la demo con la web de tu {E(negocio)} en 48 horas.</p>
 <p class="muted" style="margin:16px 0 0;max-width:58ch">Precios sin IVA. El primer mes de cuota es gratis y el compromiso mínimo es de tres meses.</p>
-<div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo gratis</a><a class="btn btn-wa" href="{E(wa(f'Hola, quiero ver Zenia para mi {s}'))}" target="_blank" rel="noopener">{WA_ICO}Escríbenos por WhatsApp</a></div></div>
-<ul><li><span><b>{E(a["nombre"])}</b>{E(euros(a["alta"]))} de puesta en marcha y {E(euros(a["mes"]))} al mes, para una sede. Con dos o tres sedes, {E(euros(a["alta_sedes"]))} y {E(euros(a["mes_sedes"]))} al mes. Contesta en segundos con {E(n.get("lo_tuyo", "tu información"))}, cierra la visita y lo deja todo en tu CRM.</span></li>
-<li><span><b>{E(o["nombre"])}</b>{E(euros(o["alta"]))} de puesta en marcha y {E(euros(o["mes"]))} al mes. Montamos hasta cuatro agentes conectados a lo tuyo y trabajando juntos: WhatsApp, agenda, seguimiento comercial y memoria de cada {E(n["persona"])}.</span></li>
+<div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo en 48 h</a><a class="btn btn-wa" href="{E(wa(f'Hola, quiero ver Zenia para mi {negocio}'))}" target="_blank" rel="noopener">{WA_ICO}Escríbenos por WhatsApp</a></div></div>
+<ul><li><span><b>Un puesto: {E(a["nombre"].lower().replace("whatsapp", "WhatsApp"))}</b>{E(euros(a["alta"]))} de puesta en marcha y {E(euros(a["mes"]))} al mes, para una sede. Con dos o tres sedes, {E(euros(a["alta_sedes"]))} y {E(euros(a["mes_sedes"]))} al mes. Contesta en segundos con {E(lo_tuyo)}, cierra la visita y lo deja todo en tu CRM.</span></li>
+<li><span><b>{E(o["nombre"])}: cuatro puestos</b>{E(euros(o["alta"]))} de puesta en marcha y {E(euros(o["mes"]))} al mes. Montamos hasta cuatro agentes conectados a lo tuyo y trabajando juntos: WhatsApp, agenda, seguimiento comercial y memoria de cada {E(persona)}.</span></li>
+<li><span><b>Oficina a medida</b>Más puestos o sistemas hechos para tu negocio: inventario, contenido, informes o facturación. Con propuesta cerrada después de la demo.</span></li>
 {caso}</ul>
 </div></div></section>
 '''
 
 
-def como_trabajamos(n):
-    s = n['sector'].lower()
-    pasos = [('Nos metemos en tu negocio', f'Vemos tu web, {n.get("lo_tuyo", "tu información")}, cómo atiendes hoy por WhatsApp y tus horarios, antes de montar nada.'),
-             ('Construimos sobre tus datos reales', f'En 48 horas tienes una demo hecha con tu web, para probarla como lo haría uno de tus {n["quien"]}.'),
-             ('Lo dejamos funcionando', 'Conectado a tu WhatsApp, tu agenda y tu CRM. Antes de activarlo, lo revisas tú.'),
-             ('Seguimos ajustándolo cada semana', f'Con lo que de verdad preguntan tus {n["quien"]}. Cuando el WhatsApp va solo, lo llevamos a la agenda, al seguimiento comercial y a la memoria de cada {n["persona"]}.')]
-    li = ''.join(f'<li><i>{i}</i><span><b>{E(a)}</b>{E(b)}</span></li>' for i, (a, b) in enumerate(pasos, 1))
-    return f'''<section class="band" id="como-trabajamos"><div class="wrap"><div class="demo-box">
-<div><span class="label">Cómo trabajamos</span><h2>Sin plantillas: trabajamos dentro de tu {E(s)}</h2>
-<p class="lead">Otros te dan una herramienta y te dejan solo con ella. Nosotros montamos los agentes sobre lo que ya tienes y nos quedamos ajustándolos contigo.</p></div>
-<ol class="how-demo" style="margin-top:0">{li}</ol>
+def precio_nicho(n):
+    if not n.get('precio'):
+        return ''
+    return precio_bloque(n['sector'].lower(), n.get('lo_tuyo', 'tu información'), n['persona'], n['precio'].get('caso'))
+
+
+def ingeniero(lo='tu stock o tu agenda', quien='clientes'):
+    """El bloque diferencial: un ingeniero de Zenia dentro de tu negocio (id «como-trabajamos»)."""
+    hace = [('Entiende cómo atiendes hoy', f'Qué te preguntan tus {quien}, quién contesta, a qué hora y dónde se pierden las conversaciones.'),
+            ('Monta los agentes sobre lo tuyo', f'Sobre {lo}, tus precios y tu web. Nada de plantillas genéricas.'),
+            ('Los prueba contigo', 'Antes de activarlos, repasa contigo lo que dicen, con preguntas reales de tu negocio.'),
+            ('Los ajusta cada semana', f'Con lo que de verdad preguntan tus {quien}: lo que falla se corrige y lo que falta se añade.')]
+    li = ''.join(f'<li><span><b>{E(a)}</b>{E(b)}</span></li>' for a, b in hace)
+    return f'''<section class="band" id="como-trabajamos"><div class="wrap"><div class="price ing">
+<div><span class="label">Un ingeniero dentro de tu negocio</span><h2>No te dejamos una herramienta: nos quedamos hasta que funciona</h2>
+<p class="lead">Tu ingeniero de Zenia trabaja como uno más de tu equipo. Se mete en tu negocio, monta tu oficina de agentes de IA sobre lo que ya tienes y se hace cargo de que funcione.</p>
+<div class="cargo"><b>De qué se hace cargo</b><p>De que funcione. Si algo falla, lo arregla él, no tú. Y es tu contacto directo: le escribes por WhatsApp y te contesta alguien que conoce tu negocio.</p></div>
+<div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo en 48 h</a></div></div>
+<div><p class="ing-h">Qué hace</p><ul>{li}</ul></div>
 </div></div></section>
 '''
+
+
+def pasos(quien='clientes', persona='cliente'):
+    ps = [('Demo con tu web en 48 h', f'Nos dejas tu web y en 48 horas tienes un agente con tu información, para probarlo desde el móvil como lo haría uno de tus {quien}.'),
+          ('Montamos el primer puesto contigo', 'Lo conectamos a tu WhatsApp, tu agenda y tu CRM. Antes de activarlo, repasas con tu ingeniero todo lo que dice.'),
+          ('Tu oficina crece', f'Lo ajustamos cada semana con lo que de verdad preguntan tus {quien}. Cuando el WhatsApp va solo, sumamos puestos: la agenda, el seguimiento comercial y la memoria de cada {persona}.')]
+    cards = ''.join(f'<div class="pain"><b>{i:02d}</b><h3>{E(a)}</h3><p>{E(b)}</p></div>' for i, (a, b) in enumerate(ps, 1))
+    return f'''<section class="band" id="pasos"><div class="wrap"><div class="head"><span class="label">Cómo trabajamos</span><h2>De la demo a tu oficina, en tres pasos</h2></div>
+<div class="pains">{cards}</div></div></section>
+'''
+
+
+def confianza():
+    pts = [('API oficial de WhatsApp Business', 'Trabajamos con la API oficial que Meta ofrece a las empresas para su WhatsApp.'),
+           ('Lo revisas antes de activarlo', 'Repasamos contigo todo lo que va a decir el agente: precios, horarios y normas. Sin tu visto bueno, no habla con nadie.'),
+           ('Lo que no sabe, no se lo inventa', 'Lo pasa a una persona de tu equipo, con la conversación entera delante.'),
+           ('No se hace pasar por una persona', 'Si alguien pregunta, dice que es el asistente del negocio y le ofrece hablar con alguien del equipo.')]
+    cards = ''.join(f'<div class="feat"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in pts)
+    return f'''<section class="band" id="confianza"><div class="wrap"><div class="head"><span class="label">Confianza</span><h2>Nada sale a tus clientes sin que lo hayas visto</h2></div>
+<div class="feats cuatro">{cards}</div></div></section>
+'''
+
+
+def problema_portada():
+    return '''<section class="band"><div class="wrap"><div class="head center"><span class="label">El problema</span>
+<h2>Tu negocio tiene más trabajo que manos</h2>
+<p class="lead">Un cliente escribe a las 22:40 y nadie contesta. El seguimiento se queda sin hacer. Lo que sabes de cada cliente vive en la cabeza de alguien. No faltan clientes: faltan puestos que nadie cubre.</p></div></div></section>
+'''
+
+
+def franja_cifras():
+    """Magnitudes de los casos publicados en esta web (cada cifra está en la página de su caso) y una de la
+    oficina propia. Regla de Fabrizzio (4-dic-2026): enseñar operaciones grandes, siempre con cifras reales."""
+    st = [('Throwin’ Salt', '2 M$', 'de inventario de relojes de lujo publicado en eBay desde un WhatsApp'),
+          ('Migrafácil', '525.000 €', 'de demanda potencial sin atender: 175 personas con intención real, encontradas al leer 941 comentarios. No son ventas'),
+          ('Global Watch Buyers', '33', 'países desde los que escriben vendedores de relojes de lujo: 831 conversaciones de WhatsApp'),
+          ('Global Watch Buyers', '2.900', 'páginas de venta publicadas en 13 idiomas'),
+          ('Croian & Hein', '1.000+', 'vinos raros catalogados, de 1815 a 2024, para el mercado suizo'),
+          ('Nuestra oficina', '1.420', 'correos personalizados en 30 días, y 355 vídeos en una semana')]
+    cel = ''.join(f'<div class="stat"><small>{E(a)}</small><strong>{E(b)}</strong><span>{E(c)}</span></div>' for a, b, c in st)
+    return f'''<section class="band"><div class="wrap">
+<div class="head center"><span class="label">En cifras</span><h2>Lo que ya mueven las oficinas que hemos montado</h2>
+<p class="lead">Cifras de los casos publicados en esta web y de nuestra propia oficina.</p></div>
+<div class="stats seis mag">{cel}</div>
+<p class="app-note">Casos: cifras de sus páginas en esta web. Nuestra oficina: del 3 de noviembre al 3 de diciembre de 2026.</p>
+</div></section>
+'''
+
+
+# ---------------------------------------------------------------- la oficina (4-dic-2026)
+# Los doce puestos de la oficina propia de Zenia, los mismos del reel «Habla la oficina de Zenia». Las cifras son
+# de la operación real y llevan fecha en la nota de la sección: actualizarlas o quitarlas cuando caduquen.
+PUESTOS = [
+    ('Respuestas', 'Contesta en minutos a quien nos escribe.', None),
+    ('Prospección', 'Busca negocios como los que ya nos compran.', None),
+    ('Correo', 'Escribe a cada negocio con lo suyo.', '1.420 correos en 30 días'),
+    ('Vídeo', 'Graba un vídeo para cada negocio.', '355 vídeos en una semana'),
+    ('Demos', 'Monta la demo con el stock real de cada negocio.', '12 demos en marcha'),
+    ('Contenido', 'Prepara y publica en redes.', None),
+    ('SEO', 'Escribe y revisa las páginas para Google y ChatGPT.', None),
+    ('Informes', 'Cada lunes, los números de la semana.', None),
+    ('Facturas', 'A fin de mes, preparadas.', None),
+    ('Avisos', 'Cada contacto nuevo, al móvil al momento.', None),
+    ('Vigilancia', 'Comprueba cada día que todo sigue funcionando.', None),
+]
+
+
+def video_oficina():
+    """La oficina de Zenia en vídeo (el reel del 4-dic-2026): bucle mudo de 12 s y, al pulsar, el reel entero con sonido."""
+    return '''<div class="hero-ofi"><div class="ofi-vid">
+<video muted loop autoplay playsinline preload="metadata" poster="/assets/video/oficina-zenia-poster.jpg" aria-label="La oficina de Zenia en 3D: doce puestos de trabajo, cada uno con su agente de IA"><source src="/assets/video/oficina-zenia-loop.mp4" type="video/mp4"></video>
+<button class="ofi-sonido" type="button" data-full="/assets/video/oficina-zenia.mp4" onclick="var v=this.parentNode.querySelector('video');v.loop=false;v.muted=false;v.controls=true;v.src=this.dataset.full;v.play();this.remove()">''' + PLAY + '''Ver con sonido · 77 s</button></div>
+<p class="seg-note">La oficina que lleva Zenia, contada por ella misma.</p></div>'''
+
+
+def oficina():
+    """Sección «La oficina» de la portada (id «oficina»): los doce puestos de la oficina propia, con la memoria destacada."""
+    cel = '<div class="feat mem"><small>En el centro</small><h3>Memoria</h3><p>Todo lo que pasa se queda apuntado. No se escapa un cliente por un despiste.</p></div>'
+    cel += ''.join(f'<div class="feat"><h3>{E(a)}</h3><p>{E(b)}</p>{f"<em>{E(c)}</em>" if c else ""}</div>' for a, b, c in PUESTOS)
+    return f'''<section class="band" id="oficina"><div class="wrap"><div class="head"><span class="label">La oficina de IA</span>
+<h2>No es un chat. Son puestos de trabajo.</h2>
+<p class="lead">Zenia funciona con su propia oficina: doce puestos, cada uno con su agente de IA, y una memoria común en el centro. La montaron nuestros ingenieros metiéndose en el negocio hasta que funcionó. Así montamos la tuya.</p></div>
+<div class="feats doce">{cel}</div>
+<p class="app-note">Los doce puestos de la oficina de Zenia. Cifras de nuestra operación, del 3 de noviembre al 3 de diciembre de 2026.</p>
+</div></section>
+'''
+
+
+def oficina_nicho(n):
+    """La oficina en una página de nicho (id «oficina»): los cuatro puestos de la «Oficina de IA» con lo suyo."""
+    lo, per, sec = n.get('lo_tuyo', 'tu información'), n['persona'], n['sector'].lower()
+    ps = [('Respuestas', f'Contesta el WhatsApp en segundos con {lo}, también de noche y en fin de semana.'),
+          ('Agenda', 'Cierra la cita o la visita y la apunta en tu calendario, sin que nadie de tu equipo tenga que intervenir.'),
+          ('Seguimiento', f'Vuelve a escribir al {per} que preguntó y no contestó, antes de que se enfríe.'),
+          ('Memoria', f'Guarda en tu CRM lo que pasa con cada {per}: qué pidió, qué se le dijo y qué queda pendiente.')]
+    cel = ''.join(f'<div class="feat"><small>Puesto {i}</small><h3>{E(a)}</h3><p>{E(b)}</p></div>' for i, (a, b) in enumerate(ps, 1))
+    return f'''<section class="band" id="oficina"><div class="wrap"><div class="head"><span class="label">La oficina de tu {E(sec)}</span>
+<h2>Empiezas con un puesto. La oficina crece contigo.</h2>
+<p class="lead">El primer puesto es tu WhatsApp. Cuando va solo, tu ingeniero suma los demás: cada uno con su agente de IA y todos sobre {E(lo)}.</p></div>
+<div class="feats cuatro">{cel}</div>
+<p class="other">Así es por dentro la oficina que lleva Zenia: <a href="{PRE}/es/#oficina">mira sus doce puestos</a>.</p>
+</div></section>
+'''
+
+
+def alternar(html_txt):
+    """Alterna el fondo de las bandas (band / band alt) en el orden en que aparecen. Las bandas con
+    style (la de «También trabajamos con») toman el fondo de la anterior."""
+    alt = True
+
+    def f(m):
+        nonlocal alt
+        if m.group(1):
+            return f'<section class="band{" alt" if alt else ""}"{m.group(1)}'
+        alt = not alt
+        return f'<section class="band{" alt" if alt else ""}"'
+    return re.sub(r'<section class="band(?: alt)?"( style=)?', f, html_txt)
 
 
 def service_ld(n, canon):
@@ -866,10 +962,10 @@ def faq(items):
 '''
 
 
-def final(t1, t2):
+def final(t1, t2, cta='Pide tu demo'):
     return f'''<section class="wrap"><div class="final">
 <h2>{t1}</h2><p class="lead">{t2}</p>
-<div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo</a><a class="btn btn-ghost" href="{CALENDLY}" target="_blank" rel="noopener">Agenda 30 minutos</a></div>
+<div class="btns"><a class="btn btn-white" href="#demo">{E(cta)}</a><a class="btn btn-ghost" href="{E(wa('Hola, vengo de la web de Zenia y quiero ver una demo'))}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></div>
 </div></section>
 '''
 
@@ -877,7 +973,7 @@ def final(t1, t2):
 def footer():
     nich = ''.join(f'<a href="{PRE}/es/{n["slug"]}/">{E(n["menu"])}</a>' for n in NICHOS.values())
     return f'''<footer><div class="wrap">
-<div class="foot"><div><a class="brand" href="{PRE}/es/">{MARK}<span>Zenia</span></a><p>Agentes de IA para el WhatsApp de tu negocio, con tu agenda y un CRM hecho a tu medida.</p></div>
+<div class="foot"><div><a class="brand" href="{PRE}/es/">{MARK}<span>Zenia</span></a><p>Montamos oficinas de agentes de IA con un ingeniero dentro de tu negocio: WhatsApp, agenda, seguimiento y un CRM hecho a tu medida.</p></div>
 <div><b>Soluciones</b>{nich}<a href="/es/cobertura.html">Todos los sectores</a></div>
 <div><b>Zenia</b><a href="/es/casos.html">Casos</a><a href="/blog/">Blog</a><a href="/about.html">Sobre Zenia</a></div>
 <div><b>Contacto</b><a href="mailto:fabrizzio.zelada@zeniapartners.com">fabrizzio.zelada@zeniapartners.com</a><a href="{E(wa('Hola, vengo de la web de Zenia y quiero más información'))}" target="_blank" rel="noopener">WhatsApp +34 677 612 799</a><a href="{CALENDLY}" target="_blank" rel="noopener">Agenda una llamada</a></div></div>
@@ -899,21 +995,22 @@ def scripts(datos):
 '''
 
 
-def hero(label, h1a, h1b, lead, seg, datos_nombre, foto=True):
+def hero(label, h1a, h1b, lead, seg, datos_nombre, foto=True, b1='Pide tu demo en 48 h', b2=('Mira cómo funciona', '#como-funciona'), media=None):
     bg = '<div class="hero-bg" style="background-image:url(/assets/images/hero-madrid.webp)"></div>' if foto else '<div class="hero-bg"></div>'
     segh = ''
     if seg:
         segh = '<div class="seg" role="group" aria-label="Prueba como cliente de">' + ''.join(
             f'<button type="button" data-k="{k}" aria-pressed="false">{E(NICHOS[k]["sector"])}</button>' for k in seg) + '</div>'
     integ = ''.join(f'<span><i>{s}</i>{E(n)}</span>' for n, s in INTEG[:3])
+    derecha = media or (f'''<div class="hero-phone">{segh}{phone('live', datos_nombre, datos_nombre[0])}<p class="seg-note">Toca una pregunta como lo haría un cliente. Negocio de ejemplo.</p></div>''')
     return f'''<section class="hero">{bg}<div class="hero-glow"></div><div class="wrap">
 <div><span class="label">{E(label)}</span>
 <h1>{E(h1a)} <span class="hl">{E(h1b)}</span></h1>
 <p class="lead">{E(lead)}</p>
-<div class="btns"><a class="btn btn-white" href="#demo">Pide tu demo gratis</a><a class="btn btn-ghost" href="#como-funciona">{PLAY}Mira cómo funciona</a></div>
+<div class="btns"><a class="btn btn-white" href="#demo">{E(b1)}</a><a class="btn btn-ghost" href="{E(b2[1])}">{PLAY if b2[1] in ('#como-funciona', '#oficina') else ''}{E(b2[0])}</a></div>
 <p class="check">Tu demo con la información de tu negocio en 48 h · Sin compromiso</p>
 <div class="trust"><small>Funciona con</small><div class="trust-row">{integ}</div></div></div>
-<div class="hero-phone">{segh}{phone('live', datos_nombre, datos_nombre[0])}<p class="seg-note">Toca una pregunta como lo haría un cliente. Negocio de ejemplo.</p></div>
+{derecha}
 </div></section>
 '''
 
@@ -958,29 +1055,32 @@ def mas_sectores():
 # ---------------------------------------------------------------- páginas
 def portada():
     canon = 'https://zeniapartners.com/es/'
-    datos = {'negocios': {k: NEGOCIOS[k] for k in PORTADA_NICHOS}, 'guion': GUION['clinica']}
+    datos = {'guion': GUION['compraventa']}  # sin teléfono «en vivo»: la cabecera lleva el vídeo de la oficina
     org_f = os.path.join(AQUI, 'org-es.json')  # el JSON-LD de la organización tal como está publicado
     org = json.dumps(json.load(open(org_f, encoding='utf-8')), ensure_ascii=False) if os.path.exists(org_f) else json.dumps({'@context': 'https://schema.org', '@type': ['Organization', 'ProfessionalService'], '@id': 'https://zeniapartners.com/#organization',
                       'name': 'Zenia Partners', 'url': 'https://zeniapartners.com/', 'logo': 'https://zeniapartners.com/assets/logos/zenia-logo.png',
                       'email': 'fabrizzio.zelada@zeniapartners.com', 'areaServed': ['ES', 'LATAM'],
                       'description': 'Agentes de IA para el WhatsApp de negocios, con agenda y CRM a medida.'}, ensure_ascii=False)
-    h = head('Agente de IA para WhatsApp con agenda y CRM a medida | Zenia',
-             'Zenia pone un agente de IA en el WhatsApp de tu negocio: contesta al momento, reserva en tu agenda y registra cada chat en tu CRM. Tu demo en 48 h.',
+    h = head('Oficina de IA: agentes para WhatsApp, agenda y CRM | Zenia',
+             'Un ingeniero de Zenia se mete en tu negocio y monta tu oficina de agentes de IA: WhatsApp, agenda, seguimiento y un CRM a tu medida. Tu demo en 48 h.',
              canon, HREFLANG_HOME + f'\n<script type="application/ld+json">{org}</script>')
-    cuerpo = (h + nav(True) + '<main id="main">'
-              + hero('Agentes de IA para WhatsApp', 'Tu WhatsApp atiende, agenda y', 'vende 24/7',
-                     'Zenia pone un agente de IA en el WhatsApp de tu negocio. Contesta en segundos con tu información, reserva en tu agenda y deja cada conversación en tu CRM. Lo que necesita a una persona, te lo pasa.',
-                     PORTADA_NICHOS, NEGOCIOS['clinica']['nombre'])
-              + logos() + cards_producto()
-              + f'''<section class="band alt" id="soluciones"><div class="wrap"><div class="head"><span class="label">Soluciones por sector</span>
-<h2>Hecho para negocios que viven del WhatsApp</h2><p class="lead">Cada sector pregunta cosas distintas. El agente llega sabiendo las de tu negocio.</p></div>
+    soluciones = f'''<section class="band" id="soluciones"><div class="wrap"><div class="head"><span class="label">Sectores</span>
+<h2>Hecho para negocios que viven del WhatsApp</h2><p class="lead">Cada sector pregunta cosas distintas. Tu oficina llega sabiendo las de tu negocio.</p></div>
 <div class="niches">{tarjetas_nichos()}</div>
 <p class="other">¿Otro sector? Restaurantes, inmobiliarias, gimnasios o despachos: <a href="{E(wa('Hola, quiero ver si Zenia encaja en mi sector'))}" target="_blank" rel="noopener">escríbenos y lo vemos</a>.</p></div></section>
 '''
-              + como_funciona('clinica', 'Una cita completa, sin que toques el móvil').replace('band alt', 'band')
-              + producto(PORTADA_NICHOS) + cifras() + casos() + integraciones() + precio() + form_demo()
-              + faq(FAQ_GENERAL) + final('¿Lo vemos con tu negocio?', 'Te enseñamos la demo con tu información en 48 h. Sin compromiso.')
-              + mas_sectores() + '</main>' + footer() + scripts(datos))
+    main = ('<main id="main">'
+            + hero('Ingenieros desplegados · Oficinas de IA', 'Montamos tu oficina de IA.', 'Con un ingeniero dentro de tu negocio.',
+                   'Un ingeniero de nuestro equipo se mete en tu negocio y te monta una oficina de agentes de IA sobre lo tuyo: tu web, tu stock y tu agenda. Cada agente es un puesto de trabajo, y él se queda hasta que funcionan.',
+                   None, '', b1='Pide tu demo en 48 h', b2=('Mira la oficina por dentro', '#oficina'), media=video_oficina()).replace('<h1>', '<h1 class="largo res">', 1)
+            + logos() + problema_portada() + oficina() + franja_cifras() + ingeniero() + pasos()
+            + como_funciona('compraventa', 'El primer puesto: una visita cerrada sin que toques el móvil')
+            + producto(PORTADA_NICHOS) + soluciones + casos()
+            + precio_bloque(caso=CASOS_SIN_NOMBRE) + confianza() + form_demo(sectores=[NICHOS[o]['sector'] for o in ORDEN_TARJETAS] + ['Otro'])
+            + faq(FAQ_OFICINA + FAQ_GENERAL[:4] + [faq_precio()] + FAQ_NICHO + FAQ_GENERAL[5:])
+            + final('¿Montamos tu oficina?', 'Te enseñamos la demo con tu información en 48 h. Sin compromiso.', 'Pide tu demo en 48 h')
+            + mas_sectores() + '</main>')
+    cuerpo = h + nav(True) + alternar(main) + footer() + scripts(datos)
     return cuerpo
 
 
@@ -992,22 +1092,33 @@ def nicho(k):
     h = head(n['title'], n['desc'], canon, service_ld(n, canon), og=f"og-z2-{n['slug']}.jpg")
     fde = 'lo_tuyo' in n  # páginas con el enfoque «un ingeniero de nuestro equipo dentro de tu negocio»
     sectores = [NICHOS[o]['sector'] for o in NICHOS] + ['Otro']
-    return (h + nav(False) + '<main id="main">'
-            + hero(n['label'], n['h1'][0], n['h1'][1], n['lead'], None, NEGOCIOS[k]['nombre'], foto=False).replace('<h1>', '<h1 class="largo">', 1)
-            + f'''<section class="band"><div class="wrap"><div class="head"><span class="label">El problema</span><h2>{E(n['dolor_h2'])}</h2></div>
+    problema = f'''<section class="band"><div class="wrap"><div class="head"><span class="label">El problema</span><h2>{E(n['dolor_h2'])}</h2></div>
 <div class="pains">{''.join(f'<div class="pain"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in n['dolores'])}</div></div></section>
-<section class="band alt"><div class="wrap"><div class="head"><span class="label">Qué hace</span><h2>{E(n['feats_h2'])}</h2></div>
+'''
+    que_hace = f'''<section class="band alt"><div class="wrap"><div class="head"><span class="label">Qué hace</span><h2>{E(n['feats_h2'])}</h2></div>
 <div class="feats">{''.join(f'<div class="feat"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in n['feats'])}</div></div></section>
 '''
-            + (como_trabajamos(n) if fde else '')
-            + (como_funciona(k, 'Así lo vive tu ' + n['persona']) if fde else como_funciona(k, 'Así lo vive tu ' + n['persona']).replace('band alt', 'band'))
-            + producto([k]) + integraciones() + precio_nicho(n) + form_demo(n['sector'], n['quien'], sectores)
-            + faq(n['faqs'] + ([faq_precio(n)] + FAQ_NICHO if fde else []) + FAQ_GENERAL[:4] + FAQ_GENERAL[5:])
-            + f'''<section class="band" style="padding-top:0"><div class="wrap center"><p class="muted" style="margin:0 0 14px">También trabajamos con</p><div class="btns" style="margin-top:0">{otros}<a class="btn btn-ghost" href="{PRE}/es/">Todos los sectores</a></div></div></section>
+    otros_html = f'''<section class="band" style="padding-top:0"><div class="wrap center"><p class="muted" style="margin:0 0 14px">También trabajamos con</p><div class="btns" style="margin-top:0">{otros}<a class="btn btn-ghost" href="{PRE}/es/">Todos los sectores</a></div></div></section>
 '''
-            + final(f'¿Lo vemos con tu {n["sector"].lower()}?', 'Te enseñamos la demo con tu información en 48 h. Sin compromiso.')
-            + '</main>' + footer() + scripts(datos))
-
+    cierre = final(f'¿Lo vemos con tu {n["sector"].lower()}?', 'Te enseñamos la demo con tu información en 48 h. Sin compromiso.', 'Pide tu demo en 48 h' if fde else 'Pide tu demo')
+    if fde:
+        # hero → logos → problema → ingeniero → cómo trabajamos → qué hace → así funciona → CRM → precio → confianza → demo → FAQ → CTA
+        main = ('<main id="main">'
+                + hero(n['label'], n['h1'][0], n['h1'][1], n['lead'], None, NEGOCIOS[k]['nombre'], foto=False,
+                       b1='Pide tu demo en 48 h', b2=('Cómo trabajamos', '#como-trabajamos')).replace('<h1>', '<h1 class="largo res">', 1)
+                + logos() + problema + ingeniero(n['lo_tuyo'], n['quien']) + pasos(n['quien'], n['persona']) + que_hace
+                + como_funciona(k, 'Así lo vive tu ' + n['persona']) + producto([k]) + oficina_nicho(n) + precio_nicho(n) + confianza()
+                + form_demo(n['sector'], n['quien'], sectores)
+                + faq(n['faqs'] + [faq_precio(n)] + FAQ_NICHO + FAQ_OFICINA + FAQ_GENERAL[:4] + FAQ_GENERAL[5:])
+                + otros_html + cierre + '</main>')
+        return h + nav(False, ('oficina', 'como-trabajamos', 'precio', 'faq')) + alternar(main) + footer() + scripts(datos)
+    return (h + nav(False, ('faq',)) + '<main id="main">'
+            + hero(n['label'], n['h1'][0], n['h1'][1], n['lead'], None, NEGOCIOS[k]['nombre'], foto=False).replace('<h1>', '<h1 class="largo">', 1)
+            + problema + que_hace
+            + como_funciona(k, 'Así lo vive tu ' + n['persona']).replace('band alt', 'band')
+            + producto([k]) + integraciones() + form_demo(n['sector'], n['quien'], sectores)
+            + faq(n['faqs'] + FAQ_GENERAL[:4] + FAQ_GENERAL[5:])
+            + otros_html + cierre + '</main>' + footer() + scripts(datos))
 
 def caso_migrafacil():
     canon = 'https://zeniapartners.com/es/caso-migrafacil.html'

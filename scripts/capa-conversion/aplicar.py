@@ -14,8 +14,10 @@ todas las páginas sin duplicar nada):
            red de nodos de la portada en lugar del fondo three.js, línea «te respondemos
            en menos de 24 h» bajo los botones, franja de casos reales, llamada intermedia,
            bloque de planes (#planes) y «Ver precios» apuntando a él.
-  Landings nacionales y de ciudad (es/crm-<x>.html con precios propios, 42):
-           lo mismo menos el bloque de planes (ya traen el suyo).
+  Landings nacionales y de ciudad (es/crm-<x>.html, 42):
+           lo mismo; el bloque de planes va donde la página lleva la marca
+           <!-- zenia:planes --> (hasta dic-2026 traían sus propias tarjetas de precio en
+           línea, con los precios viejos; ahora los planes salen solo de planes_html()).
   Contabilidad (es/contabilidad-ia-*, en/ai-bookkeeping-*), cobertura, ecommerce y
            automatización: marca + barra fija (y en las EN, beacon y formulario).
   Blog:    marca, botón del menú a WhatsApp, tarjeta de llamada a la acción antes del
@@ -54,6 +56,11 @@ QUALIFY = '<script src="/assets/qualify.js?v=4" defer></script>'
 # este archivo ni lo «corrige» a él.
 REGISTRO_ANTIGUO = 'https://gaia-relojes.' + 'onrender.com/gwb/lead'
 REGISTRO = 'https://zenia-leads.onrender.com/lead'
+
+# Marca fija (no es un bloque zx: no se borra en cada pasada) que dice dónde van los planes en las
+# landings nacionales y de ciudad sin sector. La pone scripts/precios-dic/aplicar.py al quitar las
+# tarjetas de precio en línea de la plantilla antigua.
+ANCLA_PLANES = '<!-- zenia:planes -->'
 
 ICO_WA = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.42"/></svg>')
 ICO_OK = ('<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'
@@ -125,7 +132,7 @@ ACCION_ES = {
 
 def lead_ciudad(v, neg):
     return (f'Un agente de IA que atiende por WhatsApp 24/7: {ACCION_ES[v]}. '
-            f'Todo queda en un CRM hecho a la medida de {neg}. En marcha en 5 semanas.')
+            f'Todo queda en un CRM hecho a la medida de {neg}. La demo con tu web, en 48 horas.')
 
 
 # Blog: los slugs son temas («fideliza-clientes-con-whatsapp»), no sectores; el sustantivo
@@ -254,34 +261,39 @@ def mid_html(neg, ciudad, wa_url, en=False):
             f'</div></div></section>\n')
 
 
-def planes_html(pagina):
-    def msg(plan):
-        return wa(f'Hola, vengo de vuestra página «{pagina}» y me interesa el plan {plan}')
+# Precios del 3-dic-2026 (sin IVA). Los mismos que scripts/rebrand-v2/build.py (PRECIOS) y que el
+# JSON-LD de la empresa (scripts/entidad-ia/aplicar.py): si cambian, se cambian en los tres sitios.
+def planes_html(pagina, ident='planes'):
+    def msg(que):
+        return wa(f'Hola, vengo de vuestra página «{pagina}» y quiero la demo {que}')
     planes = [
-        ('Starter', 'Para empezar, con hasta 3 usuarios.', '297&nbsp;€', '/mes',
-         ['CRM hasta 3 usuarios', 'Integración con WhatsApp Business', '3 automatizaciones activas', 'Soporte por email'],
-         'Empezar con Starter', False),
-        ('Growth', 'Para negocios en expansión.', '497&nbsp;€', '/mes',
-         ['CRM hasta 10 usuarios', 'Agente de IA por WhatsApp', 'Automatizaciones ilimitadas', 'Integraciones omnicanal', 'Soporte prioritario'],
-         'Empezar con Growth', True),
-        ('Enterprise', 'Para varias sedes o procesos a medida.', '897&nbsp;€', '/mes o más',
-         ['Usuarios ilimitados', 'Agentes de IA personalizados', 'Integraciones a medida', 'SLA garantizado', 'Customer success dedicado'],
-         'Hablar con el equipo', False),
+        ('agente', 'Agente de WhatsApp', 'Para un negocio con una sede.', '149&nbsp;€', '/mes',
+         ['<strong>390&nbsp;€ de puesta en marcha</strong>', 'Contesta en segundos con tu información, las 24 horas',
+          'Reserva en tu agenda', 'Lo deja todo en tu CRM'],
+         'del Agente de WhatsApp', True),
+        ('sedes', 'Agente para 2 o 3 sedes', 'El mismo agente, para negocios con dos o tres sedes.', '199&nbsp;€', '/mes',
+         ['<strong>590&nbsp;€ de puesta en marcha</strong>', 'Todo lo del Agente de WhatsApp',
+          'Con la información y los horarios de cada sede'],
+         'del Agente de WhatsApp para 2 o 3 sedes', False),
+        ('oficina', 'Oficina de IA', 'Hasta cuatro agentes conectados a lo tuyo y trabajando juntos.', '349&nbsp;€', '/mes',
+         ['<strong>1.490&nbsp;€ de puesta en marcha</strong>', 'WhatsApp', 'Agenda', 'Seguimiento comercial', 'Memoria de cada cliente'],
+         'de la Oficina de IA', False),
     ]
     cards = ''
-    for nombre, para, precio, per, items, boton, rec in planes:
-        tag = '<span class="zx-plan-tag">Recomendado</span>' if rec else ''
+    for clave, nombre, para, precio, per, items, que, rec in planes:
+        tag = '<span class="zx-plan-tag">Para empezar</span>' if rec else ''
         lis = ''.join(f'<li>{i}</li>' for i in items)
         cls = 'zx-btn' if rec else 'zx-btn zx-ghost'
         cards += (f'<article class="zx-plan{" is-rec" if rec else ""}">{tag}<h3>{nombre}</h3><p class="zx-plan-for">{para}</p>'
                   f'<p class="zx-plan-price">{precio}<small>{per}</small></p><ul>{lis}</ul>'
-                  f'<a class="{cls}" href="{esc(msg(nombre))}" target="_blank" rel="noopener" data-zx-src="plan-{nombre.lower()}">{boton}</a></article>')
-    return (f'\n<section class="zx-planes" id="planes" aria-label="Planes y precios"><div class="container">'
+                  f'<a class="{cls}" href="{esc(msg(que))}" target="_blank" rel="noopener" data-zx-src="plan-{clave}">Pide tu demo en 48 h</a></article>')
+    return (f'\n<section class="zx-planes" id="{ident}" aria-label="Planes y precios"><div class="container">'
             f'<div class="zx-planes-head"><p class="zx-eyebrow">Planes</p><h2>Planes y precios</h2>'
-            f'<p>Sin sorpresas ni letra pequeña. Eliges por tamaño de equipo y el setup se paga una sola vez.</p></div>'
+            f'<p>Un ingeniero de nuestro equipo se mete en tu negocio y monta los agentes sobre lo tuyo. '
+            f'Antes de pagar nada, te preparamos gratis la demo con tu web en 48 horas.</p></div>'
             f'<div class="zx-planes-grid">{cards}</div>'
-            f'<p class="zx-planes-note"><strong>Setup único de 997&nbsp;€</strong>: diagnóstico, configuración, integraciones y formación del equipo. '
-            f'Permanencia mínima de 3 meses.</p></div></section>\n')
+            f'<p class="zx-planes-note"><strong>El primer mes de cuota es gratis.</strong> Precios sin IVA, con un compromiso mínimo de tres meses. '
+            f'La demo con la web de tu negocio, gratis y en 48 horas; con tu visto bueno, funcionando en pocos días.</p></div></section>\n')
 
 
 def cta_blog_html(neg, wa_url, en):
@@ -336,7 +348,7 @@ def tipo_de(ruta, h):
     if ruta.startswith('es/crm-') and 'class="hero"' in h and '/styles/main.css' in h:
         if 'local-pains' in h and 'city-badge' in h:
             return 'ciudad'
-        if 'id="precios"' in h:
+        if 'id="precios"' in h or ANCLA_PLANES in h:
             return 'nacional'
     return None
 
@@ -421,7 +433,12 @@ def aplicar(ruta, h, idiomas=None):
         i = h.find('id="precios"')
         s = h.rfind('<section', 0, i) if i != -1 else -1
         if s != -1:
+            # página que todavía trae su sección de precios en línea: solo la llamada intermedia
             h = h[:s] + bloque('mid', mid_html(neg, '', wa_url)) + h[s:]
+        elif ANCLA_PLANES in h:
+            # los planes los pone la capa; con id="precios" porque el menú y «Ver precios» apuntan ahí
+            a = h.find(ANCLA_PLANES)
+            h = h[:a] + bloque('mid', mid_html(neg, '', wa_url)) + bloque('planes', planes_html(pagina, 'precios')) + h[a:]
 
     # el último botón de WhatsApp antes del pie es la llamada final: se etiqueta para medirla
     pie = h.find('<footer')

@@ -1,0 +1,32 @@
+[
+ {
+  "archivo": "blog/embudo-de-ventas-con-whatsapp.html",
+  "viejo": "pocos días; las integraciones complejas (CRM externo, catálogo de producto, pasarela de pago).",
+  "nuevo": "pocos días; las integraciones (CRM externo, catálogo de producto, pasarela de pago) pueden alargarlo."
+ },
+ {
+  "archivo": "blog/fidelizacion-clientas-estetica.html",
+  "viejo": "arranca desde 297 euros al mes en el plan Starter, con todo incluido",
+  "nuevo": "arranca desde 149 euros al mes con el Agente de WhatsApp, con todo incluido"
+ },
+ {
+  "archivo": "blog/fidelizacion-clientes-restaurante-2026.html",
+  "viejo": "agente de IA y plan de 5 semanas",
+  "nuevo": "agente de IA y plan paso a paso"
+ },
+ {
+  "archivo": "blog/gestion-citas-centro-estetica-automatica.html",
+  "viejo": "proceso de implementación en 5 semanas",
+  "nuevo": "proceso de implementación paso a paso, con demo en 48 horas"
+ },
+ {
+  "archivo": "blog/gestion-mesas-restaurante-inteligente.html",
+  "viejo": "Operativo en 5 semanas.",
+  "nuevo": "Demo en 48 horas y, con tu visto bueno, operativo en pocos días."
+ },
+ {
+  "archivo": "blog/gestion-pacientes-ia.html",
+  "viejo": "Operativo en 5 semanas, con cumplimiento",
+  "nuevo": "Demo en 48 horas y, con tu visto bueno, operativo en pocos días, con cumplimiento"
+ }
+]

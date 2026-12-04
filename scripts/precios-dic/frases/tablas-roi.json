@@ -1,0 +1,377 @@
+[
+ {
+  "archivo": "blog/agente-ia-para-academias-de-oposiciones.html",
+  "viejo": "<tr><td>Coste plan Growth ZENIA (CRM + IA + WhatsApp API)</td><td>-497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste de la Oficina de IA de ZENIA (CRM + IA + WhatsApp API)</td><td>-349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-oposiciones.html",
+  "viejo": "<tr><td>Setup inicial (amortizado a 12 meses sobre 997 &euro;)</td><td>-83 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Setup inicial (amortizado a 12 meses sobre 1.490 &euro;)</td><td>-124 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-oposiciones.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+22.565 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+22.672 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias.html",
+  "viejo": "<tr><td>Setup inicial (una sola vez)</td><td>-997 &euro;</td></tr>",
+  "nuevo": "<tr><td>Setup inicial (una sola vez)</td><td>-390 a -1.490 &euro;</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+32.220 a +32.420 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+32.371 a +32.571 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-de-viajes.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 EUR/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 EUR/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-de-viajes.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+21.150 a +21.350 EUR</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+21.301 a +21.501 EUR</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-atencion-al-cliente.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+10.900 a +11.100 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+11.000 a +11.200 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-cafeterias.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-cafeterias.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+5.225 &euro; (≈18x)</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+5.373 &euro; (≈36x)</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-gastroenterologia.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-gastroenterologia.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+16.355 a +16.555 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+16.503 a +16.703 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-geriatria.html",
+  "viejo": "<tr><td>Coste del sistema (CRM sanitario + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM sanitario + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-geriatria.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+11.233 a +11.433 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+11.381 a +11.581 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-medicina-estetica.html",
+  "viejo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-medicina-estetica.html",
+  "viejo": "<tr><td>Setup único (mes 1)</td><td>-997 &euro;</td></tr>",
+  "nuevo": "<tr><td>Setup único (mes 1)</td><td>-390 a -1.490 &euro;</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-medicina-estetica.html",
+  "viejo": "<tr><td><strong>ROI neto mensual a partir del mes 2</strong></td><td><strong>+34.027 a +34.227 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual a partir del mes 2</strong></td><td><strong>+34.175 a +34.375 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-medicina-general.html",
+  "viejo": "<tr><td>Coste del sistema (plan Growth)</td><td>-497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (Oficina de IA)</td><td>-349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-de-medicina-general.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+9.598 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+9.746 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-dentales.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clinicas-dentales.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+23.100 &euro; aprox.</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+23.300 &euro; aprox.</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clubes-de-golf.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-497 a -997 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-clubes-de-golf.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+41.500 a +42.000 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+42.200 a +42.400 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-alquiler-de-coches.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-alquiler-de-coches.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+22.800 &euro; aprox</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+23.000 &euro; aprox</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-logistica.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-logistica.html",
+  "viejo": "<tr><td>Setup inicial (amortizado a 12 meses)</td><td>-83 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Setup inicial (amortizado a 12 meses)</td><td>-124 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-logistica.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+29.252 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+29.359 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-reformas.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-reformas.html",
+  "viejo": "<tr><td>Setup inicial (amortizado 12 meses)</td><td>-83 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Setup inicial (amortizado 12 meses)</td><td>-33 a -124 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-empresas-de-reformas.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+24.076 a +24.276 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+24.183 a +24.474 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-entrenadores-personales.html",
+  "viejo": "<tr><td>Coste del sistema (agente + CRM + WhatsApp API)</td><td>-297 a -497 &euro;</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (agente + CRM + WhatsApp API)</td><td>-149 a -349 &euro;</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-entrenadores-personales.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+2.229 a +2.929 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+2.377 a +3.077 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-escuelas-de-futbol.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-escuelas-de-futbol.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+3.683 a +3.883 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+3.831 a +4.031 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-gestorias.html",
+  "viejo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-gestorias.html",
+  "viejo": "<tr><td>Setup inicial amortizado a 12 meses (997 EUR)</td><td>-83 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Setup inicial amortizado a 12 meses (390 a 1.490 EUR)</td><td>-33 a -124 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-gestorias.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+7.170 a +7.370 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+7.277 a +7.568 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "<tr><td>Coste plan Zenia Growth</td><td>-497 €/mes</td></tr>",
+  "nuevo": "<tr><td>Coste de la Oficina de IA de Zenia</td><td>-349 €/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "<tr><td><strong>Retorno neto mensual</strong></td><td><strong>+1.693 a +3.783 €</strong></td></tr>",
+  "nuevo": "<tr><td><strong>Retorno neto mensual</strong></td><td><strong>+1.841 a +3.931 €</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+10.481 a +10.681 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+10.629 a +10.829 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-restaurantes-de-tapas.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-restaurantes-de-tapas.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+15.580 a +15.780 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+15.730 a +15.930 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-restaurantes-indios.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-restaurantes-indios.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+19.900 a +20.100 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+20.100 a +20.300 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-tiendas-de-motos.html",
+  "viejo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-tiendas-de-motos.html",
+  "viejo": "<tr><td>Amortizacion de setup (997 &euro; sobre 12 meses)</td><td>-83 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Amortizacion de setup (1.490 &euro; sobre 12 meses)</td><td>-124 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-tiendas-de-motos.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+59.272 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+59.379 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-tiendas-de-vestidos-de-novia.html",
+  "viejo": "<tr><td>Coste del sistema (agente + CRM + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (agente + CRM + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-tiendas-de-vestidos-de-novia.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+35.200 &euro; aprox.</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+35.400 &euro; aprox.</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/crm-con-inteligencia-artificial.html",
+  "viejo": "<tr><td>Coste de un CRM con IA implementado (rango ZENIA Starter a Growth)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste de un CRM con IA implementado (rango ZENIA: del Agente de WhatsApp a la Oficina de IA)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/crm-con-inteligencia-artificial.html",
+  "viejo": "<tr><td>Setup único</td><td>-997 &euro; (amortizado en mes 1)</td></tr>",
+  "nuevo": "<tr><td>Setup único</td><td>-390 a -1.490 &euro; (amortizado en mes 1)</td></tr>"
+ },
+ {
+  "archivo": "blog/crm-con-inteligencia-artificial.html",
+  "viejo": "<tr><td><strong>Retorno neto mensual</strong></td><td><strong>+8.470 a +8.670 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>Retorno neto mensual</strong></td><td><strong>+8.621 a +8.821 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "<tr><td>Coste CRM con IA (Zenia Starter)</td><td>-297 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste CRM con IA (Agente de WhatsApp de Zenia)</td><td>-149 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "<tr><td>Setup amortizado (997 € ÷ 12)</td><td>-83 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Setup amortizado (390 € ÷ 12)</td><td>-33 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "<tr><td><strong>ROI neto estimado</strong></td><td><strong>+11.246 &euro;/mes</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto estimado</strong></td><td><strong>+11.444 &euro;/mes</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/integrar-prestashop-con-whatsapp-business.html",
+  "viejo": "<tr><td>Coste de la integración (CRM + IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste de la integración (CRM + IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/integrar-prestashop-con-whatsapp-business.html",
+  "viejo": "<tr><td><strong>ROI neto</strong></td><td><strong>+27.900 &euro; aproximado</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto</strong></td><td><strong>+28.000 &euro; aproximado</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/integrar-shopify-con-whatsapp-business.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp BSP)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + IA + WhatsApp BSP)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/integrar-shopify-con-whatsapp-business.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+12.300 a +12.800 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+12.500 a +12.900 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/integrar-woocommerce-con-whatsapp-business.html",
+  "viejo": "<tr><td>Coste integración + CRM + WhatsApp API</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste integración + CRM + WhatsApp API</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/integrar-woocommerce-con-whatsapp-business.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+14.269 a +14.569 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+14.417 a +14.717 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/mejor-crm-para-clinicas-dentales-en-valencia.html",
+  "viejo": "<tr><td>Coste capa IA Zenia Partners</td><td>-297 a -497 &euro;</td></tr>",
+  "nuevo": "<tr><td>Coste capa IA Zenia Partners</td><td>-149 a -349 &euro;</td></tr>"
+ },
+ {
+  "archivo": "blog/programa-referidos-gimnasio-whatsapp.html",
+  "viejo": "<tr><td>Coste plataforma CRM + WhatsApp + IA</td><td>-297 a -497 &euro;</td></tr>",
+  "nuevo": "<tr><td>Coste plataforma CRM + WhatsApp + IA</td><td>-149 a -349 &euro;</td></tr>"
+ },
+ {
+  "archivo": "blog/programa-referidos-gimnasio-whatsapp.html",
+  "viejo": "<tr><td><strong>Beneficio neto/mes</strong></td><td><strong>+1.919 a +2.119 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>Beneficio neto/mes</strong></td><td><strong>+2.067 a +2.267 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/reducir-no-shows-clinica-dental-whatsapp.html",
+  "viejo": "<tr><td>Coste del sistema Zenia Partners (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema Zenia Partners (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/reducir-no-shows-clinica-dental-whatsapp.html",
+  "viejo": "<tr><td><strong>Retorno neto mensual</strong></td><td><strong>+3.750 a +4.550 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>Retorno neto mensual</strong></td><td><strong>+3.900 a +4.700 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/reservas-por-whatsapp-restaurante.html",
+  "viejo": "<tr><td>Coste del sistema (CRM + agente + WhatsApp API)</td><td>-297 a -497 &euro;/mes</td></tr>",
+  "nuevo": "<tr><td>Coste del sistema (CRM + agente + WhatsApp API)</td><td>-149 a -349 &euro;/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/reservas-por-whatsapp-restaurante.html",
+  "viejo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+19.080 a +19.280 &euro;</strong></td></tr>",
+  "nuevo": "<tr><td><strong>ROI neto mensual</strong></td><td><strong>+19.228 a +19.428 &euro;</strong></td></tr>"
+ },
+ {
+  "archivo": "blog/upselling-automatico-ecommerce-ia.html",
+  "viejo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-297 a -497 EUR/mes</td></tr>",
+  "nuevo": "<tr><td>Coste sistema (CRM + agente IA + WhatsApp API)</td><td>-149 a -349 EUR/mes</td></tr>"
+ },
+ {
+  "archivo": "blog/upselling-automatico-ecommerce-ia.html",
+  "viejo": "<tr><td><strong>Beneficio neto mensual</strong></td><td><strong>+13.279 a +13.479 EUR</strong></td></tr>",
+  "nuevo": "<tr><td><strong>Beneficio neto mensual</strong></td><td><strong>+13.427 a +13.627 EUR</strong></td></tr>"
+ }
+]

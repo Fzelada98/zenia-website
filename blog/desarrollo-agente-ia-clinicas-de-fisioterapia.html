@@ -144,7 +144,7 @@
   <header class="blog-header">
     <div class="blog-meta">28 de septiembre, 2026 &middot; Fabrizzio Zelada &middot; 11 min de lectura</div>
     <h1><span class="text-gradient">Desarrollo de un Agente IA para Clínicas de Fisioterapia:</span> Arquitectura, Integraciones y Coste Real</h1>
-    <p class="lead">El desarrollo de un agente IA para clínicas de fisioterapia no es instalar un plugin ni pegar una plantilla de OpenAI en WhatsApp. Es construir un sistema con seis capas bien definidas: canal, orquestador, modelo, memoria, integraciones y observabilidad. Este artículo describe cómo se construye ese sistema en una clínica real, qué stack utilizamos, qué SLOs mantenemos y cuánto cuesta acabarlo en cinco semanas.</p>
+    <p class="lead">El desarrollo de un agente IA para clínicas de fisioterapia no es instalar un plugin ni pegar una plantilla de OpenAI en WhatsApp. Es construir un sistema con seis capas bien definidas: canal, orquestador, modelo, memoria, integraciones y observabilidad. Este artículo describe cómo se construye ese sistema en una clínica real, qué stack utilizamos, qué SLOs mantenemos y cuánto cuesta ponerlo en marcha.</p>
   </header>
 
   <div class="blog-content">
@@ -249,9 +249,9 @@
 
     <p>El registro de actividades de tratamiento se actualiza con el flujo del agente y se documenta la evaluación de impacto (EIPD). En clínicas grandes esto lo lleva un DPO externo; en clínicas pequeñas lo dejamos empaquetado con un runbook y una plantilla editable de la Agencia Española de Protección de Datos.</p>
 
-    <h2>Coste real de desarrollo y cronograma de cinco semanas</h2>
+    <h2>Coste real de desarrollo y cronograma paso a paso</h2>
 
-    <p>El desarrollo llave en mano de un agente IA para una clínica de fisioterapia con tres a seis fisioterapeutas se ubica entre 4.900 y 8.500 euros de setup, más una cuota mensual de operación entre 297 y 497 euros que cubre modelo, WhatsApp Business API, hosting, observabilidad y mantenimiento evolutivo. El detalle:</p>
+    <p>El desarrollo llave en mano de un agente IA para una clínica de fisioterapia con tres a seis fisioterapeutas se ubica entre 4.900 y 8.500 euros de setup, más una cuota mensual de operación entre 149 y 349 euros que cubre modelo, WhatsApp Business API, hosting, observabilidad y mantenimiento evolutivo. El detalle:</p>
 
     <div class="zx-table"><p class="zx-table-hint">Desliza para ver la tabla completa →</p><div class="zx-table-in"><table>
       <tr><th>Concepto</th><th>Rango</th></tr>
@@ -262,10 +262,10 @@
       <tr><td>Observabilidad y runbooks</td><td>500 &ndash; 900 &euro;</td></tr>
       <tr><td>Formación del equipo y pruebas de aceptación</td><td>600 &ndash; 1.100 &euro;</td></tr>
       <tr><td><strong>Total setup</strong></td><td><strong>4.900 &ndash; 8.500 &euro;</strong></td></tr>
-      <tr><td>Cuota mensual operación</td><td>297 &ndash; 497 &euro;</td></tr>
+      <tr><td>Cuota mensual operación</td><td>149 &ndash; 349 &euro;</td></tr>
     </table></div></div>
 
-    <p>El cronograma real que aplicamos en <a href="/blog/agente-ia-para-clinicas-de-fisioterapia.html">clínicas de fisioterapia en producción</a> distribuye el trabajo en cinco semanas: semana 1 descubrimiento y captura de intents con la clínica, semana 2 integración clínica y alta de WhatsApp API, semana 3 construcción del motor conversacional y guardarraíles, semana 4 pruebas con tráfico sombra (el agente ve mensajes reales sin responder para validar precisión), semana 5 activación por lotes con revisión diaria de escalados. En clínicas grandes con desarrollo propio del software añadimos una semana 0 de descubrimiento técnico.</p>
+    <p>El cronograma real que aplicamos en <a href="/blog/agente-ia-para-clinicas-de-fisioterapia.html">clínicas de fisioterapia en producción</a> distribuye el trabajo en cinco pasos: paso 1 descubrimiento y captura de intents con la clínica, paso 2 integración clínica y alta de WhatsApp API, paso 3 construcción del motor conversacional y guardarraíles, paso 4 pruebas con tráfico sombra (el agente ve mensajes reales sin responder para validar precisión), paso 5 activación por lotes con revisión diaria de escalados. En clínicas grandes con desarrollo propio del software añadimos un paso 0 de descubrimiento técnico.</p>
 
     <h2>Métricas después de 90 días en producción</h2>
 
@@ -302,7 +302,7 @@
 
     <div class="blog-cta">
       <h3>¿Estás desarrollando o evaluando un agente IA para tu clínica?</h3>
-      <p>En ZENIA construimos e integramos agentes IA personalizados para clínicas de fisioterapia con software clínico existente. Setup en cinco semanas, código y datos en propiedad. Agenda una sesión técnica de 30 minutos y revisamos tu stack.</p>
+      <p>En ZENIA construimos e integramos agentes IA personalizados para clínicas de fisioterapia con software clínico existente. Demo en 48 horas y, con tu visto bueno, funcionando en pocos días; código y datos en propiedad. Agenda una sesión técnica de 30 minutos y revisamos tu stack.</p>
 <p data-zenia-oportunidad="1">Todo esto parte de lo mismo: <a href="/es/automatizacion-whatsapp-negocios.html">automatizar WhatsApp con IA</a> para que ningún mensaje se quede sin responder.</p>
 
       <a href="https://wa.me/34677612799?text=Hola%2C%20he%20le%C3%ADdo%20vuestro%20art%C3%ADculo%20sobre%20desarrollo%20de%20agente%20IA%20para%20cl%C3%ADnicas%20de%20fisioterapia%20y%20quiero%20revisar%20mi%20caso" target="_blank" rel="noopener">Hablar por WhatsApp ahora</a> <a style="background:transparent;border:1px solid var(--border);color:var(--text-secondary);margin-left:10px" href="https://calendly.com/zeladauriartef/30min">Agendar sesión técnica</a>
@@ -310,7 +310,7 @@
 <div class="blog-related" data-zenia-money-links="1">
   <h3>Ponlo en marcha en tu clínica</h3>
       <a href="/blog/licencias-zoho-por-transferencia.html">Licencias Zoho por Transferencia Bancaria: Cómo Pagar en Euros desde España en 2026<span>Respuesta corta: desde la web de autoservicio de Zoho no se puede pagar por transferencia en España;...</span></a>
-  <a href="/es/crm-wellness.html">CRM con IA para Wellness y Clínicas<span>Agente IA por WhatsApp 24/7 + CRM + integración clínica. Desde €297/mes.</span></a>
+  <a href="/es/crm-wellness.html">CRM con IA para Wellness y Clínicas<span>Agente IA por WhatsApp 24/7 + CRM + integración clínica. Desde €149/mes.</span></a>
   <a href="/blog/agente-ia-para-clinicas-de-fisioterapia.html">Agente IA para Clínicas de Fisioterapia<span>Métricas de negocio, ROI y funcionalidades del agente aplicado a fisioterapia.</span></a>
   <a href="/blog/agente-ia-para-fisioterapia.html">Agente IA para Fisioterapia<span>Guía general de aplicación del agente en fisioterapeutas y consultas individuales.</span></a>
 </div>

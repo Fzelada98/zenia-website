@@ -1,0 +1,17 @@
+[
+ {
+  "archivo": "blog/agente-ia-omnicanal-whatsapp-instagram.html",
+  "viejo": "es de 4 semanas de implementación activa más una semana de estabilización.",
+  "nuevo": "son los cuatro pasos de arriba, con la demo en 48 horas y, con tu visto bueno, funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-omnicanal-whatsapp-instagram.html",
+  "viejo": "Setup en 4 semanas.",
+  "nuevo": "Demo en 48 horas y en marcha en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-hoteles-turismo-reservas.html",
+  "viejo": "implementa el agente en 4 semanas,",
+  "nuevo": "implementa el agente con la demo en 48 horas y, con tu visto bueno, en pocos días,"
+ }
+]

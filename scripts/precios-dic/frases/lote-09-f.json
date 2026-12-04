@@ -1,0 +1,42 @@
+[
+ {
+  "archivo": "blog/mensajes-masivos-whatsapp-business.html",
+  "viejo": "Setup único:</strong> 997 € en el plan Starter.",
+  "nuevo": "Puesta en marcha única:</strong> 390 € en el Agente de WhatsApp (1.490 € en la Oficina de IA)."
+ },
+ {
+  "archivo": "blog/mensajes-masivos-whatsapp-business.html",
+  "viejo": "Starter 297 €/mes, Growth 497 €/mes, Enterprise a medida.",
+  "nuevo": "Agente de WhatsApp 149 €/mes, Oficina de IA 349 €/mes."
+ },
+ {
+  "archivo": "blog/mensajes-masivos-whatsapp-business.html",
+  "viejo": "<a href=\"/es/\">plan Starter de Zenia Partners</a> (997 € de setup + 297 €/mes)",
+  "nuevo": "<a href=\"/es/\">Agente de WhatsApp de Zenia Partners</a> (390 € de puesta en marcha + 149 €/mes)"
+ },
+ {
+  "archivo": "blog/mensajes-masivos-whatsapp-business.html",
+  "viejo": "<a href=\"/es/\">plan Growth</a> (497 €/mes)",
+  "nuevo": "<a href=\"/es/\">Oficina de IA</a> (349 €/mes)"
+ },
+ {
+  "archivo": "blog/menu-navidad-restaurante-whatsapp-2026.html",
+  "viejo": "997 € de setup + 297 €/mes en el plan Starter. Si necesitas integración con TPV o sistema de reservas (CoverManager, TheFork, Resy, sistemas propios), el plan Growth es 497 €/mes. Son precios de noviembre de 2026",
+  "nuevo": "390 € de puesta en marcha + 149 €/mes con el Agente de WhatsApp. Si necesitas integración con TPV o sistema de reservas (CoverManager, TheFork, Resy, sistemas propios), la Oficina de IA es 349 €/mes (1.490 € de puesta en marcha). Son precios de diciembre de 2026"
+ },
+ {
+  "archivo": "blog/menu-navidad-restaurante-whatsapp-2026.html",
+  "viejo": "997 € de puesta en marcha incluye",
+  "nuevo": "390 € de puesta en marcha incluye"
+ },
+ {
+  "archivo": "blog/menu-navidad-restaurante-whatsapp-2026.html",
+  "viejo": "plan Starter 297 €/mes (tráfico WhatsApp hasta 1.000 conversaciones), plan Growth 497 €/mes (WhatsApp + CRM + integración con TPV o sistema de reservas), Enterprise a medida para grupos de varios locales.",
+  "nuevo": "Agente de WhatsApp 149 €/mes (tráfico WhatsApp hasta 1.000 conversaciones), Oficina de IA 349 €/mes (WhatsApp + CRM + integración con TPV o sistema de reservas); con 2 o 3 locales, el Agente de WhatsApp cuesta 590 € de puesta en marcha + 199 €/mes."
+ },
+ {
+  "archivo": "blog/menu-navidad-restaurante-whatsapp-2026.html",
+  "viejo": "el coste del plan Starter se cubre",
+  "nuevo": "el coste del Agente de WhatsApp se cubre"
+ }
+]

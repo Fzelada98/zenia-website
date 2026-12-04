@@ -1,0 +1,11 @@
+[
+ {"archivo":"blog/ai-agent-for-coffee-shops.html","viejo":"<td>$997-$1,997</td><td>$297-$497</td>","nuevo":"<td>€390-€1,490</td><td>€149-€349</td>"},
+ {"archivo":"blog/ai-agent-for-coffee-shops.html","viejo":"Setup from $997, $297/month.","nuevo":"Setup from €390, €149/month."},
+ {"archivo":"blog/ai-agent-for-college-consultants.html","viejo":"at $997 setup plus $297 per month for Starter and $1,997 setup plus $597 per month for Standard","nuevo":"at €390 setup plus €149 per month for a solo practice and €1,490 setup plus €349 per month for a larger one"},
+ {"archivo":"blog/ai-agent-for-dance-studios.html","viejo":"$997 setup + $297 to $497/month","nuevo":"€390 to €1,490 setup + €149 to €349/month"},
+ {"archivo":"blog/ai-agent-for-dance-studios.html","viejo":"Setup $997, then $297 to $497/month per location.","nuevo":"Setup from €390, then €149 to €349/month; 2 or 3 locations are €590 plus €199/month."},
+ {"archivo":"blog/ai-agent-for-driving-schools.html","viejo":"<td>$297-497</td>","nuevo":"<td>€149-349</td>"},
+ {"archivo":"blog/ai-agent-for-driving-schools.html","viejo":"<td>$997-1,497</td>","nuevo":"<td>€390-1,490</td>"},
+ {"archivo":"blog/ai-agent-for-driving-schools.html","viejo":"Setup from $997, from $297/month.","nuevo":"Setup from €390, from €149/month."},
+ {"archivo":"blog/ai-agent-for-gastroenterology-clinics.html","viejo":"Setup takes 3 to 5 weeks on gGastro or athenahealth, longer on Epic where voice goes through App Orchard.","nuevo":"You get a demo in 48 hours and, with your sign-off, go live within days on gGastro or athenahealth, longer on Epic where voice goes through App Orchard."}
+]

@@ -2,7 +2,9 @@
 Zenia Partners — Spanish Landing Page Generator
 Generates SEO-optimized landing pages for Spain market
 Uses the SAME design system as the main homepage (main.css)
-Pricing: €297/€497/€897, Setup €997 (ONLY for /es pages)
+Pricing (3-dic-2026, sin IVA): agente de WhatsApp 390 € + 149 €/mes (590 € + 199 €/mes con 2 o 3 sedes),
+Oficina de IA 1.490 € + 349 €/mes. Las tarjetas de planes ya no van aquí: las pone
+scripts/capa-conversion/aplicar.py donde encuentra la marca <!-- zenia:planes -->.
 """
 
 import os
@@ -17,7 +19,7 @@ VERTICALS = [
         "slug": "crm-restaurantes",
         "title": "CRM con IA para Restaurantes",
         "meta_title": "CRM para Restaurantes | Reservas y WhatsApp con IA | ZENIA",
-        "meta_desc": "CRM con agente de IA para restaurantes. Automatiza reservas por WhatsApp, fideliza clientes y gestiona resenas. Listo en 5 semanas. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para restaurantes. Automatiza reservas por WhatsApp, fideliza clientes y gestiona resenas. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días. Desde €149/mes.",
         "badge": "Gastronomia",
         "h1_main": "CRM para Restaurantes.",
         "h1_gradient": "Reservas automaticas. Clientes que vuelven.",
@@ -62,7 +64,7 @@ VERTICALS = [
             ("+30%", "Clientes recurrentes"),
             ("98%", "Apertura WhatsApp"),
             ("24/7", "Reservas automaticas"),
-            ("5sem", "Implementacion completa"),
+            ("48 h", "Tu demo"),
             ("+35%", "Conversion en fechas especiales")
         ],
         "faqs": [
@@ -75,11 +77,11 @@ VERTICALS = [
             ("Se integra con mi sistema de punto de venta?",
              "Trabajamos para integrar con los principales TPV del mercado. La integracion vincula tickets con perfiles de cliente para alimentar el programa de fidelizacion."),
             ("Cuanto cuesta implementar el CRM?",
-             "El plan Starter empieza en €297/mes con un setup de €997. Incluye configuracion completa y entrenamiento de tu agente de IA personalizado. Listo en 5 semanas."),
+             "El agente de WhatsApp cuesta 149 € al mes, con 390 € de puesta en marcha. Incluye configuracion completa y entrenamiento de tu agente de IA personalizado. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días."),
             ("Necesito conocimientos tecnicos?",
-             "No. Nosotros hacemos todo. Tu equipo solo necesita saber usar WhatsApp. En 5 semanas tienes el sistema funcionando."),
+             "No. Nosotros hacemos todo. Tu equipo solo necesita saber usar WhatsApp. La demo, en 48 horas; con tu visto bueno, funcionando en pocos días."),
             ("Puedo cancelar cuando quiera?",
-             "Si. Sin permanencia, sin penalizaciones. Cancelas cuando quieras. Pero el 95% de nuestros clientes se quedan porque los resultados hablan solos."),
+             "El compromiso mínimo es de tres meses. Después, puedes cancelar cuando quieras. Pero el 95% de nuestros clientes se quedan porque los resultados hablan solos."),
             ("Que pasa si un cliente quiere hablar con una persona?",
              "El agente de IA detecta cuando una conversacion requiere atencion humana y transfiere la conversacion a tu equipo automaticamente. Nunca pierde un cliente.")
         ],
@@ -91,7 +93,7 @@ VERTICALS = [
         "slug": "crm-gimnasios",
         "title": "CRM con IA para Gimnasios",
         "meta_title": "CRM para Gimnasios | Retencion de Socios con IA | ZENIA",
-        "meta_desc": "CRM con agente de IA para gimnasios y centros deportivos. Retiene socios, automatiza seguimiento y genera leads. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para gimnasios y centros deportivos. Retiene socios, automatiza seguimiento y genera leads. Desde €149/mes.",
         "badge": "Fitness",
         "h1_main": "CRM para Gimnasios.",
         "h1_gradient": "Socios que se quedan. Leads que entran.",
@@ -136,7 +138,7 @@ VERTICALS = [
             ("+40%", "Conversion de leads"),
             ("2min", "Tiempo respuesta leads"),
             ("24/7", "Seguimiento automatico"),
-            ("5sem", "Implementacion completa"),
+            ("48 h", "Tu demo"),
             ("+25%", "Ticket promedio")
         ],
         "faqs": [
@@ -147,13 +149,13 @@ VERTICALS = [
             ("Se integra con mi software de gestion actual?",
              "Trabajamos con los principales softwares de gestion de gimnasios. La integracion permite sincronizar socios, pagos y asistencia automaticamente."),
             ("Cuanto cuesta?",
-             "Desde €297/mes (plan Starter) con setup de €997. Incluye configuracion completa y entrenamiento de tu agente de IA. Listo en 5 semanas."),
+             "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. Incluye configuracion completa y entrenamiento de tu agente de IA. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días."),
             ("Puedo gestionar multiples sedes?",
              "Si. Dashboard centralizado con datos por sede. Cada sede tiene sus propias automatizaciones pero los reportes se consolidan."),
             ("Necesito conocimientos tecnicos?",
              "No. Nosotros implementamos todo. Tu equipo solo necesita saber usar WhatsApp."),
             ("Cuanto tarda la implementacion?",
-             "5 semanas desde la firma. Semana 1: analisis de tu negocio. Semanas 2-4: configuracion y entrenamiento IA. Semana 5: lanzamiento y ajustes."),
+             "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
             ("Que pasa si un lead quiere hablar con una persona?",
              "El agente transfiere la conversacion a tu equipo automaticamente cuando detecta que se necesita atencion humana.")
         ],
@@ -165,7 +167,7 @@ VERTICALS = [
         "slug": "crm-salones-belleza",
         "title": "CRM para Salones de Belleza",
         "meta_title": "CRM para Salones de Belleza | Citas y Fidelizacion con IA | ZENIA",
-        "meta_desc": "CRM con agente de IA para salones de belleza y estetica. Automatiza citas por WhatsApp, reduce cancelaciones y fideliza clientes. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para salones de belleza y estetica. Automatiza citas por WhatsApp, reduce cancelaciones y fideliza clientes. Desde €149/mes.",
         "badge": "Belleza",
         "h1_main": "CRM para Salones de Belleza.",
         "h1_gradient": "Agenda llena. Clientes fieles.",
@@ -210,7 +212,7 @@ VERTICALS = [
             ("+25%", "Retencion de clientas"),
             ("98%", "Apertura WhatsApp"),
             ("24/7", "Gestion de citas"),
-            ("5sem", "Implementacion completa"),
+            ("48 h", "Tu demo"),
             ("+20%", "Ticket promedio")
         ],
         "faqs": [
@@ -221,11 +223,11 @@ VERTICALS = [
             ("Puedo enviar promociones segmentadas?",
              "Si. Segmenta por tipo de servicio, frecuencia de visita, ticket promedio, fecha de ultima visita. Envia campanas por WhatsApp con tasa de apertura del 98%."),
             ("Cuanto cuesta?",
-             "Desde €297/mes con setup de €997. Incluye configuracion completa, entrenamiento del agente IA y todas las automatizaciones."),
+             "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. Incluye configuracion completa, entrenamiento del agente IA y todas las automatizaciones."),
             ("Funciona para cadenas de salones?",
              "Si. Cada sede gestiona sus citas y estilistas, pero los datos de clientas son compartidos para fidelizacion cruzada."),
             ("Necesito conocimientos tecnicos?",
-             "No. Nosotros implementamos todo en 5 semanas. Tu equipo solo usa WhatsApp."),
+             "No. Nosotros lo montamos todo. Tu equipo solo usa WhatsApp."),
             ("Que pasa si una clienta quiere hablar con alguien?",
              "El agente transfiere automaticamente a tu equipo cuando detecta que se necesita atencion humana."),
             ("Puedo ver el historial de cada clienta?",
@@ -240,7 +242,7 @@ VERTICALS = [
         "slug": "crm-clinicas",
         "title": "CRM con IA para Clinicas y Dentistas",
         "meta_title": "CRM para Clinicas y Dentistas | Citas con IA y WhatsApp | ZENIA",
-        "meta_desc": "CRM con agente de IA para clinicas, dentistas y consultorios. Automatiza citas, recordatorios y seguimiento de pacientes. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para clinicas, dentistas y consultorios. Automatiza citas, recordatorios y seguimiento de pacientes. Desde €149/mes.",
         "badge": "Salud",
         "h1_main": "CRM para Clinicas y Dentistas.",
         "h1_gradient": "Citas automaticas. Pacientes que vuelven.",
@@ -265,15 +267,15 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Gestion de citas:", "h2_gradient": "sin cuellos de botella", "text": "El agente de IA recibe solicitudes de cita por WhatsApp, verifica disponibilidad del profesional, confirma, envia recordatorio 48h y 2h antes, y si el paciente cancela, rellena el hueco con otro paciente en lista de espera. Reduce no-shows un 50%."},
             {"icon": "chart", "h2_main": "Seguimiento de pacientes:", "h2_gradient": "atencion continua", "text": "Despues de un tratamiento, el sistema envia mensajes de seguimiento automaticos: como se siente el paciente, si necesita revision, recordatorio de proxima cita. Mejora la satisfaccion y la retencion sin esfuerzo manual."}
         ],
-        "results": [("-50%", "No-shows"), ("+35%", "Retencion pacientes"), ("80%", "Consultas auto-gestionadas"), ("24/7", "Gestion de citas"), ("5sem", "Implementacion"), ("+40%", "Satisfaccion pacientes")],
+        "results": [("-50%", "No-shows"), ("+35%", "Retencion pacientes"), ("80%", "Consultas auto-gestionadas"), ("24/7", "Gestion de citas"), ("48 h", "Tu demo"), ("+40%", "Satisfaccion pacientes")],
         "faqs": [
             ("Es seguro para datos de pacientes?", "Si. Cumplimos con RGPD y las mejores practicas de proteccion de datos sanitarios. Los datos se encriptan en transito y en reposo."),
             ("Se integra con mi software de gestion clinica?", "Trabajamos para integrar con los principales softwares del sector. La sincronizacion permite unificar historiales y agendas."),
             ("Puedo gestionar varios profesionales?", "Si. Cada profesional tiene su agenda propia. El agente de IA gestiona disponibilidad de todos desde un solo canal WhatsApp."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997. Implementacion completa en 5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días."),
             ("Los pacientes saben que hablan con una IA?", "El agente se presenta de forma transparente. Cuando el paciente necesita hablar con una persona, la transferencia es inmediata."),
             ("Funciona para clinicas con varias sedes?", "Si. Dashboard centralizado, agendas por sede, datos compartidos."),
-            ("Cuanto tarda la implementacion?", "5 semanas. Nosotros hacemos todo."),
+            ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días. Nosotros hacemos todo."),
             ("Puedo enviar recordatorios de revisiones periodicas?", "Si. El sistema programa automaticamente recordatorios de revisiones segun el tipo de tratamiento realizado.")
         ],
         "cta_h2_main": "Deja de perder pacientes por",
@@ -284,7 +286,7 @@ VERTICALS = [
         "slug": "crm-hoteles",
         "title": "CRM con IA para Hoteles",
         "meta_title": "CRM para Hoteles | Reservas Directas con IA y WhatsApp | ZENIA",
-        "meta_desc": "CRM con agente de IA para hoteles y alojamientos. Aumenta reservas directas, reduce dependencia de OTAs y fideliza huespedes. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para hoteles y alojamientos. Aumenta reservas directas, reduce dependencia de OTAs y fideliza huespedes. Desde €149/mes.",
         "badge": "Hosteleria",
         "h1_main": "CRM para Hoteles.",
         "h1_gradient": "Mas reservas directas. Menos comisiones.",
@@ -297,12 +299,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Reservas directas:", "h2_gradient": "tu canal mas rentable", "text": "Cuando un cliente potencial te escribe por WhatsApp preguntando disponibilidad, tienes 30 minutos para responder. Despues, reserva en Booking. Tu agente de IA responde al instante con habitaciones disponibles, precios y fotos. Cierra la reserva directa sin comisiones."},
             {"icon": "chart", "h2_main": "Experiencia del huesped:", "h2_gradient": "de reserva a resena", "text": "Antes de llegar: informacion del destino, check-in digital. Durante la estancia: servicio de habitaciones por WhatsApp. Despues: solicitud de resena en Google/TripAdvisor. Todo automatico, todo personalizado."}
         ],
-        "results": [("+40%", "Reservas directas"), ("-20%", "Comisiones OTA"), ("15min", "Respuesta a consultas"), ("+4.5", "Rating medio"), ("5sem", "Implementacion"), ("€0", "Comision reserva directa")],
+        "results": [("+40%", "Reservas directas"), ("-20%", "Comisiones OTA"), ("15min", "Respuesta a consultas"), ("+4.5", "Rating medio"), ("48 h", "Tu demo"), ("€0", "Comision reserva directa")],
         "faqs": [
             ("Se integra con mi PMS?", "Trabajamos para integrar con los principales PMS del mercado (Opera, Cloudbeds, etc.). La sincronizacion permite gestionar disponibilidad en tiempo real."),
             ("Puedo gestionar reservas de grupo?", "Si. El agente recopila datos del grupo (fechas, numero de habitaciones, necesidades especiales) y los pasa a tu equipo para presupuesto personalizado."),
             ("Funciona en varios idiomas?", "Si. El agente de IA puede atender en español, ingles, frances, aleman y otros idiomas segun tus necesidades."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997. Listo en 5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días."),
             ("Cuanto ahorro en comisiones?", "Dependiendo de tu volumen, nuestros clientes reducen comisiones OTA entre un 15% y un 30% al captar reservas directas."),
             ("Puedo enviar ofertas a huespedes anteriores?", "Si. El CRM almacena el historial de cada huesped y puedes lanzar campanas segmentadas: repetidores, temporada baja, eventos especiales.")
         ],
@@ -314,7 +316,7 @@ VERTICALS = [
         "slug": "crm-inmobiliarias",
         "title": "CRM con IA para Inmobiliarias",
         "meta_title": "CRM para Inmobiliarias | Leads y WhatsApp con IA | ZENIA",
-        "meta_desc": "CRM con agente de IA para inmobiliarias. Cualifica leads automaticamente, responde consultas de pisos y agenda visitas por WhatsApp. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para inmobiliarias. Cualifica leads automaticamente, responde consultas de pisos y agenda visitas por WhatsApp. Desde €149/mes.",
         "badge": "Inmobiliaria",
         "h1_main": "CRM para Inmobiliarias.",
         "h1_gradient": "Leads cualificados. Visitas agendadas.",
@@ -327,14 +329,14 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Cualificacion de leads:", "h2_gradient": "solo los que valen la pena", "text": "El agente de IA pregunta presupuesto, zona preferida, metros cuadrados y plazo de compra. Filtra leads serios de curiosos. Tus agentes humanos solo reciben leads cualificados con toda la informacion lista."},
             {"icon": "chart", "h2_main": "Visitas y seguimiento:", "h2_gradient": "cierra mas operaciones", "text": "Agenda visitas automaticamente, envia recordatorios, y despues de la visita pregunta al lead que le parecio. Si le gusto pero no se decide, el sistema hace seguimiento periodico hasta que cierre o descarte."}
         ],
-        "results": [("30seg", "Respuesta a leads"), ("+45%", "Leads cualificados"), ("-30%", "Visitas canceladas"), ("+20%", "Tasa de cierre"), ("5sem", "Implementacion"), ("100%", "Leads registrados")],
+        "results": [("30seg", "Respuesta a leads"), ("+45%", "Leads cualificados"), ("-30%", "Visitas canceladas"), ("+20%", "Tasa de cierre"), ("48 h", "Tu demo"), ("100%", "Leads registrados")],
         "faqs": [
             ("Se integra con Idealista, Fotocasa, etc.?", "Trabajamos para integrar con los principales portales inmobiliarios. Los leads entran automaticamente al CRM y reciben respuesta inmediata."),
             ("Puede enviar fichas de propiedades por WhatsApp?", "Si. El agente envia fotos, caracteristicas, precio y ubicacion de las propiedades que coinciden con las preferencias del lead."),
             ("Funciona para alquiler y venta?", "Si. Configuramos pipelines separados para cada tipo de operacion con sus propias automatizaciones."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997. Implementacion completa en 5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días."),
             ("Puedo gestionar un equipo de agentes?", "Si. Cada agente tiene su cartera de leads y propiedades. Los reportes consolidan todo en un dashboard."),
-            ("Cuanto tarda la implementacion?", "5 semanas. Nosotros hacemos todo.")
+            ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días. Nosotros hacemos todo.")
         ],
         "cta_h2_main": "Deja de perder leads que podrias",
         "cta_h2_gradient": "convertir en ventas",
@@ -344,7 +346,7 @@ VERTICALS = [
         "slug": "crm-cafeterias",
         "title": "CRM para Cafeterias y Bares",
         "meta_title": "CRM para Cafeterias y Bares | Fidelizacion con IA | ZENIA",
-        "meta_desc": "CRM para cafeterias y bares. Programa de fidelizacion automatico por WhatsApp, campanas segmentadas y gestion de resenas. Desde €297/mes.",
+        "meta_desc": "CRM para cafeterias y bares. Programa de fidelizacion automatico por WhatsApp, campanas segmentadas y gestion de resenas. Desde €149/mes.",
         "badge": "Gastronomia",
         "h1_main": "CRM para Cafeterias y Bares.",
         "h1_gradient": "Clientes habituales. No casualidades.",
@@ -357,14 +359,14 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Fidelizacion digital:", "h2_gradient": "sin tarjetas de papel", "text": "Tu cliente escanea un QR, se registra por WhatsApp y empieza a acumular puntos automaticamente. Sin apps, sin tarjetas que se pierden. Cuando alcanza el premio, recibe un mensaje por WhatsApp. Simple, efectivo, automatico."},
             {"icon": "chart", "h2_main": "Conoce a tus clientes:", "h2_gradient": "datos que valen oro", "text": "Cuantos clientes habituales tienes? Cuantos vinieron este mes vs el anterior? Cual es tu ticket promedio? Sin un CRM, estas adivinando. Con el, tienes datos reales para tomar decisiones."}
         ],
-        "results": [("+30%", "Clientes recurrentes"), ("98%", "Apertura mensajes"), ("€0", "Coste por fidelizacion"), ("24/7", "Programa activo"), ("5sem", "Implementacion"), ("+15%", "Ticket promedio")],
+        "results": [("+30%", "Clientes recurrentes"), ("98%", "Apertura mensajes"), ("€0", "Coste por fidelizacion"), ("24/7", "Programa activo"), ("48 h", "Tu demo"), ("+15%", "Ticket promedio")],
         "faqs": [
             ("Como funciona el programa de puntos?", "El cliente escanea un QR en tu barra. Se registra por WhatsApp (una sola vez). Cada visita acumula puntos automaticamente. Cuando alcanza el premio, recibe un mensaje. Sin apps, sin tarjetas."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997. Todo incluido."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. Todo incluido."),
             ("Funciona para bares con terraza y zona interior?", "Si. El sistema se adapta a tu operativa sin importar la distribucion."),
             ("Puedo enviar ofertas de happy hour?", "Si. Campanas programadas: happy hour, nuevos platos, eventos especiales. Segmentadas por tipo de cliente."),
             ("Necesito wifi o hardware especial?", "Solo un codigo QR impreso en tu barra/mesa. El resto funciona por WhatsApp."),
-            ("Cuanto tarda la implementacion?", "5 semanas. Nosotros hacemos todo.")
+            ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días. Nosotros hacemos todo.")
         ],
         "cta_h2_main": "Deja de depender de que el cliente",
         "cta_h2_gradient": "pase por tu puerta",
@@ -374,7 +376,7 @@ VERTICALS = [
         "slug": "crm-retail",
         "title": "CRM WhatsApp para Tiendas y Retail",
         "meta_title": "CRM para Tiendas y Retail | WhatsApp y IA | ZENIA",
-        "meta_desc": "CRM con WhatsApp e IA para tiendas y retail. Fideliza clientes, automatiza comunicaciones y aumenta ventas recurrentes. Desde €297/mes.",
+        "meta_desc": "CRM con WhatsApp e IA para tiendas y retail. Fideliza clientes, automatiza comunicaciones y aumenta ventas recurrentes. Desde €149/mes.",
         "badge": "Retail",
         "h1_main": "CRM para Tiendas y Retail.",
         "h1_gradient": "Ventas recurrentes. Clientes conectados.",
@@ -387,12 +389,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Comunicacion directa:", "h2_gradient": "WhatsApp como canal de ventas", "text": "Tu cliente favorito no abre emails. Pero si abre WhatsApp. Tasa de apertura del 98%. Envia nuevas llegadas, ofertas exclusivas, avisos de stock limitado. Directo al bolsillo de tu cliente."},
             {"icon": "chart", "h2_main": "Fidelizacion inteligente:", "h2_gradient": "el cliente que vuelve vale mas", "text": "Un cliente que compra 4 veces al ano vale 10 veces mas que uno que compra una vez. El CRM identifica a tus mejores clientes y los cuida automaticamente: descuentos VIP, acceso anticipado, eventos exclusivos."}
         ],
-        "results": [("+25%", "Ventas recurrentes"), ("98%", "Apertura WhatsApp"), ("+40%", "Retencion clientes"), ("24/7", "Atencion automatica"), ("5sem", "Implementacion"), ("+30%", "Recompra clientes")],
+        "results": [("+25%", "Ventas recurrentes"), ("98%", "Apertura WhatsApp"), ("+40%", "Retencion clientes"), ("24/7", "Atencion automatica"), ("48 h", "Tu demo"), ("+30%", "Recompra clientes")],
         "faqs": [
             ("Se integra con mi TPV?", "Trabajamos para integrar con los principales sistemas de punto de venta. La sincronizacion permite vincular compras con perfiles de cliente."),
             ("Puedo avisar cuando un producto vuelve a tener stock?", "Si. Cuando un cliente pregunta por un producto agotado, el sistema lo registra y le avisa automaticamente cuando vuelve a estar disponible."),
             ("Funciona para tiendas online y fisicas?", "Si. Unificamos el canal online y offline en un solo CRM. El cliente tiene un unico perfil con su historial completo."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997. Implementacion en 5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días."),
             ("Puedo gestionar varias tiendas?", "Si. Dashboard centralizado con datos por tienda. Cada tienda tiene sus propias campanas pero los clientes son compartidos."),
             ("Necesito conocimientos tecnicos?", "No. Nosotros hacemos todo.")
         ],
@@ -404,7 +406,7 @@ VERTICALS = [
         "slug": "crm-wellness",
         "title": "CRM para Centros de Wellness y Spa",
         "meta_title": "CRM para Centros de Wellness y Spa | Citas con IA | ZENIA",
-        "meta_desc": "CRM con IA para centros de wellness, spas y masajes. Automatiza citas, reduce cancelaciones y fideliza clientes. Desde €297/mes.",
+        "meta_desc": "CRM con IA para centros de wellness, spas y masajes. Automatiza citas, reduce cancelaciones y fideliza clientes. Desde €149/mes.",
         "badge": "Wellness",
         "h1_main": "CRM para Wellness y Spa.",
         "h1_gradient": "Agenda optimizada. Clientes que repiten.",
@@ -417,12 +419,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Gestion de citas:", "h2_gradient": "cero huecos vacios", "text": "El agente gestiona citas por WhatsApp, confirma 48h y 2h antes, y si alguien cancela, ofrece el hueco a clientes en lista de espera automaticamente."},
             {"icon": "chart", "h2_main": "Experiencia del cliente:", "h2_gradient": "de la cita a la fidelizacion", "text": "Despues del tratamiento, el sistema envia un mensaje de bienestar, recomienda el siguiente tratamiento segun su historial y ofrece paquetes personalizados. La experiencia premium no termina cuando el cliente se va."}
         ],
-        "results": [("-55%", "Cancelaciones"), ("+40%", "Retencion"), ("98%", "Apertura mensajes"), ("24/7", "Gestion citas"), ("5sem", "Implementacion"), ("+20%", "Ticket promedio")],
+        "results": [("-55%", "Cancelaciones"), ("+40%", "Retencion"), ("98%", "Apertura mensajes"), ("24/7", "Gestion citas"), ("48 h", "Tu demo"), ("+20%", "Ticket promedio")],
         "faqs": [
             ("Puedo gestionar diferentes terapeutas y tratamientos?", "Si. Cada terapeuta tiene su agenda. Cada tratamiento su duracion. El agente agenda sin solapamientos."),
             ("Funciona con bonos y paquetes?", "Si. El sistema gestiona bonos de sesiones, paquetes y renovaciones automaticas."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
-            ("Cuanto tarda la implementacion?", "5 semanas. Nosotros hacemos todo."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
+            ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días. Nosotros hacemos todo."),
             ("Se integra con mi software actual?", "Trabajamos para integrar con los principales softwares de gestion de spas y centros wellness."),
             ("Puedo enviar promociones por temporada?", "Si. Campanas segmentadas por tipo de tratamiento, frecuencia de visita y temporada.")
         ],
@@ -434,7 +436,7 @@ VERTICALS = [
         "slug": "crm-academias",
         "title": "CRM para Academias y Centros de Formacion",
         "meta_title": "CRM para Academias | Matriculas y Seguimiento con IA | ZENIA",
-        "meta_desc": "CRM con IA para academias y centros de formacion. Automatiza matriculas, seguimiento de alumnos y comunicacion por WhatsApp. Desde €297/mes.",
+        "meta_desc": "CRM con IA para academias y centros de formacion. Automatiza matriculas, seguimiento de alumnos y comunicacion por WhatsApp. Desde €149/mes.",
         "badge": "Educacion",
         "h1_main": "CRM para Academias.",
         "h1_gradient": "Mas matriculas. Alumnos comprometidos.",
@@ -447,12 +449,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Captacion de alumnos:", "h2_gradient": "responde antes que nadie", "text": "El agente responde consultas por WhatsApp con informacion de cursos, horarios, precios y disponibilidad. Agenda clases de prueba automaticamente. Tasa de conversion de consulta a matricula: +35%."},
             {"icon": "chart", "h2_main": "Retencion de alumnos:", "h2_gradient": "que no abandonen", "text": "El sistema detecta patrones de abandono (faltas consecutivas, bajo engagement) y activa mensajes de seguimiento antes de que el alumno cancele."}
         ],
-        "results": [("+35%", "Conversion consulta-matricula"), ("-30%", "Abandonos"), ("1min", "Respuesta a consultas"), ("24/7", "Atencion automatica"), ("5sem", "Implementacion"), ("+15%", "Renovacion matriculas")],
+        "results": [("+35%", "Conversion consulta-matricula"), ("-30%", "Abandonos"), ("1min", "Respuesta a consultas"), ("24/7", "Atencion automatica"), ("48 h", "Tu demo"), ("+15%", "Renovacion matriculas")],
         "faqs": [
             ("Funciona para diferentes tipos de formacion?", "Si. Idiomas, musica, artes marciales, informatica, oposiciones. Configuramos el sistema segun tu modelo."),
             ("Puedo gestionar multiples horarios y grupos?", "Si. El agente gestiona disponibilidad por curso, horario y nivel."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
-            ("Cuanto tarda la implementacion?", "5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
+            ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
             ("Puedo enviar comunicaciones a padres?", "Si. El sistema gestiona contactos de alumnos y tutores por separado."),
             ("Se integra con plataformas de e-learning?", "Trabajamos para integrar con las principales plataformas de formacion online.")
         ],
@@ -464,7 +466,7 @@ VERTICALS = [
         "slug": "crm-consultorias",
         "title": "CRM WhatsApp para Consultoras",
         "meta_title": "CRM para Consultoras | Seguimiento de Proyectos con IA | ZENIA",
-        "meta_desc": "CRM con IA para consultoras y asesoras. Automatiza seguimiento de clientes, propuestas y facturacion por WhatsApp. Desde €297/mes.",
+        "meta_desc": "CRM con IA para consultoras y asesoras. Automatiza seguimiento de clientes, propuestas y facturacion por WhatsApp. Desde €149/mes.",
         "badge": "Consultorias",
         "h1_main": "CRM para Consultoras.",
         "h1_gradient": "Clientes gestionados. Proyectos controlados.",
@@ -477,12 +479,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Pipeline de ventas:", "h2_gradient": "de la propuesta al cierre", "text": "Cada oportunidad se visualiza en un pipeline: contacto inicial, propuesta enviada, negociacion, cierre. El agente hace follow-up automatico si una propuesta lleva 5 dias sin respuesta. Tasa de cierre mejora un 25%."},
             {"icon": "chart", "h2_main": "Gestion de clientes:", "h2_gradient": "todo en un solo lugar", "text": "Cada cliente tiene un perfil con historial completo: proyectos realizados, propuestas pendientes, facturacion, comunicaciones. Tu equipo sabe exactamente donde esta cada cuenta sin preguntar."}
         ],
-        "results": [("+25%", "Tasa de cierre"), ("-3h", "Tiempo en follow-ups"), ("100%", "Visibilidad pipeline"), ("24/7", "Seguimiento automatico"), ("5sem", "Implementacion"), ("+30%", "Clientes recurrentes")],
+        "results": [("+25%", "Tasa de cierre"), ("-3h", "Tiempo en follow-ups"), ("100%", "Visibilidad pipeline"), ("24/7", "Seguimiento automatico"), ("48 h", "Tu demo"), ("+30%", "Clientes recurrentes")],
         "faqs": [
             ("Se integra con mi herramienta de gestion de proyectos?", "Trabajamos para integrar con Asana, Monday, Notion y las principales herramientas de PM."),
             ("Puedo gestionar multiples consultores?", "Si. Cada consultor tiene su cartera de clientes y proyectos. Los reportes se consolidan para direccion."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
-            ("Cuanto tarda la implementacion?", "5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
+            ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
             ("Puedo automatizar propuestas?", "El sistema genera borradores de propuestas basados en templates y datos del cliente."),
             ("Funciona para consultoras de diferentes sectores?", "Si. IT, estrategia, RRHH, legal, financiero. Configuramos segun tu modelo.")
         ],
@@ -494,7 +496,7 @@ VERTICALS = [
         "slug": "crm-medicos",
         "title": "CRM WhatsApp para Consultas Medicas",
         "meta_title": "CRM para Medicos | Citas y Pacientes con IA | ZENIA",
-        "meta_desc": "CRM con IA para consultas medicas. Automatiza citas, recordatorios y seguimiento de pacientes por WhatsApp. Desde €297/mes.",
+        "meta_desc": "CRM con IA para consultas medicas. Automatiza citas, recordatorios y seguimiento de pacientes por WhatsApp. Desde €149/mes.",
         "badge": "Salud",
         "h1_main": "CRM para Consultas Medicas.",
         "h1_gradient": "Pacientes atendidos. Agenda optimizada.",
@@ -507,12 +509,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Gestion de citas:", "h2_gradient": "automatizada por WhatsApp", "text": "El paciente escribe por WhatsApp. El agente verifica disponibilidad, ofrece horarios, confirma la cita y envia recordatorios automaticos. Si el paciente cancela, el hueco se ofrece a otros pacientes en lista de espera."},
             {"icon": "chart", "h2_main": "Seguimiento de pacientes:", "h2_gradient": "atencion continua", "text": "Recordatorios de revisiones periodicas, seguimiento post-consulta, avisos de resultados disponibles. Todo automatico, todo por WhatsApp, todo cumpliendo RGPD."}
         ],
-        "results": [("-50%", "No-shows"), ("80%", "Consultas automatizadas"), ("+30%", "Retencion pacientes"), ("24/7", "Gestion citas"), ("5sem", "Implementacion"), ("+25%", "Satisfaccion pacientes")],
+        "results": [("-50%", "No-shows"), ("80%", "Consultas automatizadas"), ("+30%", "Retencion pacientes"), ("24/7", "Gestion citas"), ("48 h", "Tu demo"), ("+25%", "Satisfaccion pacientes")],
         "faqs": [
             ("Es seguro para datos de pacientes?", "Si. Cumplimos RGPD y mejores practicas de proteccion de datos sanitarios."),
             ("Se integra con mi software de gestion clinica?", "Trabajamos para integrar con los principales softwares del sector."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
-            ("Cuanto tarda?", "5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
+            ("Cuanto tarda?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
             ("Los pacientes saben que es una IA?", "Si, transparencia total. Cuando necesitan hablar con una persona, la transferencia es inmediata."),
             ("Puedo gestionar varios doctores?", "Si. Cada doctor tiene su agenda. El agente gestiona todas.")
         ],
@@ -524,7 +526,7 @@ VERTICALS = [
         "slug": "crm-abogados",
         "title": "CRM WhatsApp para Despachos de Abogados",
         "meta_title": "CRM para Abogados | Leads y Seguimiento con IA | ZENIA",
-        "meta_desc": "CRM con IA para despachos de abogados. Cualifica leads, automatiza seguimiento de casos y comunicacion por WhatsApp. Desde €297/mes.",
+        "meta_desc": "CRM con IA para despachos de abogados. Cualifica leads, automatiza seguimiento de casos y comunicacion por WhatsApp. Desde €149/mes.",
         "badge": "Legal",
         "h1_main": "CRM para Abogados.",
         "h1_gradient": "Casos organizados. Clientes informados.",
@@ -537,12 +539,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Captacion de clientes:", "h2_gradient": "responde antes que nadie", "text": "El agente cualifica la consulta: tipo de caso, urgencia, presupuesto estimado. Filtra consultas serias de curiosos. Tu solo recibes leads cualificados listos para una primera reunion."},
             {"icon": "chart", "h2_main": "Gestion de casos:", "h2_gradient": "todo bajo control", "text": "Cada caso tiene un expediente digital con plazos, documentos, comunicaciones y facturacion. El cliente recibe updates automaticos sobre el estado de su caso sin que tengas que llamarle."}
         ],
-        "results": [("2min", "Respuesta a consultas"), ("+40%", "Conversion de leads"), ("100%", "Visibilidad de casos"), ("24/7", "Atencion automatica"), ("5sem", "Implementacion"), ("+30%", "Clientes referidos")],
+        "results": [("2min", "Respuesta a consultas"), ("+40%", "Conversion de leads"), ("100%", "Visibilidad de casos"), ("24/7", "Atencion automatica"), ("48 h", "Tu demo"), ("+30%", "Clientes referidos")],
         "faqs": [
             ("Es seguro para informacion legal confidencial?", "Si. Cumplimos RGPD y protocolos de confidencialidad legal. Encriptacion en transito y en reposo."),
             ("Se integra con software juridico?", "Trabajamos para integrar con los principales softwares de gestion de despachos."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
-            ("Cuanto tarda?", "5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
+            ("Cuanto tarda?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
             ("Puedo gestionar varios abogados?", "Si. Cada abogado tiene su cartera de casos con reportes consolidados."),
             ("El agente da asesoramiento legal?", "No. Solo cualifica consultas, agenda reuniones y gestiona comunicaciones. El asesoramiento lo da siempre el abogado.")
         ],
@@ -554,7 +556,7 @@ VERTICALS = [
         "slug": "crm-fotografos",
         "title": "CRM para Fotografos y Estudios",
         "meta_title": "CRM para Fotografos | Presupuestos y Citas con IA | ZENIA",
-        "meta_desc": "CRM con IA para fotografos y estudios de fotografia. Automatiza presupuestos, citas y seguimiento por WhatsApp. Desde €297/mes.",
+        "meta_desc": "CRM con IA para fotografos y estudios de fotografia. Automatiza presupuestos, citas y seguimiento por WhatsApp. Desde €149/mes.",
         "badge": "Fotografia",
         "h1_main": "CRM para Fotografos.",
         "h1_gradient": "Agenda llena. Presupuestos automaticos.",
@@ -567,12 +569,12 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Presupuestos automaticos:", "h2_gradient": "cierra mas sesiones", "text": "El agente pregunta tipo de sesion (boda, comunion, retrato, producto), fecha y ubicacion. Envia un presupuesto personalizado al instante con tus tarifas. Si el cliente acepta, agenda automaticamente."},
             {"icon": "chart", "h2_main": "Gestion de sesiones:", "h2_gradient": "de la reserva a la entrega", "text": "Cada sesion tiene un timeline: reserva, confirmacion, sesion, edicion, entrega. El cliente recibe updates automaticos en cada fase. Nunca mas te preguntan 'cuando estaran mis fotos?'."}
         ],
-        "results": [("+50%", "Respuesta a consultas"), ("+30%", "Sesiones cerradas"), ("1min", "Tiempo de presupuesto"), ("24/7", "Atencion Instagram/WA"), ("5sem", "Implementacion"), ("+40%", "Sesiones agendadas")],
+        "results": [("+50%", "Respuesta a consultas"), ("+30%", "Sesiones cerradas"), ("1min", "Tiempo de presupuesto"), ("24/7", "Atencion Instagram/WA"), ("48 h", "Tu demo"), ("+40%", "Sesiones agendadas")],
         "faqs": [
             ("Puedo personalizar presupuestos por tipo de sesion?", "Si. Configuras tus tarifas base por tipo y el agente genera presupuestos automaticos personalizados."),
             ("Funciona con Instagram DMs?", "Si. El agente gestiona consultas de WhatsApp e Instagram desde un solo panel."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
-            ("Cuanto tarda?", "5 semanas."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
+            ("Cuanto tarda?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
             ("Puedo gestionar entregas de fotos?", "Si. El sistema programa recordatorios de edicion y avisa al cliente cuando sus fotos estan listas."),
             ("Se adapta a mi estilo de trabajo?", "Si. Configuramos todo segun tu flujo: tipos de sesion, tiempos de entrega, tarifas, zonas de cobertura.")
         ],
@@ -585,7 +587,7 @@ VERTICALS = [
         "slug": "crm-whatsapp",
         "title": "CRM para WhatsApp en España",
         "meta_title": "CRM para WhatsApp en España | Agente IA para Negocios | ZENIA",
-        "meta_desc": "CRM con agente de IA para WhatsApp Business. Automatiza atencion al cliente, ventas y seguimiento. Para PYMEs en España. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para WhatsApp Business. Automatiza atencion al cliente, ventas y seguimiento. Para PYMEs en España. Desde €149/mes.",
         "badge": "WhatsApp",
         "h1_main": "CRM para WhatsApp.",
         "h1_gradient": "Tu negocio en piloto automatico.",
@@ -598,16 +600,16 @@ VERTICALS = [
             {"icon": "clock", "h2_main": "Agente de IA:", "h2_gradient": "tu mejor vendedor 24/7", "text": "El agente de IA contesta consultas, envia catalogos, toma pedidos, agenda citas y hace seguimiento. Todo por WhatsApp. Todo automatico. Y cuando la conversacion necesita un humano, transfiere al instante."},
             {"icon": "chart", "h2_main": "Para todo tipo de negocio:", "h2_gradient": "restaurantes, tiendas, clinicas y mas", "text": "Sea cual sea tu negocio, si tus clientes te escriben por WhatsApp, necesitas un CRM que gestione esas conversaciones. Restaurantes, gimnasios, clinicas, inmobiliarias, tiendas, consultoras. El sistema se adapta a tu vertical."}
         ],
-        "results": [("98%", "Apertura mensajes"), ("+45%", "Conversion ventas"), ("24/7", "Atencion automatica"), ("5sem", "Implementacion"), ("+60%", "Eficiencia equipo")],
+        "results": [("98%", "Apertura mensajes"), ("+45%", "Conversion ventas"), ("24/7", "Atencion automatica"), ("48 h", "Tu demo"), ("+60%", "Eficiencia equipo")],
         "faqs": [
             ("Que diferencia hay entre WhatsApp Business y un CRM WhatsApp?", "WhatsApp Business es la app. Un CRM WhatsApp es un sistema detras de la app que gestiona contactos, automatiza respuestas, hace seguimiento y te da metricas. Es la diferencia entre tener un telefono y tener un equipo de ventas."),
             ("Necesito la API de WhatsApp?", "Nosotros gestionamos todo. No necesitas conocimientos tecnicos ni tratar con Meta directamente."),
             ("Puede responder en varios idiomas?", "Si. El agente de IA puede atender en español, ingles y otros idiomas segun tus necesidades."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
             ("Cuantos agentes pueden usar el mismo numero?", "Dependiendo del plan, desde 1 hasta ilimitados."),
             ("Se integra con mi CRM actual?", "Trabajamos para integrar con los principales CRMs del mercado."),
             ("Puedo enviar mensajes masivos?", "Si, siguiendo las politicas de WhatsApp Business. Campanas segmentadas con tasas de apertura del 98%."),
-            ("Cuanto tarda la implementacion?", "5 semanas. Nosotros hacemos todo.")
+            ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días. Nosotros hacemos todo.")
         ],
         "cta_h2_main": "Deja de perder ventas en el canal que tus clientes",
         "cta_h2_gradient": "mas usan",
@@ -617,7 +619,7 @@ VERTICALS = [
         "slug": "crm-pymes",
         "title": "CRM con IA para PYMEs en España",
         "meta_title": "CRM para PYMEs en España | IA y WhatsApp | ZENIA",
-        "meta_desc": "CRM con agente de IA para PYMEs españolas. Automatiza ventas, atencion al cliente y operaciones. Sin conocimientos tecnicos. Desde €297/mes.",
+        "meta_desc": "CRM con agente de IA para PYMEs españolas. Automatiza ventas, atencion al cliente y operaciones. Sin conocimientos tecnicos. Desde €149/mes.",
         "badge": "PYMEs",
         "h1_main": "CRM para PYMEs.",
         "h1_gradient": "Simple. Potente. Automatico.",
@@ -627,17 +629,17 @@ VERTICALS = [
         "pains_with": ["CRM con toda la informacion de tus clientes", "Seguimiento automatico de cada oportunidad", "Agente IA que libera a tu equipo de tareas repetitivas", "Dashboard con metricas reales de tu negocio", "Tecnologia de multinacional a precio de PYME"],
         "content_blocks": [
             {"icon": "shield", "h2_main": "PYMEs españolas en", "h2_gradient": "2026", "text": "Las PYMEs representan el 99.8% del tejido empresarial español. Pero solo el 36% tiene un CRM. Las que lo tienen retienen un 27% mas de clientes y cierran un 30% mas de ventas. La diferencia no es el tamaño. Es el sistema."},
-            {"icon": "clock", "h2_main": "IA para PYMEs:", "h2_gradient": "no es solo para grandes", "text": "Hace 2 años, un agente de IA costaba €50,000 de desarrollo. Hoy, con Zenia, tienes uno funcionando en 5 semanas por €297/mes. La tecnologia se ha democratizado. La pregunta ya no es si puedes permitirtelo, sino si puedes permitirte no tenerlo."},
-            {"icon": "chart", "h2_main": "Done-for-you:", "h2_gradient": "nosotros hacemos todo", "text": "No te vendemos software para que lo configures tu. Nosotros analizamos tu negocio, configuramos el CRM, entrenamos el agente IA con tu catalogo y lo dejamos funcionando. Tu solo sigues atendiendo a tus clientes. En 5 semanas, tu negocio opera en piloto automatico."}
+            {"icon": "clock", "h2_main": "IA para PYMEs:", "h2_gradient": "no es solo para grandes", "text": "Hace 2 años, un agente de IA costaba €50,000 de desarrollo. Hoy, con Zenia, tienes uno funcionando en pocos días desde 149 €/mes. La tecnologia se ha democratizado. La pregunta ya no es si puedes permitirtelo, sino si puedes permitirte no tenerlo."},
+            {"icon": "chart", "h2_main": "Done-for-you:", "h2_gradient": "nosotros hacemos todo", "text": "No te vendemos software para que lo configures tu. Nosotros analizamos tu negocio, configuramos el CRM, entrenamos el agente IA con tu catalogo y lo dejamos funcionando. Tu solo sigues atendiendo a tus clientes. En pocos días, tu negocio opera en piloto automatico."}
         ],
-        "results": [("+30%", "Ventas"), ("+27%", "Retencion"), ("5sem", "Implementacion"), ("€297", "Desde/mes"), ("0", "Conocimientos tecnicos"), ("+60%", "Eficiencia operativa")],
+        "results": [("+30%", "Ventas"), ("+27%", "Retencion"), ("48 h", "Tu demo"), ("149 €", "Desde/mes"), ("0", "Conocimientos tecnicos"), ("+60%", "Eficiencia operativa")],
         "faqs": [
             ("Que es un CRM?", "Un sistema que centraliza toda la informacion de tus clientes: contactos, conversaciones, compras, preferencias. Te permite hacer seguimiento automatico y no perder ninguna oportunidad."),
             ("Necesito conocimientos tecnicos?", "No. Nosotros hacemos todo. Tu equipo solo necesita saber usar WhatsApp."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
             ("Para que tipo de negocio funciona?", "Restaurantes, gimnasios, clinicas, tiendas, inmobiliarias, consultoras, academias y mas. Configuramos segun tu vertical."),
-            ("Cuanto tarda?", "5 semanas desde la firma."),
-            ("Puedo cancelar cuando quiera?", "Si. Sin permanencia."),
+            ("Cuanto tarda?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
+            ("Puedo cancelar cuando quiera?", "El compromiso mínimo es de tres meses. Después, puedes cancelar cuando quieras."),
             ("Que incluye el setup?", "Analisis de tu negocio, configuracion del CRM, entrenamiento del agente IA con tu catalogo/servicios, integracion con WhatsApp y pruebas."),
             ("Es mejor que Hubspot o Salesforce?", "No somos un software generico. Somos un servicio de implementacion completa con agente IA personalizado. Tu no configuras nada. Nosotros hacemos todo.")
         ],
@@ -649,27 +651,27 @@ VERTICALS = [
         "slug": "crm-negocios-pequenos",
         "title": "CRM WhatsApp para Negocios Pequeños",
         "meta_title": "CRM para Negocios Pequeños | WhatsApp con IA | ZENIA",
-        "meta_desc": "CRM con WhatsApp e IA para negocios pequeños. Automatiza atencion, ventas y fidelizacion sin conocimientos tecnicos. Desde €297/mes.",
+        "meta_desc": "CRM con WhatsApp e IA para negocios pequeños. Automatiza atencion, ventas y fidelizacion sin conocimientos tecnicos. Desde €149/mes.",
         "badge": "Negocios",
         "h1_main": "CRM para Negocios Pequeños.",
         "h1_gradient": "Grande en resultados. Simple de usar.",
-        "lead": "No necesitas un equipo de IT. No necesitas saber de tecnologia. Solo necesitas WhatsApp y 5 semanas. Nosotros hacemos el resto.",
+        "lead": "No necesitas un equipo de IT. No necesitas saber de tecnologia. Solo necesitas WhatsApp. Nosotros hacemos el resto.",
         "pain_title": "negocios pequeños",
         "pains_without": ["Haces todo tu: vendes, atiendes, facturas, cobras", "Pierdes clientes porque no puedes estar en todo", "Tu competencia responde mas rapido", "No tienes tiempo para marketing ni seguimiento", "Trabajas 12 horas y sientes que no avanzas"],
         "pains_with": ["Un agente IA que atiende mientras tu trabajas", "Respuesta instantanea a clientes 24/7", "Seguimiento automatico que no olvida a nadie", "Campanas de fidelizacion que se envian solas", "Mas tiempo para lo que importa: tu negocio"],
         "content_blocks": [
             {"icon": "shield", "h2_main": "Negocios pequeños en", "h2_gradient": "2026", "text": "Si tienes un negocio pequeño, probablemente haces de todo: vendes, atiendes, compras, facturas, limpias. No tienes tiempo para responder WhatsApps a las 11 de la noche. Pero tu cliente espera respuesta. Un agente de IA lo hace por ti mientras duermes."},
             {"icon": "clock", "h2_main": "Tu primer empleado digital:", "h2_gradient": "sin nomina", "text": "Un agente de IA cuesta menos que un empleado a media jornada. Pero trabaja 24/7, no pide vacaciones y no comete errores de seguimiento. Es tu primer empleado digital. Y el mas rentable."},
-            {"icon": "chart", "h2_main": "Sin complicaciones:", "h2_gradient": "nosotros hacemos todo", "text": "No necesitas instalar nada. No necesitas saber de CRM ni de IA. Nos cuentas tu negocio, nosotros configuramos todo, y en 5 semanas tienes un sistema que trabaja por ti."}
+            {"icon": "chart", "h2_main": "Sin complicaciones:", "h2_gradient": "nosotros hacemos todo", "text": "No necesitas instalar nada. No necesitas saber de CRM ni de IA. Nos cuentas tu negocio, nosotros configuramos todo, y en pocos días tienes un sistema que trabaja por ti."}
         ],
-        "results": [("24/7", "Atencion automatica"), ("€297", "Desde/mes"), ("5sem", "Listo para usar"), ("0", "Conocimientos tecnicos"), ("+50%", "Tiempo libre"), ("+30%", "Ventas recurrentes")],
+        "results": [("24/7", "Atencion automatica"), ("149 €", "Desde/mes"), ("48 h", "Tu demo"), ("0", "Conocimientos tecnicos"), ("+50%", "Tiempo libre"), ("+30%", "Ventas recurrentes")],
         "faqs": [
             ("Que tipo de negocio puede usarlo?", "Cualquiera que reciba consultas o pedidos por WhatsApp: peluquerias, tiendas, restaurantes, talleres, clinicas, estudios, consultoras."),
             ("De verdad no necesito saber nada de tecnologia?", "De verdad. Nosotros hacemos todo. Tu solo nos cuentas como funciona tu negocio y nosotros lo automatizamos."),
-            ("Cuanto cuesta?", "Desde €297/mes con setup de €997."),
+            ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis."),
             ("Es caro para un negocio pequeño?", "Es menos que un empleado a media jornada. Y trabaja 24/7. La pregunta es: cuanto te cuesta NO tenerlo?"),
-            ("Cuanto tarda?", "5 semanas."),
-            ("Puedo cancelar?", "Si. Sin permanencia."),
+            ("Cuanto tarda?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
+            ("Puedo cancelar?", "El compromiso mínimo es de tres meses. Después, puedes cancelar cuando quieras."),
             ("Que pasa si no funciona para mi negocio?", "Antes de empezar, analizamos tu negocio para confirmar que el sistema tiene sentido. Si no es para ti, te lo decimos. No vendemos humo."),
             ("Como empiezo?", "Escribenos por WhatsApp. En 30 minutos te explicamos todo y evaluamos si encaja con tu negocio.")
         ],
@@ -735,7 +737,7 @@ def render_footer():
       <div class="footer-brand">
         <div class="footer-logo">{FOOTER_SVG_LOGO}<span>ZENIA</span></div>
         <p class="footer-tagline">Go Beyond</p>
-        <p>Ayudamos a negocios a automatizar operaciones con agentes de IA y CRM inteligente. Resultados medibles en 5 semanas.</p>
+        <p>Ayudamos a negocios a automatizar operaciones con agentes de IA y CRM inteligente. La demo con tu web, en 48 horas.</p>
       </div>
       <div class="footer-columns">
         <div class="footer-col">
@@ -937,7 +939,7 @@ def generate_landing(v):
   "provider":{{"@type":"Organization","name":"ZENIA","url":"https://zeniapartners.com"}},
   "description":"{v["meta_desc"]}",
   "areaServed":{{"@type":"Country","name":"Spain"}},
-  "offers":{{"@type":"Offer","priceCurrency":"EUR","price":"297","priceSpecification":{{"@type":"UnitPriceSpecification","price":"297","priceCurrency":"EUR","unitText":"mes"}},"description":"Plan Starter — 1 canal + 1 agente IA","url":"https://zeniapartners.com/es/{v["slug"]}.html"}}
+  "offers":{{"@type":"Offer","priceCurrency":"EUR","price":"149","priceSpecification":{{"@type":"UnitPriceSpecification","price":"149","priceCurrency":"EUR","unitText":"MONTH"}},"description":"Agente de WhatsApp (una sede). Puesta en marcha de 390 €, sin IVA.","url":"https://zeniapartners.com/es/{v["slug"]}.html"}}
 }}
 </script>
 
@@ -974,7 +976,7 @@ def generate_landing(v):
       <a href="{wa_link}" class="btn btn-primary btn-arrow">Hablar por WhatsApp</a>
       <a href="#solucion" class="btn btn-secondary">Ver como funciona</a>
     </div>
-    <p class="hero-micro">Implementacion completa en 5 semanas. Desde €297/mes.</p>
+    <p class="hero-micro">Demo con tu web en 48 horas. Desde 149 €/mes.</p>
   </div>
 </section>
 
@@ -1044,7 +1046,7 @@ def generate_landing(v):
     <div>
       <span class="section-label">Proceso</span>
       <h2 class="section-title">Como <span class="text-gradient">funciona</span></h2>
-      <p class="section-desc">De la primera llamada a tu negocio en piloto automatico. 5 semanas.</p>
+      <p class="section-desc">De la primera llamada a tu negocio en piloto automatico: la demo en 48 horas y, con tu visto bueno, funcionando en pocos días.</p>
     </div>
     <div class="process-steps" style="grid-template-columns:repeat(3,1fr);margin-top:60px">
       <div class="process-step">
@@ -1055,7 +1057,7 @@ def generate_landing(v):
       <div class="process-step">
         <div class="step-number">02</div>
         <h3>Configuramos todo</h3>
-        <p>En 5 semanas montamos tu CRM, entrenamos tu agente de IA personalizado y conectamos WhatsApp.</p>
+        <p>Un ingeniero de nuestro equipo monta tu CRM, entrena tu agente de IA y conecta WhatsApp. La demo, en 48 horas.</p>
       </div>
       <div class="process-step">
         <div class="step-number">03</div>
@@ -1069,54 +1071,7 @@ def generate_landing(v):
 <hr class="section-divider">
 
 <!-- PRICING -->
-<section class="section" id="precios">
-  <div class="container">
-    <div class="text-center">
-      <span class="section-label">Precios</span>
-      <h2 class="section-title">Planes y <span class="text-gradient">precios</span></h2>
-      <p class="section-desc">Sin permanencia. Sin sorpresas. Setup incluye configuracion completa + entrenamiento de tu agente de IA personalizado.</p>
-    </div>
-    <div class="services-grid" style="grid-template-columns:repeat(3,1fr);margin-top:48px">
-      <div class="service-card" style="text-align:center">
-        <h3>Starter</h3>
-        <div class="impact-number text-gradient" style="margin:16px 0 8px">€297<span style="font-size:16px;font-weight:400">/mes</span></div>
-        <p style="color:var(--text-muted);font-size:13px;margin-bottom:20px">1 canal + 1 agente IA</p>
-        <ul style="list-style:none;text-align:left;font-size:14px;color:var(--text-secondary);line-height:2.2">
-          <li>WhatsApp o Instagram</li>
-          <li>Agente IA entrenado con tu catalogo</li>
-          <li>Respuestas automaticas 24/7</li>
-          <li>Dashboard de metricas</li>
-        </ul>
-      </div>
-      <div class="service-card" style="text-align:center;border-color:var(--primary)">
-        <div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--primary);font-weight:600;margin-bottom:8px">Recomendado</div>
-        <h3>Growth</h3>
-        <div class="impact-number" style="color:#22c55e;margin:16px 0 8px">€497<span style="font-size:16px;font-weight:400">/mes</span></div>
-        <p style="color:var(--text-muted);font-size:13px;margin-bottom:20px">Multicanal + CRM completo</p>
-        <ul style="list-style:none;text-align:left;font-size:14px;color:var(--text-secondary);line-height:2.2">
-          <li>WhatsApp + Instagram + Web</li>
-          <li>CRM con pipeline de ventas</li>
-          <li>Automatizaciones avanzadas</li>
-          <li>Reportes y analitica</li>
-          <li>Soporte prioritario</li>
-        </ul>
-      </div>
-      <div class="service-card" style="text-align:center">
-        <h3>Enterprise</h3>
-        <div class="impact-number text-gradient" style="margin:16px 0 8px">A medida</div>
-        <p style="color:var(--text-muted);font-size:13px;margin-bottom:20px">Solucion a medida</p>
-        <ul style="list-style:none;text-align:left;font-size:14px;color:var(--text-secondary);line-height:2.2">
-          <li>Todos los canales</li>
-          <li>Integraciones custom</li>
-          <li>Multiples agentes IA</li>
-          <li>SLA dedicado</li>
-          <li>Account manager</li>
-        </ul>
-      </div>
-    </div>
-    <p style="text-align:center;margin-top:32px;font-size:14px;color:var(--text-muted)">Setup desde €997 (configuracion + training IA) · Validez: 7 dias · <strong style="color:var(--text-secondary)">Menos que un empleado a media jornada</strong></p>
-  </div>
-</section>
+<!-- zenia:planes -->
 
 <hr class="section-divider">
 
@@ -1245,11 +1200,11 @@ def generate_city_page(city_data):
 
     faq_items = [
         (f"Que tipo de negocios en {c['city']} pueden usar Zenia?", f"Restaurantes, gimnasios, clinicas, salones de belleza, tiendas, inmobiliarias, hoteles, academias, consultoras y cualquier negocio en {c['city']} que reciba consultas por WhatsApp."),
-        ("Cuanto cuesta?", "Desde €297/mes con setup de €997. Implementacion completa en 5 semanas."),
+        ("Cuanto cuesta?", "Desde 149 € al mes, con 390 € de puesta en marcha (sin IVA). El primer mes de cuota es gratis. La demo con tu web, en 48 horas; con tu visto bueno, funcionando en pocos días."),
         ("Necesito conocimientos tecnicos?", "No. Nosotros hacemos todo. Tu equipo solo necesita saber usar WhatsApp."),
         (f"Tienen oficina en {c['city']}?", f"Trabajamos de forma remota con clientes en toda España, incluyendo {c['city']}. La implementacion es 100% digital."),
-        ("Cuanto tarda la implementacion?", "5 semanas desde la firma."),
-        ("Puedo cancelar cuando quiera?", "Si. Sin permanencia, sin penalizaciones."),
+        ("Cuanto tarda la implementacion?", "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días."),
+        ("Puedo cancelar cuando quiera?", "El compromiso mínimo es de tres meses. Después, puedes cancelar cuando quieras."),
     ]
 
     faq_schema = ',\n    '.join([
@@ -1282,7 +1237,7 @@ def generate_city_page(city_data):
 </script>
 
 <title>CRM con IA para Negocios en {c["city"]} | ZENIA</title>
-<meta name="description" content="CRM con agente de IA y WhatsApp para negocios en {c["city"]}. Automatiza atencion, ventas y fidelizacion. Implementacion completa en 5 semanas. Desde €297/mes.">
+<meta name="description" content="CRM con agente de IA y WhatsApp para negocios en {c["city"]}. Automatiza atencion, ventas y fidelizacion. Demo con tu web en 48 horas. Desde 149 €/mes.">
 <link rel="canonical" href="https://zeniapartners.com/es/{c["slug"]}.html">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="ZENIA">
@@ -1296,7 +1251,7 @@ def generate_city_page(city_data):
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="CRM con IA para Negocios en {c["city"]} | ZENIA">
-<meta property="og:description" content="Automatiza tu negocio en {c["city"]} con agente de IA y WhatsApp. Desde €297/mes.">
+<meta property="og:description" content="Automatiza tu negocio en {c["city"]} con agente de IA y WhatsApp. Desde €149/mes.">
 <meta property="og:url" content="https://zeniapartners.com/es/{c["slug"]}.html">
 <meta property="og:site_name" content="ZENIA">
 <meta property="og:image" content="https://zeniapartners.com/assets/images/og-image.png">
@@ -1306,7 +1261,7 @@ def generate_city_page(city_data):
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CRM con IA para Negocios en {c["city"]} | ZENIA">
-<meta name="twitter:description" content="Automatiza tu negocio en {c["city"]} con agente de IA y WhatsApp. Desde €297/mes.">
+<meta name="twitter:description" content="Automatiza tu negocio en {c["city"]} con agente de IA y WhatsApp. Desde €149/mes.">
 <meta name="twitter:image" content="https://zeniapartners.com/assets/images/og-image.png">
 
 <script type="application/ld+json">
@@ -1353,7 +1308,7 @@ def generate_city_page(city_data):
       <a href="{wa_link}" class="btn btn-primary btn-arrow">Hablar por WhatsApp</a>
       <a href="#verticales" class="btn btn-secondary">Ver soluciones</a>
     </div>
-    <p class="hero-micro">Implementacion completa en 5 semanas. Desde €297/mes.</p>
+    <p class="hero-micro">Demo con tu web en 48 horas. Desde 149 €/mes.</p>
   </div>
 </section>
 
@@ -1390,7 +1345,7 @@ def generate_city_page(city_data):
       <div class="process-step">
         <div class="step-number">02</div>
         <h3>Configuramos todo</h3>
-        <p>En 5 semanas montamos tu CRM y entrenamos tu agente IA.</p>
+        <p>Un ingeniero de nuestro equipo monta tu CRM y tu agente sobre lo tuyo. La demo, en 48 horas.</p>
       </div>
       <div class="process-step">
         <div class="step-number">03</div>
@@ -1404,53 +1359,7 @@ def generate_city_page(city_data):
 <hr class="section-divider">
 
 <!-- PRICING -->
-<section class="section" id="precios">
-  <div class="container">
-    <div class="text-center">
-      <span class="section-label">Precios</span>
-      <h2 class="section-title">Planes y <span class="text-gradient">precios</span></h2>
-      <p class="section-desc">Sin permanencia. Setup incluye configuracion completa + training IA.</p>
-    </div>
-    <div class="services-grid" style="grid-template-columns:repeat(3,1fr);margin-top:48px">
-      <div class="service-card" style="text-align:center">
-        <h3>Starter</h3>
-        <div class="impact-number text-gradient" style="margin:16px 0 8px">€297<span style="font-size:16px;font-weight:400">/mes</span></div>
-        <p style="color:var(--text-muted);font-size:13px;margin-bottom:20px">1 canal + 1 agente IA</p>
-        <ul style="list-style:none;text-align:left;font-size:14px;color:var(--text-secondary);line-height:2.2">
-          <li>WhatsApp o Instagram</li>
-          <li>Agente IA personalizado</li>
-          <li>24/7 automatico</li>
-          <li>Dashboard</li>
-        </ul>
-      </div>
-      <div class="service-card" style="text-align:center;border-color:var(--primary)">
-        <div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--primary);font-weight:600;margin-bottom:8px">Recomendado</div>
-        <h3>Growth</h3>
-        <div class="impact-number" style="color:#22c55e;margin:16px 0 8px">€497<span style="font-size:16px;font-weight:400">/mes</span></div>
-        <p style="color:var(--text-muted);font-size:13px;margin-bottom:20px">Multicanal + CRM</p>
-        <ul style="list-style:none;text-align:left;font-size:14px;color:var(--text-secondary);line-height:2.2">
-          <li>WhatsApp + Instagram + Web</li>
-          <li>Pipeline de ventas</li>
-          <li>Automatizaciones</li>
-          <li>Reportes</li>
-          <li>Soporte prioritario</li>
-        </ul>
-      </div>
-      <div class="service-card" style="text-align:center">
-        <h3>Enterprise</h3>
-        <div class="impact-number text-gradient" style="margin:16px 0 8px">A medida</div>
-        <p style="color:var(--text-muted);font-size:13px;margin-bottom:20px">A medida</p>
-        <ul style="list-style:none;text-align:left;font-size:14px;color:var(--text-secondary);line-height:2.2">
-          <li>Todos los canales</li>
-          <li>Integraciones custom</li>
-          <li>Multiples agentes</li>
-          <li>SLA dedicado</li>
-        </ul>
-      </div>
-    </div>
-    <p style="text-align:center;margin-top:32px;font-size:14px;color:var(--text-muted)">Setup desde €997 · Validez: 7 dias · <strong style="color:var(--text-secondary)">Menos que un empleado a media jornada</strong></p>
-  </div>
-</section>
+<!-- zenia:planes -->
 
 <hr class="section-divider">
 

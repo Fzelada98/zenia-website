@@ -1,0 +1,172 @@
+[
+ {
+  "archivo": "blog/desarrollo-agente-ai-peluqueria.html",
+  "viejo": "Setup one-off con integración a tu <a href=\"/blog/agenda-online-peluqueria-whatsapp.html\">agenda y CRM</a>: <strong>997 euros</strong>.",
+  "nuevo": "Puesta en marcha única con integración a tu <a href=\"/blog/agenda-online-peluqueria-whatsapp.html\">agenda y CRM</a>: <strong>1.490 euros</strong>."
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ai-peluqueria.html",
+  "viejo": "Suscripción Growth (WhatsApp API, agente, CRM, mantenimiento incluido): <strong>497 euros/mes</strong>.",
+  "nuevo": "Suscripción Oficina de IA (WhatsApp, agenda, seguimiento comercial y memoria de cada cliente, mantenimiento incluido): <strong>349 euros/mes</strong>."
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ai-peluqueria.html",
+  "viejo": "<strong>6.961 euros</strong>. La diferencia son 11.000-26.000 euros",
+  "nuevo": "<strong>5.678 euros</strong>. La diferencia son 12.000-27.000 euros"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "y cuánto cuesta acabarlo en cinco semanas.",
+  "nuevo": "y cuánto cuesta ponerlo en marcha."
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "Coste real de desarrollo y cronograma de cinco semanas",
+  "nuevo": "Coste real de desarrollo y cronograma paso a paso"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "297 &ndash; 497 &euro;",
+  "nuevo": "149 &ndash; 349 &euro;"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "distribuye el trabajo en cinco semanas: semana 1 descubrimiento",
+  "nuevo": "distribuye el trabajo en cinco pasos: paso 1 descubrimiento"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "semana 2 integración clínica",
+  "nuevo": "paso 2 integración clínica"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "semana 3 construcción",
+  "nuevo": "paso 3 construcción"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "semana 4 pruebas",
+  "nuevo": "paso 4 pruebas"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "semana 5 activación",
+  "nuevo": "paso 5 activación"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "añadimos una semana 0 de descubrimiento técnico",
+  "nuevo": "añadimos un paso 0 de descubrimiento técnico"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-de-fisioterapia.html",
+  "viejo": "Setup en cinco semanas, código y datos en propiedad.",
+  "nuevo": "Demo en 48 horas y, con tu visto bueno, funcionando en pocos días; código y datos en propiedad."
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Roadmap de desarrollo en 6 semanas",
+  "nuevo": "Roadmap de desarrollo paso a paso"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "es realista en 6 semanas si el PMS tiene API estable. Cuando el PMS es cerrado o hay que migrar datos de un sistema legacy, el plazo sube a 9-12 semanas por el peso",
+  "nuevo": "es realista con la demo en 48 horas y, con tu visto bueno, funcionando en pocos días si el PMS tiene API estable. Cuando el PMS es cerrado o hay que migrar datos de un sistema legacy, el plazo se alarga por el peso"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Semana 1: Descubrimiento",
+  "nuevo": "Paso 1: Descubrimiento"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Semana 2: Infraestructura",
+  "nuevo": "Paso 2: Infraestructura"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Semana 3: Orquestador",
+  "nuevo": "Paso 3: Orquestador"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Semana 4: LLM",
+  "nuevo": "Paso 4: LLM"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Semana 5: Piloto",
+  "nuevo": "Paso 5: Piloto"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Semana 6: Rollout",
+  "nuevo": "Paso 6: Rollout"
+ },
+ {
+  "archivo": "blog/desarrollo-agente-ia-clinicas-dentales.html",
+  "viejo": "Piloto en 6 semanas, ROI",
+  "nuevo": "Demo en 48 horas y piloto en pocos días con tu visto bueno, ROI"
+ },
+ {
+  "archivo": "blog/diferencia-entre-crm-y-erp-pymes.html",
+  "viejo": "997 € de setup + 297 €/mes en plan Starter, 497 €/mes en Growth, Enterprise a medida.",
+  "nuevo": "Agente de WhatsApp, 390 € de puesta en marcha + 149 €/mes; Oficina de IA, 1.490 € + 349 €/mes."
+ },
+ {
+  "archivo": "blog/diferencia-entre-crm-y-erp-pymes.html",
+  "viejo": "los planes son 997 € de setup, 297 €/mes en Starter y 497 €/mes en Growth, con Enterprise a medida.",
+  "nuevo": "los planes son el Agente de WhatsApp, con 390 € de puesta en marcha + 149 €/mes, y la Oficina de IA, con 1.490 € + 349 €/mes."
+ },
+ {
+  "archivo": "blog/diferencia-entre-crm-y-erp-pymes.html",
+  "viejo": "Precios de octubre de 2026.",
+  "nuevo": "Precios de diciembre de 2026."
+ },
+ {
+  "archivo": "blog/doble-opt-in-whatsapp-business.html",
+  "viejo": "estos precios públicos (octubre de 2026)",
+  "nuevo": "estos precios públicos (diciembre de 2026)"
+ },
+ {
+  "archivo": "blog/doble-opt-in-whatsapp-business.html",
+  "viejo": "<td>Starter</td><td>997 €</td><td>297 €/mes</td><td>WhatsApp Business API, CRM, flujo de doble opt-in, panel de consentimientos, hasta 1.000 contactos activos</td>",
+  "nuevo": "<td>Agente de WhatsApp</td><td>390 €</td><td>149 €/mes</td><td>WhatsApp Business API, flujo de doble opt-in, panel de consentimientos</td>"
+ },
+ {
+  "archivo": "blog/doble-opt-in-whatsapp-business.html",
+  "viejo": "<td>Growth</td><td>Incluido en setup Starter</td><td>497 €/mes</td><td>Todo lo anterior más agente de IA personalizado, campañas segmentadas, hasta 10.000 contactos activos</td>",
+  "nuevo": "<td>Oficina de IA</td><td>1.490 €</td><td>349 €/mes</td><td>Todo lo anterior más hasta cuatro agentes conectados al negocio (WhatsApp, agenda, seguimiento comercial y memoria de cada cliente)</td>"
+ },
+ {
+  "archivo": "blog/doble-opt-in-whatsapp-business.html",
+  "viejo": "<td>Enterprise</td><td>A medida</td><td>A medida</td><td>Multi-sede, integraciones a CRM/ERP propio, DPO como contacto, auditoría trimestral de consentimientos</td>",
+  "nuevo": "<td>Agente de WhatsApp con 2 o 3 sedes</td><td>590 €</td><td>199 €/mes</td><td>Lo mismo que el Agente de WhatsApp, para varias sedes</td>"
+ },
+ {
+  "archivo": "blog/embudo-de-ventas-con-whatsapp.html",
+  "viejo": "parte de 997 EUR de setup + 297 EUR/mes (plan Starter). Para empresas con más volumen, el plan Growth son 497 EUR/mes.",
+  "nuevo": "parte de 390 EUR de puesta en marcha + 149 EUR/mes (Agente de WhatsApp). Para empresas que necesitan más agentes, la Oficina de IA son 349 EUR/mes."
+ },
+ {
+  "archivo": "blog/embudo-de-ventas-con-whatsapp.html",
+  "viejo": "unos 589 EUR/mes todo incluido",
+  "nuevo": "unos 441 EUR/mes todo incluido"
+ },
+ {
+  "archivo": "blog/embudo-de-ventas-con-whatsapp.html",
+  "viejo": "plan Starter 997 EUR de setup + 297 EUR/mes, Growth 497 EUR/mes, Enterprise a medida.",
+  "nuevo": "Agente de WhatsApp 390 EUR de puesta en marcha + 149 EUR/mes, Oficina de IA 1.490 EUR + 349 EUR/mes."
+ },
+ {
+  "archivo": "blog/embudo-de-ventas-con-whatsapp.html",
+  "viejo": "Sumado al plan Growth, el embudo completo cuesta unos 589 EUR/mes.",
+  "nuevo": "Sumado a la Oficina de IA, el embudo completo cuesta unos 441 EUR/mes."
+ },
+ {
+  "archivo": "blog/embudo-de-ventas-con-whatsapp.html",
+  "viejo": "operativo en 2-5 semanas",
+  "nuevo": "demo en 48 horas y operativo en pocos días"
+ }
+]

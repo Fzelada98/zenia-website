@@ -24,25 +24,32 @@ Además: automatización de campañas por WhatsApp, integraciones con la agenda,
 el sistema de reservas o los pagos que la empresa ya usa, y desarrollo de plataformas SaaS a
 medida con IA en el centro.
 
-## 2. Precios (publicados en https://zeniapartners.com/es/#precios)
+## 2. Precios (publicados en https://zeniapartners.com/es/#precio)
 
-| Plan | Precio | Incluye |
-|---|---|---|
-| Starter | 297 € al mes | CRM hasta 3 usuarios, integración con WhatsApp Business, 3 automatizaciones activas, soporte por email |
-| Growth (recomendado) | 497 € al mes | CRM hasta 10 usuarios, agente de IA por WhatsApp, automatizaciones ilimitadas, integraciones omnicanal, soporte prioritario |
-| Enterprise | desde 897 € al mes | Usuarios ilimitados, agentes de IA personalizados, integraciones a medida, SLA garantizado, customer success dedicado |
+Precios de diciembre de 2026, sin IVA.
 
-- Setup único: 997 € (diagnóstico de procesos, configuración, integraciones iniciales y formación del equipo).
-- Permanencia mínima: 3 meses.
+| Plan | Puesta en marcha | Cuota | Incluye |
+|---|---|---|---|
+| Agente de WhatsApp (una sede) | 390 € | 149 € al mes | Contesta en segundos con la información del negocio, las 24 horas; reserva en la agenda; lo deja todo en el CRM |
+| Agente de WhatsApp (2 o 3 sedes) | 590 € | 199 € al mes | Lo mismo, con la información y los horarios de cada sede |
+| Oficina de IA | 1.490 € | 349 € al mes | Hasta cuatro agentes conectados al negocio y trabajando juntos: WhatsApp, agenda, seguimiento comercial y memoria de cada cliente |
+
+- El primer mes de cuota es gratis.
+- Compromiso mínimo: 3 meses.
+- La demo es gratis: se prepara con la web del negocio en 48 horas.
 - Capacidad: como máximo 3 implantaciones simultáneas.
 
 ## 3. Cómo trabaja y cuánto tarda
 
-Unas cinco semanas desde la firma:
-- Semanas 1-2: diagnóstico de la operativa, mapa de procesos y conexión de canales.
-- Semanas 3-4: diseño del CRM y entrenamiento del agente con el catálogo, los horarios, el
-  tono de marca, las preguntas frecuentes y las reglas del negocio.
-- Semana 5: lanzamiento, seguimiento y ajustes con datos reales.
+Un ingeniero del equipo se mete en el negocio y monta los agentes sobre lo que ya usa. La demo
+está en 48 horas; con el visto bueno del cliente, queda funcionando en pocos días (lo que más
+puede alargarlo es la verificación del número de WhatsApp con Meta, que no depende de Zenia):
+- Demo con la web del negocio en 48 horas: un agente con su información, para probarlo desde
+  el móvil como lo haría un cliente.
+- Montaje y prueba con el cliente: se conecta a su WhatsApp, su agenda y su CRM. Antes de
+  activarlo, el cliente repasa con su ingeniero todo lo que dice.
+- Ajuste cada semana con lo que de verdad preguntan los clientes. Cuando el WhatsApp va solo,
+  se suman la agenda, el seguimiento comercial y la memoria de cada cliente.
 
 No hace falta conocimiento técnico: Zenia configura todo y entrega un panel para ver
 conversaciones, métricas y ajustar mensajes. Los datos se alojan en infraestructura europea
@@ -99,12 +106,14 @@ Ficha: https://zeniapartners.com/es/caso-cicero.html
 ## 6. Preguntas frecuentes
 
 **¿Cuánto cuesta un agente de IA para WhatsApp con Zenia Partners?**
-El plan Growth, que incluye el agente de IA por WhatsApp y el CRM, cuesta 497 € al mes más un
-setup único de 997 €. El plan Starter (297 € al mes) cubre CRM y automatizaciones esenciales,
-y Enterprise (desde 897 € al mes) es para agentes e integraciones a medida.
+La demo es gratis. El agente de WhatsApp cuesta 390 € de puesta en marcha y 149 € al mes para
+una sede (590 € y 199 € al mes con dos o tres sedes). La «Oficina de IA», con hasta cuatro
+agentes conectados al negocio, 1.490 € y 349 € al mes. El primer mes de cuota es gratis.
+Precios sin IVA, con un compromiso mínimo de tres meses.
 
 **¿Cuánto tarda en estar funcionando?**
-Unas cinco semanas desde la firma.
+La demo, 48 horas desde que el negocio deja su web. Con su visto bueno, queda funcionando en
+pocos días.
 
 **¿Funciona con el software que ya uso?**
 Sí. Se conecta con WhatsApp Business API, Instagram, calendarios, CRMs existentes, sistemas
@@ -145,9 +154,11 @@ leads, books and confirms appointments, sends reminders, wins back inactive cust
 hands over to a person when needed. Everything is logged in the CRM, and it integrates with
 the calendar, catalogue, booking and payment tools the business already uses.
 
-- Pricing: Starter €297/month · Growth €497/month (includes the WhatsApp AI agent) ·
-  Enterprise from €897/month · one-off setup €997 · 3-month minimum term.
-- Rollout: about five weeks (discovery and channel setup, CRM design and agent training, launch).
+- Pricing (excl. VAT): WhatsApp agent, one-off setup of €390 plus €149/month for one location
+  (€590 plus €199/month for 2 or 3 locations) · AI Office, up to four agents connected to the
+  business (WhatsApp, calendar, sales follow-up and a memory of every client), €1,490 plus
+  €349/month · first monthly fee free · 3-month minimum term.
+- Rollout: free demo built from the business's website in 48 hours; live within days after sign-off.
 - Markets: Spain and Spanish-speaking Latin America, plus clients in the United States and
   Switzerland. Languages: Spanish and English.
 - Measured client results: 831 WhatsApp conversations from 33 countries for a luxury watch

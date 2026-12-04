@@ -1,0 +1,92 @@
+[
+ {
+  "archivo": "blog/coexistencia-whatsapp-business-app-api.html",
+  "viejo": "Nuestro plan Starter cuesta 997 € de setup más 297 € al mes, y el Growth 497 € al mes (precios de diciembre de 2026).",
+  "nuevo": "El Agente de WhatsApp cuesta 390 € de setup más 149 € al mes, y la Oficina de IA 349 € al mes con 1.490 € de setup (precios de diciembre de 2026)."
+ },
+ {
+  "archivo": "blog/como-aparecer-en-chatgpt-negocios-locales.html",
+  "viejo": "Zenia Partners (Starter)</td><td>AEO + CRM + agente IA WhatsApp</td><td>997 €</td><td>297 €",
+  "nuevo": "Zenia Partners (Agente de WhatsApp)</td><td>AEO + CRM + agente IA WhatsApp</td><td>390 €</td><td>149 €"
+ },
+ {
+  "archivo": "blog/como-aparecer-en-chatgpt-negocios-locales.html",
+  "viejo": "Zenia Partners (Growth)</td><td>Igual que Starter + atribución multicanal y agentes avanzados</td><td>997 €</td><td>497 €",
+  "nuevo": "Zenia Partners (Oficina de IA)</td><td>Igual que el Agente de WhatsApp + atribución multicanal y hasta cuatro agentes conectados al negocio</td><td>1.490 €</td><td>349 €"
+ },
+ {
+  "archivo": "blog/como-aparecer-en-chatgpt-negocios-locales.html",
+  "viejo": "<tr><td>Zenia Partners (Enterprise)</td><td>Infraestructura a medida</td><td>A medida</td><td>A medida</td><td>Grupos con integraciones propias (CRM, DMS, ERP)</td></tr>",
+  "nuevo": ""
+ },
+ {
+  "archivo": "blog/como-aparecer-en-chatgpt-negocios-locales.html",
+  "viejo": "Starter 997 € de setup y 297 €/mes; Growth 497 €/mes; Enterprise a medida.",
+  "nuevo": "Agente de WhatsApp, 390 € de setup y 149 €/mes; Oficina de IA, 1.490 € y 349 €/mes."
+ },
+ {
+  "archivo": "blog/como-crear-agente-ia-whatsapp-sin-programar.html",
+  "viejo": "997 EUR setup + 297 EUR",
+  "nuevo": "390 EUR setup + 149 EUR"
+ },
+ {
+  "archivo": "blog/como-crear-agente-ia-whatsapp-sin-programar.html",
+  "viejo": "sus planes son Starter 997 € de setup + 297 €/mes, Growth 497 €/mes y Enterprise a medida (noviembre de 2026)",
+  "nuevo": "sus planes son Agente de WhatsApp, 390 € de setup + 149 €/mes, y Oficina de IA, 1.490 € + 349 €/mes (diciembre de 2026)"
+ },
+ {
+  "archivo": "blog/como-digitalizar-restaurante-familiar.html",
+  "viejo": "500-997 €</td><td>3 semanas",
+  "nuevo": "390-1.490 €</td><td>Demo en 48 horas, en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/como-digitalizar-restaurante-familiar.html",
+  "viejo": "<strong>1.600-2.847 €</strong>",
+  "nuevo": "<strong>1.490-3.340 €</strong>"
+ },
+ {
+  "archivo": "blog/como-elegir-crm-para-pyme.html",
+  "viejo": "uno de 297 euros que sí usa",
+  "nuevo": "uno de 149 euros que sí usa"
+ },
+ {
+  "archivo": "blog/como-elegir-crm-para-pyme.html",
+  "viejo": "tipo Starter ronda los 297 euros al mes con setup de 997 euros",
+  "nuevo": "como el Agente de WhatsApp de Zenia ronda los 149 euros al mes con setup de 390 euros"
+ },
+ {
+  "archivo": "blog/como-entrenar-un-agente-de-ia-para-mi-negocio.html",
+  "viejo": "Semana 1 - Discovery",
+  "nuevo": "Paso 1 - Discovery"
+ },
+ {
+  "archivo": "blog/como-entrenar-un-agente-de-ia-para-mi-negocio.html",
+  "viejo": "Semana 2 - Prompt",
+  "nuevo": "Paso 2 - Prompt"
+ },
+ {
+  "archivo": "blog/como-entrenar-un-agente-de-ia-para-mi-negocio.html",
+  "viejo": "Semana 3 - Herramientas",
+  "nuevo": "Paso 3 - Herramientas"
+ },
+ {
+  "archivo": "blog/como-entrenar-un-agente-de-ia-para-mi-negocio.html",
+  "viejo": "Semana 4 - Evals",
+  "nuevo": "Paso 4 - Evals"
+ },
+ {
+  "archivo": "blog/como-entrenar-un-agente-de-ia-para-mi-negocio.html",
+  "viejo": "A partir de la semana 5 - Monitorización",
+  "nuevo": "Después del paso 4 - Monitorización"
+ },
+ {
+  "archivo": "blog/como-entrenar-un-agente-de-ia-para-mi-negocio.html",
+  "viejo": "(octubre de 2026): plan Starter con setup de 997 € y 297 €/mes, plan Growth 497 €/mes, plan Enterprise a medida.",
+  "nuevo": "(diciembre de 2026): Agente de WhatsApp con setup de 390 € y 149 €/mes, Oficina de IA con 1.490 € de setup y 349 €/mes."
+ },
+ {
+  "archivo": "blog/como-entrenar-un-agente-de-ia-para-mi-negocio.html",
+  "viejo": "Entre 2 y 5 semanas para la mayoría de verticales (restauración, estética, clínicas, servicios profesionales). Los primeros 15 días cubren discovery y base de conocimiento, las siguientes 2-3 semanas son prompt, RAG, herramientas y evaluación. Un proyecto Enterprise con varios canales y CRM existente puede extenderse a 8 semanas.",
+  "nuevo": "Con Zenia Partners, la demo con tu web en 48 horas y, con tu visto bueno, funcionando en pocos días para la mayoría de verticales (restauración, estética, clínicas, servicios profesionales). Lo que más puede alargarlo es la verificación del número de WhatsApp con Meta, o un proyecto con varios canales y un CRM existente."
+ }
+]

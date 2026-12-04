@@ -259,31 +259,31 @@
 
     <p>La latencia extremo a extremo desde el mensaje del paciente hasta la respuesta se mantiene en 4,0 segundos como mediana y 8,8 segundos en percentil 95. Ese perfil es el mínimo necesario para que la conversación se sienta humana. Por encima de 12 segundos el paciente escribe un segundo mensaje y la coherencia del hilo se degrada.</p>
 
-    <h2>Roadmap de desarrollo en 6 semanas</h2>
+    <h2>Roadmap de desarrollo paso a paso</h2>
 
-    <p>Un proyecto de agente IA para una clínica dental (1 a 3 sedes) es realista en 6 semanas si el PMS tiene API estable. Cuando el PMS es cerrado o hay que migrar datos de un sistema legacy, el plazo sube a 9-12 semanas por el peso del conector y la limpieza del dato histórico.</p>
+    <p>Un proyecto de agente IA para una clínica dental (1 a 3 sedes) es realista con la demo en 48 horas y, con tu visto bueno, funcionando en pocos días si el PMS tiene API estable. Cuando el PMS es cerrado o hay que migrar datos de un sistema legacy, el plazo se alarga por el peso del conector y la limpieza del dato histórico.</p>
 
-    <h3>Semana 1: Descubrimiento clínico y técnico</h3>
+    <h3>Paso 1: Descubrimiento clínico y técnico</h3>
 
     <p>Entrevistas con dirección, doctores (odontólogo general, cirujano, endodoncista, ortodoncista) y recepción. Mapeo de tratamientos con duración por doctor, protocolos de ortodoncia e implantología, flujo actual de citas y presupuestos. Auditoría del PMS: endpoints disponibles, campos escribibles, estado del dato histórico. Definición de KPIs y línea base (tiempo de respuesta, no-show, aceptación de presupuesto).</p>
 
-    <h3>Semana 2: Infraestructura y conector del PMS</h3>
+    <h3>Paso 2: Infraestructura y conector del PMS</h3>
 
     <p>Alta de WhatsApp Business API, verificación de marca y aprobación de plantillas HSM para recordatorios y seguimiento. Backend desplegado en Cloud Run, Fly.io o Hetzner con CI/CD y observabilidad activa. Conector PMS con sincronización de pacientes, tratamientos, doctores y salas. Pruebas de idempotencia con lotes simulados.</p>
 
-    <h3>Semana 3: Orquestador y motor de agenda</h3>
+    <h3>Paso 3: Orquestador y motor de agenda</h3>
 
     <p>Orquestador de conversación con máquina de estados por intent (cita nueva, cambio, cancelación, presupuesto, duda post-tratamiento, urgencia). Motor de agenda con reglas de duración por tratamiento y especialidad del doctor. Función de reserva atómica probada bajo concurrencia simulada de 200 webhooks/segundo.</p>
 
-    <h3>Semana 4: LLM, RAG clínico y guardarraíles sanitarios</h3>
+    <h3>Paso 4: LLM, RAG clínico y guardarraíles sanitarios</h3>
 
     <p>Ingesta del catálogo de tratamientos, protocolos clínicos y FAQ aprobada por la dirección médica al vector store. Function calling tipado entre LLM y motor. Middleware RGPD sanitario con logging estructurado. Red teaming: escenarios de petición de diagnóstico, prescripción farmacológica, promesa de resultado estético. El agente debe cortar con derivación al doctor en el 100% de los casos.</p>
 
-    <h3>Semana 5: Piloto con un doctor y una sede</h3>
+    <h3>Paso 5: Piloto con un doctor y una sede</h3>
 
     <p>Activación en modo shadow durante 3 días: el agente responde en canal interno y la recepción compara. Ajuste de tono, umbrales de escalado, respuestas por defecto. Al cuarto día el agente responde directamente al paciente con supervisión asíncrona. Métrica clave de la semana: tasa de derivación humana debe estabilizarse bajo 25%.</p>
 
-    <h3>Semana 6: Rollout multi-sede y revisión de KPIs</h3>
+    <h3>Paso 6: Rollout multi-sede y revisión de KPIs</h3>
 
     <p>Activación en el resto de doctores y sedes. Dashboard operativo con comparativa contra línea base. Sesión con dirección para planificar el siguiente sprint: campañas de reactivación de pacientes inactivos, cross-sell de higiene a implante, programas de recall de ortodoncia.</p>
 
@@ -331,7 +331,7 @@
 
     <div class="blog-cta">
       <h3>¿Necesitas desarrollar un agente IA para tu clínica dental?</h3>
-      <p>En ZENIA construimos agentes de IA personalizados para clínicas dentales: arquitectura completa, integración con el PMS, WhatsApp Business API, guardarraíles RGPD sanitarios y observabilidad. Piloto en 6 semanas, ROI medible desde el segundo mes.</p>
+      <p>En ZENIA construimos agentes de IA personalizados para clínicas dentales: arquitectura completa, integración con el PMS, WhatsApp Business API, guardarraíles RGPD sanitarios y observabilidad. Demo en 48 horas y piloto en pocos días con tu visto bueno, ROI medible desde el segundo mes.</p>
 <p data-zenia-oportunidad="1">Empieza por <a href="/es/automatizacion-whatsapp-negocios.html">automatizar WhatsApp con IA</a> y termina con un sistema clínico completo integrado al PMS.</p>
 
       <a href="https://wa.me/34677612799?text=Hola%2C%20he%20le%C3%ADdo%20vuestro%20art%C3%ADculo%20%C2%ABDesarrollo%20de%20Agente%20IA%20para%20Cl%C3%ADnicas%20Dentales%C2%BB%20y%20quiero%20ver%20c%C3%B3mo%20aplicarlo%20en%20mi%20cl%C3%ADnica" target="_blank" rel="noopener">Hablar por WhatsApp ahora</a> <a style="background:transparent;border:1px solid var(--border);color:var(--text-secondary);margin-left:10px" href="https://calendly.com/zeladauriartef/30min">Agendar llamada técnica</a>

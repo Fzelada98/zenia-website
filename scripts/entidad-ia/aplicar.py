@@ -32,12 +32,18 @@ PAISES_EN = ['Spain', 'Peru', 'Mexico', 'Colombia', 'Chile', 'Argentina', 'Ecuad
 DESC = {
     'es': ('Zenia Partners es una agencia de inteligencia artificial con sede en Madrid que construye CRM a medida y '
            'agentes de IA que atienden, agendan y venden por WhatsApp para pymes de España y Latinoamérica. Cada '
-           'agente se conecta al WhatsApp Business API y a las herramientas que el negocio ya usa. La implantación '
-           'lleva unas cinco semanas y los planes empiezan en 297 € al mes.'),
+           'agente se conecta al WhatsApp Business API y a las herramientas que el negocio ya usa. Un ingeniero del '
+           'equipo monta los agentes sobre lo que el negocio ya tiene: la demo con su web está lista en 48 horas y, '
+           'con su visto bueno, queda funcionando en pocos días. El agente de WhatsApp cuesta 390 € de puesta en '
+           'marcha y 149 € al mes, y la Oficina de IA, con hasta cuatro agentes, 1.490 € y 349 € al mes (sin IVA; '
+           'el primer mes de cuota es gratis).'),
     'en': ('Zenia Partners is a Madrid-based AI agency that builds custom CRMs and AI agents that answer, book and '
            'sell on WhatsApp for small and mid-sized businesses in Spain and Latin America. Each agent connects to '
-           'the WhatsApp Business API and to the tools the business already uses. Rollout takes about five weeks '
-           'and plans start at €297 per month.'),
+           'the WhatsApp Business API and to the tools the business already uses. An engineer from the team builds '
+           'the agents on what the business already has: the demo with its website is ready in 48 hours and, once '
+           'approved, it is live within days. The WhatsApp agent costs a one-off setup of €390 plus €149 per month, '
+           'and the AI Office, with up to four agents, €1,490 plus €349 per month (excl. VAT; the first monthly '
+           'fee is free).'),
 }
 SERVICIOS = {
     'es': [('CRM a medida', 'CRM diseñado alrededor de cómo vende y atiende cada negocio, con ficha de cliente, historial y seguimiento automático.'),
@@ -49,10 +55,18 @@ SERVICIOS = {
            ('Booking, reminder and campaign automation', 'Reminders, confirmations, reactivation of inactive customers and WhatsApp campaigns.'),
            ('Custom SaaS development', 'Own products and dashboards with AI at the core, from design to deployment.')],
 }
-PLANES = [('Starter', '297', 'CRM hasta 3 usuarios, WhatsApp Business y 3 automatizaciones', 'CRM for up to 3 users, WhatsApp Business and 3 automations'),
-          ('Growth', '497', 'CRM hasta 10 usuarios, agente de IA por WhatsApp y automatizaciones ilimitadas', 'CRM for up to 10 users, WhatsApp AI agent and unlimited automations'),
-          ('Enterprise', '897', 'Usuarios ilimitados, agentes de IA personalizados e integraciones a medida (desde)', 'Unlimited users, custom AI agents and custom integrations (from)')]
-
+# Precios del 3-dic-2026 (sin IVA). Tienen que coincidir con scripts/rebrand-v2/build.py (PRECIOS)
+# y con scripts/rebrand-v2/org-es.json: org('es') es ese JSON, salvo el @context.
+# (nombre ES, nombre EN, cuota al mes, descripción ES, descripción EN)
+PLANES = [('Agente de WhatsApp (una sede)', 'WhatsApp agent (one location)', '149',
+           'Agente de IA sobre WhatsApp Business montado por un ingeniero de nuestro equipo con la información del negocio. Puesta en marcha de 390 €, sin IVA.',
+           "AI agent on WhatsApp Business, built by an engineer from our team with the business's own information. One-off setup €390, excl. VAT."),
+          ('Agente de WhatsApp (2 o 3 sedes)', 'WhatsApp agent (2 or 3 locations)', '199',
+           'El mismo agente para negocios con 2 o 3 sedes. Puesta en marcha de 590 €, sin IVA.',
+           'The same agent for businesses with 2 or 3 locations. One-off setup €590, excl. VAT.'),
+          ('Oficina de IA', 'AI Office', '349',
+           'Un ingeniero de nuestro equipo monta hasta cuatro agentes conectados al negocio: WhatsApp, agenda, seguimiento comercial y memoria de cada cliente. Puesta en marcha de 1.490 €, sin IVA.',
+           'An engineer from our team sets up up to four agents connected to the business: WhatsApp, calendar, sales follow-up and a memory of every customer. One-off setup €1,490, excl. VAT.')]
 
 def org(lang):
     es = lang != 'en'
@@ -80,16 +94,16 @@ def org(lang):
                         'desarrollo de SaaS con IA'] if es else
                        ['custom CRM', 'AI agents', 'WhatsApp Business API', 'WhatsApp automation',
                         'booking automation', 'customer reactivation', 'AI for SMBs', 'AI SaaS development']),
-        'priceRange': '297 € - 897 €+ / mes' if es else '€297 - €897+ / month',
+        'priceRange': '149 € - 349 € / mes' if es else '€149 - €349 / month',
         'hasOfferCatalog': {
             '@type': 'OfferCatalog', 'name': 'Servicios de Zenia Partners' if es else 'Zenia Partners services',
             'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': n, 'description': d}}
                                 for n, d in SERVICIOS['es' if es else 'en']] +
-                               [{'@type': 'Offer', 'name': f'Plan {n}', 'price': p, 'priceCurrency': 'EUR',
-                                 'description': (des_es if es else des_en) + ('. Setup único de 997 €.' if es else '. One-off setup €997.'),
+                               [{'@type': 'Offer', 'name': n_es if es else n_en, 'price': p, 'priceCurrency': 'EUR',
+                                 'description': des_es if es else des_en,
                                  'priceSpecification': {'@type': 'UnitPriceSpecification', 'price': p, 'priceCurrency': 'EUR',
-                                                        'unitText': 'MONTH'}}
-                                for n, p, des_es, des_en in PLANES]},
+                                                        'unitText': 'MONTH', 'valueAddedTaxIncluded': False}}
+                                for n_es, n_en, p, des_es, des_en in PLANES]},
     }
 
 

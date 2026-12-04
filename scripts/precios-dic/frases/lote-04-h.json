@@ -1,0 +1,42 @@
+[
+ {
+  "archivo": "blog/automatizacion-para-gimnasios-en-bogota.html",
+  "viejo": "Planes desde 149 €/mes y setup de 5 semanas.",
+  "nuevo": "Planes desde 149 €/mes y demo en 48 horas."
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-bogota.html",
+  "viejo": "Precios en pesos, plan de 5 semanas y ROI",
+  "nuevo": "Precios en pesos, plan paso a paso y ROI"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-bilbao.html",
+  "viejo": "ROI y plan de 5 semanas.",
+  "nuevo": "ROI y plan paso a paso."
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-bilbao.html",
+  "viejo": "implementación en 5 semanas.",
+  "nuevo": "demo en 48 horas."
+ },
+ {
+  "archivo": "blog/automatizacion-para-gimnasios-en-cdmx.html",
+  "viejo": "planes de <strong>Zenia Partners</strong> en octubre de 2026",
+  "nuevo": "planes de <strong>Zenia Partners</strong> en diciembre de 2026"
+ },
+ {
+  "archivo": "blog/automatizacion-para-gimnasios-en-santiago.html",
+  "viejo": "trabaja con tres planes públicos, publicados en octubre de 2026 en euros",
+  "nuevo": "trabaja con dos planes públicos, publicados en diciembre de 2026 en euros"
+ },
+ {
+  "archivo": "blog/automatizacion-para-gimnasios-en-bilbao.html",
+  "viejo": "el cronograma cierra en 4 semanas; con un ERP cerrado o migraciones de contactos extensas sube a 5.",
+  "nuevo": "la demo en 48 horas y el arranque se cierran en pocos días; con un ERP cerrado o migraciones de contactos extensas puede llevar algo más."
+ },
+ {
+  "archivo": "blog/automatizacion-para-gimnasios-en-lima.html",
+  "viejo": "En octubre de 2026, el coste de implementar",
+  "nuevo": "En diciembre de 2026, el coste de implementar"
+ }
+]

@@ -1,0 +1,20 @@
+[
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"Una implementación bien hecha tarda entre 3 y 5 semanas desde el primer contacto hasta el agente IA en producción.","nuevo":"Una implementación bien hecha lleva la demo con tu web en 48 horas y, con tu visto bueno, el agente IA funcionando en pocos días."},
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"Plan Starter (1 canal, 1 caso de uso)</td><td>297 EUR","nuevo":"Agente de WhatsApp (1 canal, 1 caso de uso)</td><td>149 EUR"},
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"Plan Growth (omnicanal, varios casos de uso)</td><td>497 EUR","nuevo":"Oficina de IA (omnicanal, varios casos de uso)</td><td>349 EUR"},
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"997 EUR pago único","nuevo":"390 EUR (Agente de WhatsApp) o 1.490 EUR (Oficina de IA), pago único"},
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"Coste total primer año (Starter)</td><td>~4.561 EUR","nuevo":"Coste total primer año (Agente de WhatsApp)</td><td>~2.178 EUR"},
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"Coste total primer año (Growth)</td><td>~6.961 EUR","nuevo":"Coste total primer año (Oficina de IA)</td><td>~5.678 EUR"},
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"Coste del sistema: 497 EUR/mes","nuevo":"Coste del sistema: 349 EUR/mes"},
+{"archivo":"blog/agente-ia-para-pymes.html","viejo":"ROI neto mensual: +5.798 EUR. ROI sobre inversión: 12.6x.","nuevo":"ROI neto mensual: +5.946 EUR. ROI sobre inversión: 17x."},
+{"archivo":"blog/agente-ia-para-reformas-integrales.html","viejo":"Coste del sistema (Growth ZENIA + WhatsApp Business API)</td><td>-497 a -577","nuevo":"Coste del sistema (Oficina de IA ZENIA + WhatsApp Business API)</td><td>-349 a -429"},
+{"archivo":"blog/agente-ia-para-residencias-de-ancianos.html","viejo":"lo implementamos en 5 semanas desde 997 € de setup y 297 €/mes","nuevo":"lo implementamos con la demo en 48 horas y, con tu visto bueno, funcionando en pocos días, desde 390 € de puesta en marcha y 149 €/mes"},
+{"archivo":"blog/agente-ia-para-residencias-de-ancianos.html","viejo":"Zenia Partners Starter)</td><td>997 €</td><td>297 €/mes","nuevo":"Zenia Partners Agente de WhatsApp)</td><td>390 €</td><td>149 €/mes"},
+{"archivo":"blog/agente-ia-para-residencias-de-ancianos.html","viejo":"Zenia Partners Growth)</td><td>997 €</td><td>497 €/mes","nuevo":"Zenia Partners Oficina de IA)</td><td>1.490 €</td><td>349 €/mes"},
+{"archivo":"blog/agente-ia-para-residencias-de-ancianos.html","viejo":"<tr><td>Enterprise multi-centro</td><td>A medida</td><td>A medida</td><td>Multi-tenant, SSO, SLA</td><td>Zenia Partners</td></tr>","nuevo":""},
+{"archivo":"blog/agente-ia-para-residencias-de-ancianos.html","viejo":"Zenia Partners facturó en octubre de 2026 los planes Starter en 997 € de setup + 297 €/mes y Growth en 997 € + 497 €/mes. Para multi-centro (grupos de 3+ residencias) el modelo pasa a Enterprise con precios a medida, SLA definidos por contrato y despliegue en 6-10 semanas en lugar de 5.","nuevo":"Zenia Partners factura en diciembre de 2026 el Agente de WhatsApp en 390 € de puesta en marcha + 149 €/mes y la Oficina de IA en 1.490 € + 349 €/mes. Para 2 o 3 residencias, el Agente de WhatsApp cuesta 590 € + 199 €/mes."},
+{"archivo":"blog/agente-ia-para-residencias-de-ancianos.html","viejo":"Setup en 5 semanas desde 997 € + 297 €/mes.","nuevo":"Demo en 48 horas y en marcha en pocos días desde 390 € + 149 €/mes."},
+{"archivo":"blog/agente-ia-para-residencias-de-mayores.html","viejo":"frente a una inversión de 497 euros. <strong>El ROI neto es de 8x a 9x</strong>.","nuevo":"frente a una inversión de 349 euros. <strong>El retorno es de unas 6 veces la inversión</strong>."},
+{"archivo":"blog/agente-ia-para-restaurantes-arabes.html","viejo":"la implementación toma 5 semanas.","nuevo":"la demo está en 48 horas y, con tu visto bueno, funcionando en pocos días."},
+{"archivo":"blog/agente-ia-para-restaurantes-argentinos.html","viejo":"lo dejamos funcionando en cinco semanas con metricas","nuevo":"montamos la demo en 48 horas y, con tu visto bueno, lo dejamos funcionando en pocos dias con metricas"}
+]

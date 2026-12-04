@@ -1,0 +1,172 @@
+[
+ {
+  "archivo": "blog/software-automatizacion-ecommerce.html",
+  "viejo": "<td>297-1.200 &euro;</td>",
+  "nuevo": "<td>149-1.200 &euro;</td>"
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "arranca desde 297 euros al mes + 997 euros de setup",
+  "nuevo": "arranca desde 149 euros al mes + 390 euros de puesta en marcha"
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "ZENIA cierra el proceso en 5 semanas con setup completo, migración y formación presencial.",
+  "nuevo": "ZENIA tiene la demo en 48 horas y, con tu visto bueno, la deja funcionando en pocos días, con setup completo, migración y formación presencial."
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "Requiere fase inicial de diagnóstico de 5 semanas",
+  "nuevo": "Requiere fase inicial de diagnóstico, con demo en 48 horas"
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "Desde 297 &euro;/mes + 997 &euro; setup",
+  "nuevo": "Desde 149 &euro;/mes + 390 &euro; setup"
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "arranca en 297 euros al mes para el plan Starter de ZENIA y 497 euros para el Growth, con todo incluido.",
+  "nuevo": "arranca en 149 euros al mes para el Agente de WhatsApp de ZENIA y 349 euros para la Oficina de IA, con todo incluido."
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "ZENIA cobra 997 euros de setup con proyecto llave en mano en 5 semanas; muchas consultoras Salesforce cobran esa misma cifra por una sola sesión de consultoría.",
+  "nuevo": "ZENIA cobra 390 euros de puesta en marcha con proyecto llave en mano: demo en 48 horas y, con tu visto bueno, funcionando en pocos días; muchas consultoras Salesforce cobran esa misma cifra o más por una sola sesión de consultoría."
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "Aplicado a un plan ZENIA Growth (497 euros al mes), el bono cubre 4 a 8 meses completos, dejando el ROI del primer año muy por encima del 300%.",
+  "nuevo": "Aplicado a la Oficina de IA de ZENIA (349 euros al mes), el bono cubre de 5 a 11 meses completos."
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "5.964 &euro; (Growth 12 meses)",
+  "nuevo": "4.188 &euro; (Oficina de IA 12 meses)"
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "997 &euro; setup incluido",
+  "nuevo": "1.490 &euro; setup incluido"
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "<td>8.761 &euro;</td>",
+  "nuevo": "<td>7.478 &euro;</td>"
+ },
+ {
+  "archivo": "blog/software-crm-en-barcelona.html",
+  "viejo": "<strong>4.761 &euro;</strong>",
+  "nuevo": "<strong>3.478 &euro;</strong>"
+ },
+ {
+  "archivo": "blog/software-crm-en-madrid.html",
+  "viejo": "implementan por 297.",
+  "nuevo": "implementan por 149."
+ },
+ {
+  "archivo": "blog/software-crm-en-madrid.html",
+  "viejo": "Precio fijo Starter 297 euros al mes, Growth 497 euros al mes, setup 997 euros. Sistema operativo en 4 a 6 semanas.",
+  "nuevo": "Precio fijo: Agente de WhatsApp 149 euros al mes con 390 euros de puesta en marcha, Oficina de IA 349 euros al mes con 1.490 euros de puesta en marcha. Demo en 48 horas y, con tu visto bueno, sistema operativo en pocos días."
+ },
+ {
+  "archivo": "blog/software-crm-en-madrid.html",
+  "viejo": "<td>ZENIA Growth</td><td>497 &euro;</td><td>997 &euro; (único)</td><td>Incluido</td><td>6.961 &euro;</td>",
+  "nuevo": "<td>ZENIA Oficina de IA</td><td>349 &euro;</td><td>1.490 &euro; (único)</td><td>Incluido</td><td>5.678 &euro;</td>"
+ },
+ {
+  "archivo": "blog/software-crm-en-madrid.html",
+  "viejo": "Coste: 497 euros al mes total (una cuenta central).",
+  "nuevo": "Coste: 349 euros al mes total (una cuenta central)."
+ },
+ {
+  "archivo": "blog/software-crm-en-madrid.html",
+  "viejo": "A las 5 semanas el sistema opera con métricas medibles",
+  "nuevo": "En pocos días el sistema opera con métricas medibles"
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "Precio cerrado de 297 euros al mes en el plan Starter y 497 euros al mes en Growth, sin cobrar por usuario. Implantación en 5 semanas, con formación",
+  "nuevo": "Precio cerrado de 149 euros al mes con el Agente de WhatsApp y 349 euros al mes con la Oficina de IA, sin cobrar por usuario. Demo en 48 horas y, con tu visto bueno, funcionando en pocos días, con formación"
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "<td>150-497 &euro;</td>",
+  "nuevo": "<td>150-349 &euro;</td>"
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "<td>39-497 &euro;</td>",
+  "nuevo": "<td>39-349 &euro;</td>"
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "297 euros/mes Starter, 497 euros/mes Growth, precio cerrado",
+  "nuevo": "149 euros/mes con el Agente de WhatsApp, 349 euros/mes con la Oficina de IA, precio cerrado"
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "En ZENIA es un pago fijo de 997 euros",
+  "nuevo": "En ZENIA es un pago fijo de 390 euros (1.490 euros con la Oficina de IA)"
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "Al final de la semana 5 el CRM está operativo, integrado y generando datos accionables.",
+  "nuevo": "Con tu visto bueno, en pocos días el CRM está operativo, integrado y generando datos accionables."
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "querer atajar y saltar directo a la semana 3.",
+  "nuevo": "querer atajar y saltarse pasos."
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "planifica una implantación de 5 semanas con método",
+  "nuevo": "planifica una implantación con método"
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "Precio cerrado de 297 euros al mes en el plan Starter y 497 euros al mes en Growth, sin cobrar por usuario. Implantación en 5 semanas, con formación",
+  "nuevo": "Precio cerrado de 149 euros al mes con el Agente de WhatsApp y 349 euros al mes con la Oficina de IA, sin cobrar por usuario. Demo en 48 horas y, con tu visto bueno, funcionando en pocos días, con formación"
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "<td>150-497 &euro;</td>",
+  "nuevo": "<td>150-349 &euro;</td>"
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "<td>39-497 &euro;</td>",
+  "nuevo": "<td>39-349 &euro;</td>"
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "297 euros/mes Starter, 497 euros/mes Growth, precio cerrado",
+  "nuevo": "149 euros/mes con el Agente de WhatsApp, 349 euros/mes con la Oficina de IA, precio cerrado"
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "En ZENIA es un pago fijo de 997 euros",
+  "nuevo": "En ZENIA es un pago fijo de 390 euros (1.490 euros con la Oficina de IA)"
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "Al final de la semana 5 el CRM está operativo, integrado y generando datos accionables.",
+  "nuevo": "Con tu visto bueno, en pocos días el CRM está operativo, integrado y generando datos accionables."
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "querer atajar y saltar directo a la semana 3.",
+  "nuevo": "querer atajar y saltarse pasos."
+ },
+ {
+  "archivo": "blog/software-crm-en-valencia.html",
+  "viejo": "planifica una implantación de 5 semanas con método",
+  "nuevo": "planifica una implantación con método"
+ },
+ {
+  "archivo": "blog/software-crm-en-sevilla.html",
+  "viejo": "Implantación en 5 semanas.</span>",
+  "nuevo": "Demo en 48 horas.</span>"
+ }
+]

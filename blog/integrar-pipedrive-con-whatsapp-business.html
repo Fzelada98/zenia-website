@@ -274,11 +274,11 @@
 
     <p>Cada mensaje de WhatsApp (entrante o saliente) se escribe como nota en el deal correspondiente. El equipo deja de perder contexto cuando un vendedor rota o cuando el soporte revisa el histórico. Para el CRO esto cambia el juego: por fin hay una vista unificada del toque conversacional del cliente, no solo de las llamadas y emails.</p>
 
-    <h2>Cómo lo implementa ZENIA en 4-6 semanas</h2>
+    <h2>Cómo lo implementa ZENIA paso a paso</h2>
 
     <p>En <a href="/es/index.html">ZENIA</a> no vendemos un conector genérico ni licencias de SaaS. Montamos la integración completa Pipedrive-WhatsApp Business con el agente de IA personalizado de cada equipo. Un desglose honesto de las fases:</p>
 
-    <h3>Semana 1: Auditoría técnica y de datos</h3>
+    <h3>Paso 1: Auditoría técnica y de datos</h3>
 
     <ul>
       <li>Revisión del esquema de Pipedrive: pipelines, campos custom, flujos existentes, hábitos del equipo.</li>
@@ -287,7 +287,7 @@
       <li>Decisión arquitectónica: self-hosted n8n, n8n Cloud o apps del marketplace según perfil del cliente.</li>
     </ul>
 
-    <h3>Semana 2: Infraestructura y seguridad</h3>
+    <h3>Paso 2: Infraestructura y seguridad</h3>
 
     <ul>
       <li>Despliegue de n8n (VPS Hetzner, Render o cliente) con backups diarios y <code>n8n.encryption_key</code> rotado.</li>
@@ -296,7 +296,7 @@
       <li>Variables de entorno en gestor de secretos (1Password, Doppler o Vault), nunca en el workflow.</li>
     </ul>
 
-    <h3>Semana 3: Flujos core y agente de IA</h3>
+    <h3>Paso 3: Flujos core y agente de IA</h3>
 
     <ul>
       <li>Flujo entrante con dedupe por <code>message.id</code> y mapeo a persona + deal.</li>
@@ -305,7 +305,7 @@
       <li>Plantillas aprobadas en Business Manager (bienvenida, propuesta, reunión, renovación).</li>
     </ul>
 
-    <h3>Semana 4: Observabilidad y pruebas</h3>
+    <h3>Paso 4: Observabilidad y pruebas</h3>
 
     <ul>
       <li>Dashboard de métricas: latencia end-to-end, tasa de entrega, tasa de respuesta por plantilla, p95 de tiempo a primera respuesta.</li>
@@ -323,7 +323,7 @@
       <li>Backlog de mejoras priorizado para los siguientes dos sprints.</li>
     </ul>
 
-    <p><strong>En 4-6 semanas el sistema entra en producción con observabilidad completa.</strong> El tiempo exacto depende del volumen de plantillas que haya que aprobar y de si el cliente ya tiene WhatsApp Business API activo.</p>
+    <p><strong>Con la demo en 48 horas y, con tu visto bueno, el sistema funciona en pocos días, con observabilidad completa.</strong> El tiempo exacto depende del volumen de plantillas que haya que aprobar y de si el cliente ya tiene WhatsApp Business API activo.</p>
 
     <h2>Preguntas frecuentes técnicas</h2>
 
@@ -362,7 +362,7 @@
 
     <div class="blog-cta">
       <h3>¿Montamos tu integración Pipedrive + WhatsApp?</h3>
-      <p>ZENIA implementa integraciones Pipedrive-WhatsApp Business de nivel producción: n8n self-hosted o Cloud, agente de IA personalizado y observabilidad end-to-end en 4-6 semanas. Agenda una llamada técnica de 30 minutos.</p>
+      <p>ZENIA implementa integraciones Pipedrive-WhatsApp Business de nivel producción: n8n self-hosted o Cloud, agente de IA personalizado y observabilidad end-to-end, con demo en 48 horas y en marcha en pocos días. Agenda una llamada técnica de 30 minutos.</p>
 <p data-zenia-oportunidad="1">La base operativa de todo esto es la misma: <a href="/es/automatizacion-whatsapp-negocios.html">automatizar WhatsApp con IA</a> para que cada conversación aterrice en el CRM con contexto.</p>
 
       <a href="https://wa.me/34677612799?text=Hola%2C%20he%20le%C3%ADdo%20vuestro%20art%C3%ADculo%20%C2%ABIntegrar%20Pipedrive%20con%20WhatsApp%20Business%C2%BB%20y%20quiero%20ver%20c%C3%B3mo%20aplicarlo%20en%20mi%20equipo" target="_blank" rel="noopener">Hablar por WhatsApp ahora</a> <a style="background:transparent;border:1px solid var(--border);color:var(--text-secondary);margin-left:10px" href="https://calendly.com/zeladauriartef/30min">Agendar llamada técnica</a>

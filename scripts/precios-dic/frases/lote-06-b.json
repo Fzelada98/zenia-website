@@ -1,0 +1,182 @@
+[
+ {
+  "archivo": "blog/crm-para-arquitectos.html",
+  "viejo": "setup 997 € y desde 297 €/mes",
+  "nuevo": "puesta en marcha 390 € y desde 149 €/mes"
+ },
+ {
+  "archivo": "blog/crm-para-arquitectos.html",
+  "viejo": "Setup 997 € + desde 297 €/mes",
+  "nuevo": "Puesta en marcha 390 € + desde 149 €/mes"
+ },
+ {
+  "archivo": "blog/crm-para-arquitectos.html",
+  "viejo": "Zenia Partners cobra 997 € de setup y desde 297 € al mes en el plan Starter, 497 € en el plan Growth (más integraciones y seguimiento activo) y Enterprise a medida.",
+  "nuevo": "Zenia Partners cobra 390 € de puesta en marcha y desde 149 € al mes por el Agente de WhatsApp, y 1.490 € de puesta en marcha y 349 € al mes por la Oficina de IA (más integraciones y seguimiento activo)."
+ },
+ {
+  "archivo": "blog/crm-para-asesorias.html",
+  "viejo": "empieza en 997 euros de setup y 297 euros al mes",
+  "nuevo": "empieza en 390 euros de puesta en marcha y 149 euros al mes"
+ },
+ {
+  "archivo": "blog/crm-para-asesorias.html",
+  "viejo": "desde 997 € de setup y 297 €/mes",
+  "nuevo": "desde 390 € de puesta en marcha y 149 €/mes"
+ },
+ {
+  "archivo": "blog/crm-para-asesorias.html",
+  "viejo": "997 € setup + 297 €/mes (asesoría completa)",
+  "nuevo": "390 € de puesta en marcha + 149 €/mes (asesoría completa)"
+ },
+ {
+  "archivo": "blog/crm-para-asesorias.html",
+  "viejo": "lo que la hace competitiva frente a modelos por usuario a partir del tercer empleado",
+  "nuevo": "lo que la hace competitiva frente a modelos por usuario en cuanto el equipo crece"
+ },
+ {
+  "archivo": "blog/crm-para-asesorias.html",
+  "viejo": "empieza en 997 € de setup y 297 € al mes",
+  "nuevo": "empieza en 390 € de puesta en marcha y 149 € al mes"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "En octubre de 2026, un ERP sectorial básico va de 59 a 90 €/mes y cubre los trámites DGT. Un CRM con agente de IA personalizado y WhatsApp Business API (como Zenia Partners Starter) parte de 997 € de setup y 297 €/mes. El combo recomendado para una autoescuela media está entre 356 € y 500 €/mes.",
+  "nuevo": "En diciembre de 2026, un ERP sectorial básico va de 59 a 90 €/mes y cubre los trámites DGT. Un CRM con agente de IA personalizado y WhatsApp Business API (como el Agente de WhatsApp de Zenia Partners) parte de 390 € de puesta en marcha y 149 €/mes. El combo recomendado para una autoescuela media está entre 208 € y 499 €/mes."
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "997 € setup + 297 €/mes Starter",
+  "nuevo": "390 € de puesta en marcha + 149 €/mes Agente de WhatsApp"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "(Zenia Partners Starter)</td><td>297 €/mes</td><td>997 €</td>",
+  "nuevo": "(Zenia Partners Agente de WhatsApp)</td><td>149 €/mes</td><td>390 €</td>"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "Zenia Partners Growth</td><td>497 €/mes</td><td>997 €</td><td>Starter + flujos avanzados (recuperación, campañas, upselling), reporting por centro</td><td>2-5 centros, &gt;500 alumnos activos</td>",
+  "nuevo": "Zenia Partners Oficina de IA</td><td>349 €/mes</td><td>1.490 €</td><td>Agente de WhatsApp + agentes de agenda, seguimiento comercial y memoria de cada cliente (recuperación, campañas, upselling)</td><td>Más de 500 alumnos activos</td>"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "<tr><td>Zenia Partners Enterprise</td><td>A medida</td><td>A medida</td><td>Growth + integraciones custom (DGT, telemetría, pago, voz)</td><td>Franquicias y grupos de más de 5 centros</td></tr>",
+  "nuevo": ""
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "entre 356 € (ERP de 59 € + Zenia Starter de 297 €) y 650 € (ERP de 150 € + Zenia Growth de 497 €). Para una autoescuela que factura 500.000 €/año, es menos del 1,6% de la facturación",
+  "nuevo": "entre 208 € (ERP de 59 € + Zenia Agente de WhatsApp de 149 €) y 499 € (ERP de 150 € + Zenia Oficina de IA de 349 €). Para una autoescuela que factura 500.000 €/año, es menos del 1,2% de la facturación"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "Precios de octubre de 2026: 997 € de setup + 297 €/mes en el plan Starter.",
+  "nuevo": "Precios de diciembre de 2026: 390 € de puesta en marcha + 149 €/mes por el Agente de WhatsApp."
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "aún no justifica 297 €/mes",
+  "nuevo": "aún no justifica 149 €/mes"
+ },
+ {
+  "archivo": "blog/crm-para-autoescuelas.html",
+  "viejo": "Sistema operativo en 4 semanas desde 997 € de setup + 297 €/mes.",
+  "nuevo": "Demo en 48 horas y en marcha en pocos días, desde 390 € de puesta en marcha + 149 €/mes."
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "297 €/mes (hasta 3 vendedores) + 997 € setup",
+  "nuevo": "149 €/mes + 390 € de puesta en marcha"
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "el plan Starter cubre hasta tres vendedores y una línea de WhatsApp; el plan Growth (497 €/mes) sostiene equipos de 5-10 con dos canales y mayor volumen; el plan Enterprise se cotiza a medida y se usa para operaciones multipaís.",
+  "nuevo": "el Agente de WhatsApp (149 €/mes) cubre una línea de WhatsApp; la Oficina de IA (349 €/mes) conecta hasta cuatro agentes (WhatsApp, agenda, seguimiento comercial y memoria de cada cliente) para equipos con más volumen."
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "Zenia Partners Growth:",
+  "nuevo": "Zenia Partners Oficina de IA:"
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "497 €/mes todo incluido",
+  "nuevo": "349 €/mes todo incluido"
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "Anual: 5.964 € + 997 € de setup inicial.",
+  "nuevo": "Anual: 4.188 € + 1.490 € de puesta en marcha inicial."
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "incluido en el plan Growth y revisiones",
+  "nuevo": "incluido en la Oficina de IA y revisiones"
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "El rango real en octubre de 2026",
+  "nuevo": "El rango real en diciembre de 2026"
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "Zenia Partners cobra 297 €/mes el plan Starter (hasta tres vendedores) y 497 €/mes el plan Growth, con 997 € de setup inicial.",
+  "nuevo": "Zenia Partners cobra 149 €/mes el Agente de WhatsApp y 349 €/mes la Oficina de IA, con 390 € o 1.490 € de puesta en marcha inicial respectivamente."
+ },
+ {
+  "archivo": "blog/crm-para-comerciales.html",
+  "viejo": "el equivalente a 48 planes Growth de Zenia Partners cada mes",
+  "nuevo": "el equivalente a 68 Oficinas de IA de Zenia Partners cada mes"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "-497 a -1.400 €/mes",
+  "nuevo": "-349 a -1.400 €/mes"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "Semana 1: Diagnóstico comercial",
+  "nuevo": "Paso 1: Diagnóstico comercial"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "Semana 2: Infraestructura del CRM y conexiones",
+  "nuevo": "Paso 2: Infraestructura del CRM y conexiones"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "Semana 3: Agente de IA personalizado",
+  "nuevo": "Paso 3: Agente de IA personalizado"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "Semana 4: Scoring, SLA y dashboards",
+  "nuevo": "Paso 4: Scoring, SLA y dashboards"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "Semana 5: Automatizaciones post-venta",
+  "nuevo": "Paso 5: Automatizaciones post-venta"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "Semana 6: Formación y go-live",
+  "nuevo": "Paso 6: Formación y go-live"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "el CRM + agente de IA en 6 semanas",
+  "nuevo": "el CRM + agente de IA paso a paso"
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "En 6 semanas el sistema está en producción y los primeros resultados aparecen al mes 2.",
+  "nuevo": "Con la demo en 48 horas y, con tu visto bueno, el sistema está en producción en pocos días y los primeros resultados aparecen al mes 2."
+ },
+ {
+  "archivo": "blog/crm-para-concesionarios-de-coches.html",
+  "viejo": "Sistema operativo en 6 semanas, resultados",
+  "nuevo": "Demo en 48 horas, en marcha en pocos días, resultados"
+ }
+]

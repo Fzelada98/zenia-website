@@ -37,9 +37,9 @@ FAQ = [
     ('¿Qué es Zenia Partners?',
      'Una agencia de inteligencia artificial con sede en Madrid que construye, para cada negocio, un CRM a medida y un agente de IA que atiende, agenda y vende por WhatsApp las 24 horas. Trabaja con pymes de España y Latinoamérica.'),
     ('¿Cuánto cuesta?',
-     'Los precios están publicados: Starter 297 € al mes, Growth 497 € al mes (incluye el agente de IA por WhatsApp) y Enterprise desde 897 € al mes, más un setup único de 997 € y una permanencia mínima de 3 meses.'),
+     'La demo es gratis. El agente de WhatsApp cuesta 390 € de puesta en marcha y 149 € al mes para una sede (590 € y 199 € al mes con dos o tres sedes). La «Oficina de IA», con hasta cuatro agentes conectados a lo tuyo, 1.490 € y 349 € al mes. El primer mes de cuota es gratis. Precios sin IVA, con un compromiso mínimo de tres meses.'),
     ('¿Cuánto tarda en estar funcionando?',
-     'Unas cinco semanas desde la firma: diagnóstico y conexión de canales, diseño del CRM y entrenamiento del agente, y lanzamiento con ajustes sobre datos reales.'),
+     'La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días: lo que más puede alargarlo es la verificación del número de WhatsApp con Meta, que no depende de nosotros. En la propuesta te damos la fecha.'),
     ('¿Funciona con las herramientas que ya uso?',
      'Sí. Se conecta con WhatsApp Business API, Instagram, calendarios, CRMs existentes, sistemas de reservas, TPV y las herramientas habituales de cada sector. Los casos concretos se validan en el diagnóstico.'),
     ('¿Es un bot de respuestas fijas?',
@@ -56,9 +56,9 @@ QUE = [
     ('Integración con lo que ya usas', 'Agenda, catálogo, reservas, pagos o tu CRM actual. El agente trabaja dentro de tus herramientas en lugar de obligarte a cambiarlas.'),
 ]
 PASOS = [
-    ('01', 'Diagnóstico', 'Semanas 1 y 2: entendemos tu operativa, mapeamos procesos y conectamos los canales.'),
-    ('02', 'CRM y agente', 'Semanas 3 y 4: diseñamos el CRM y entrenamos al agente con tu catálogo, horarios y reglas.'),
-    ('03', 'Lanzamiento', 'Semana 5: sale en vivo y ajustamos con datos reales de tus clientes.'),
+    ('01', 'Demo con tu web en 48 h', 'Nos dejas tu web y en 48 horas tienes un agente con tu información, para probarlo desde el móvil como lo haría uno de tus clientes.'),
+    ('02', 'Lo montamos y lo probamos contigo', 'Lo conectamos a tu WhatsApp, tu agenda y tu CRM. Antes de activarlo, repasas con tu ingeniero todo lo que dice.'),
+    ('03', 'Lo ajustamos cada semana', 'Con lo que de verdad preguntan tus clientes. Cuando el WhatsApp va solo, sumamos la agenda, el seguimiento comercial y la memoria de cada cliente.'),
 ]
 CIUDADES = [('Madrid', 'crm-madrid'), ('Barcelona', 'crm-barcelona'), ('Valencia', 'crm-valencia'), ('Lima', 'crm-lima'),
             ('Ciudad de México', 'crm-cdmx'), ('Monterrey', 'crm-monterrey'), ('Bogotá', 'crm-bogota'), ('Medellín', 'crm-medellin'),
@@ -82,7 +82,7 @@ def cuerpo():
     cards = ''.join(f'<div class="opp-card"><h3>{t}</h3><p>{d}</p></div>' for t, d in QUE)
     que = ('\n<section class="section" id="que-hacemos">\n  <div class="container">\n'
            '    <h2 class="section-title">Qué hacemos</h2>\n'
-           '    <p class="section-desc">Dos piezas que trabajan juntas, montadas para tu negocio y funcionando en unas cinco semanas.</p>\n'
+           '    <p class="section-desc">Dos piezas que trabajan juntas. Un ingeniero de nuestro equipo se mete en tu negocio y las monta sobre lo tuyo: la demo en 48 horas; con tu visto bueno, funcionando en pocos días.</p>\n'
            f'    <div class="opp-grid" style="margin-top:40px">{cards}</div>\n  </div>\n</section>\n')
     pasos = ''.join(f'<div class="process-step"><div class="step-number">{n}</div><h3>{t}</h3><p>{d}</p></div>' for n, t, d in PASOS)
     como = ('\n<section class="section" id="como-trabajamos">\n  <div class="container text-center">\n'

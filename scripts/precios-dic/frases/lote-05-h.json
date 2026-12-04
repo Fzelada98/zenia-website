@@ -1,0 +1,37 @@
+[
+ {
+  "archivo": "blog/crm-con-inteligencia-artificial.html",
+  "viejo": "justificar 297 o 497 euros al mes",
+  "nuevo": "justificar 149 o 349 euros al mes"
+ },
+ {
+  "archivo": "blog/crm-con-inteligencia-artificial.html",
+  "viejo": "la implementación dura cinco semanas y el retorno",
+  "nuevo": "la implementación va en pocos días tras tu visto bueno y el retorno"
+ },
+ {
+  "archivo": "blog/crm-con-whatsapp-integrado.html",
+  "viejo": "empiezan en 297 EUR/mes con setup incluido",
+  "nuevo": "empiezan en 149 EUR/mes más 390 EUR de setup"
+ },
+ {
+  "archivo": "blog/crm-conversacional-whatsapp-2026.html",
+  "viejo": "El rango de mercado va de 297 a 1.500 euros",
+  "nuevo": "El rango de mercado va de 149 a 1.500 euros"
+ },
+ {
+  "archivo": "blog/crm-conversacional-whatsapp-2026.html",
+  "viejo": "El proceso reproducible que usamos cabe en cinco semanas.",
+  "nuevo": "El proceso reproducible que usamos arranca con la demo con tu web en 48 horas y, con tu visto bueno, queda funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/crm-inmobiliarias-leads.html",
+  "viejo": "arranca en 297 euros al mes (plan Starter para hasta 3 comerciales) y escala a 497 euros al mes (plan Growth para equipos completos). Hay un coste único de implementación de 997 euros. Para inmobiliarias con más de 10 comerciales o varias oficinas hay plan Enterprise.",
+  "nuevo": "arranca en 149 euros al mes (Agente de WhatsApp, con un coste único de implementación de 390 euros) y escala a 349 euros al mes (Oficina de IA, con un coste único de implementación de 1.490 euros). Con 2 o 3 oficinas, el Agente de WhatsApp cuesta 590 euros más 199 euros al mes."
+ },
+ {
+  "archivo": "blog/crm-inmobiliarias-leads.html",
+  "viejo": "frente a una inversión de 497 euros. <strong>El ROI mensual está entre 28x y 57x</strong>",
+  "nuevo": "frente a una inversión de 349 euros. <strong>El ROI mensual está entre 40x y 82x</strong>"
+ }
+]

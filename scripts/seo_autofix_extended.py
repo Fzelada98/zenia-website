@@ -100,7 +100,7 @@ def fix_missing_meta_desc(files, dry_run=True):
         title = tm.group(1).strip().split("|")[0].strip()
         desc = (
             f"{title}. ZENIA automatiza WhatsApp, ventas y seguimiento "
-            f"24/7 con CRM omnicanal e IA. Implementacion en 5 semanas."
+            f"24/7 con CRM omnicanal e IA. Demo con tu web en 48 horas."
         )[:155]
         new_meta = f'<meta name="description" content="{desc}">'
         if META_DESC_ANY_RE.search(content):

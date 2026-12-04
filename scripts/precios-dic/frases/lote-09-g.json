@@ -1,0 +1,57 @@
+[
+ {
+  "archivo": "blog/plantillas-whatsapp-business-ejemplos-2026.html",
+  "viejo": "Nuestros planes son <strong>Starter (997 euros de setup + 297 euros al mes)</strong>, <strong>Growth (497 euros al mes)</strong> y <strong>Enterprise</strong> a medida, segun el volumen de mensajes y el numero de integraciones.",
+  "nuevo": "Nuestros planes son <strong>Agente de WhatsApp (390 euros de puesta en marcha + 149 euros al mes)</strong> y <strong>Oficina de IA (1.490 euros de puesta en marcha + 349 euros al mes)</strong>, segun el numero de agentes conectados al negocio."
+ },
+ {
+  "archivo": "blog/plantillas-whatsapp-business-ejemplos-2026.html",
+  "viejo": "Setup 997 euros, planes desde 297 euros al mes.",
+  "nuevo": "Puesta en marcha desde 390 euros, planes desde 149 euros al mes."
+ },
+ {
+  "archivo": "blog/por-que-mis-clientes-no-vuelven-restaurante.html",
+  "viejo": "Coste del sistema: 497 euros/mes (Growth)",
+  "nuevo": "Coste del sistema: 349 euros/mes (Oficina de IA)"
+ },
+ {
+  "archivo": "blog/por-que-mis-clientes-no-vuelven-restaurante.html",
+  "viejo": "fue de 29x",
+  "nuevo": "fue de 42x"
+ },
+ {
+  "archivo": "blog/precio-software-crm-2026.html",
+  "viejo": "(desde 297 euros al mes por equipo, no por usuario, con implementación desde 997 euros)",
+  "nuevo": "(desde 149 euros al mes por equipo, no por usuario, con puesta en marcha desde 390 euros)"
+ },
+ {
+  "archivo": "blog/precio-software-crm-2026.html",
+  "viejo": "Desventaja: el ticket mensual base es más alto que un plan de entrada SaaS (297 a 997 euros al mes frente a 200 a 500 euros de un SaaS medio para 10 usuarios), pero",
+  "nuevo": "Desventaja: hay una puesta en marcha inicial que un plan de entrada SaaS no tiene (390 a 1.490 euros una sola vez, y de 149 a 349 euros al mes frente a 200 a 500 euros de un SaaS medio para 10 usuarios), pero"
+ },
+ {
+  "archivo": "blog/precio-software-crm-2026.html",
+  "viejo": "<td>5.964 € (497 €/mes)</td><td>997 €</td><td>0 € (incluido)</td><td>6.961 €</td>",
+  "nuevo": "<td>4.188 € (349 €/mes)</td><td>1.490 €</td><td>0 € (incluido)</td><td>5.678 €</td>"
+ },
+ {
+  "archivo": "blog/precio-software-crm-2026.html",
+  "viejo": "Los planes son tres:",
+  "nuevo": "Los planes son dos:"
+ },
+ {
+  "archivo": "blog/precio-software-crm-2026.html",
+  "viejo": "<strong>Starter, 297 euros al mes:</strong> CRM con IA, WhatsApp Business API oficial, hasta 3 usuarios activos, integraciones estándar. Setup 997 euros único.",
+  "nuevo": "<strong>Agente de WhatsApp, 149 euros al mes:</strong> agente de IA en WhatsApp, WhatsApp Business API oficial, integraciones estándar. Puesta en marcha 390 euros única (590 euros + 199 euros al mes con 2 o 3 sedes)."
+ },
+ {
+  "archivo": "blog/precio-software-crm-2026.html",
+  "viejo": "<strong>Growth, 497 euros al mes:</strong> todo lo anterior, hasta 10 usuarios, agente de IA entrenado a medida, integraciones con ERP o POS, campañas de reactivación incluidas. Setup 997 euros único.",
+  "nuevo": "<strong>Oficina de IA, 349 euros al mes:</strong> hasta cuatro agentes conectados al negocio (WhatsApp, agenda, seguimiento comercial y memoria de cada cliente). Puesta en marcha 1.490 euros única."
+ },
+ {
+  "archivo": "blog/precio-software-crm-2026.html",
+  "viejo": "<li><strong>Enterprise, precio personalizado:</strong> multi-sede, multi-idioma, arquitectura dedicada, SLA de soporte. Cotización por proyecto.</li>",
+  "nuevo": ""
+ }
+]

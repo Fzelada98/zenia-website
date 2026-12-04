@@ -1,0 +1,11 @@
+[
+ {"archivo":"blog/ai-agent-for-appliance-repair.html","viejo":"$297 - $497 + $997 setup","nuevo":"€149 - €349/month + €390 to €1,490 setup"},
+ {"archivo":"blog/ai-agent-for-appliance-repair.html","viejo":"Setup $997, from $297/month, no per-contact fees.","nuevo":"Setup from €390, from €149/month, no per-contact fees."},
+ {"archivo":"blog/ai-agent-for-bakeries.html","viejo":"<td>$997</td><td>$297 to $497</td>","nuevo":"<td>€390 to €1,490</td><td>€149 to €349</td>"},
+ {"archivo":"blog/ai-agent-for-bakeries.html","viejo":"$997 setup, $297/mo.","nuevo":"€390 setup, €149/mo."},
+ {"archivo":"blog/ai-agent-for-boxing-gyms.html","viejo":"<td>Starter</td><td>1 location, up to 200 members</td><td>$997</td><td>$297/mo</td>","nuevo":"<td>WhatsApp agent</td><td>1 location, up to 200 members</td><td>€390</td><td>€149/mo</td>"},
+ {"archivo":"blog/ai-agent-for-boxing-gyms.html","viejo":"<td>Growth</td><td>1-2 locations, 200-500 members</td><td>$997</td><td>$497-$697/mo</td>","nuevo":"<td>AI Office</td><td>1-2 locations, 200-500 members</td><td>€1,490</td><td>€349/mo</td>"},
+ {"archivo":"blog/ai-agent-for-boxing-gyms.html","viejo":"<td>Multi-location</td><td>3+ locations, 500-1,500 members</td><td>$1,997+</td><td>$897+/mo</td>","nuevo":"<td>2 or 3 locations</td><td>500-1,500 members</td><td>€590</td><td>€199/mo</td>"},
+ {"archivo":"blog/ai-agent-for-car-washes.html","viejo":"Flows, prompts, escalation routing, monitoring</td><td>$297 to $597","nuevo":"Flows, prompts, escalation routing, monitoring</td><td>€149 to €349"},
+ {"archivo":"blog/ai-agent-for-car-washes.html","viejo":"Setup is $997 one-time plus $297 to $597 per month depending on volume. Multi-site operators get a tiered price per location after the second site.","nuevo":"Setup is €390 one-time plus €149 to €349 per month depending on the plan. Operators with 2 or 3 sites pay €590 plus €199 per month."}
+]

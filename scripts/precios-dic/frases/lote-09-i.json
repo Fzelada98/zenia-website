@@ -1,0 +1,122 @@
+[
+ {
+  "archivo": "blog/proveedor-whatsapp-business-api-espana.html",
+  "viejo": "<td>Desde 149 €/mes (incluye agente + CRM)</td><td>2-5 semanas</td>",
+  "nuevo": "<td>Desde 149 €/mes (incluye agente + CRM)</td><td>Demo en 48 horas, en marcha en pocos días</td>"
+ },
+ {
+  "archivo": "blog/proveedor-whatsapp-business-api-espana.html",
+  "viejo": "arranca en torno a 297 €/mes con Zenia Partners (997 € de setup), sube a 497 €/mes para Growth y pasa a medida para Enterprise.",
+  "nuevo": "arranca en torno a 149 €/mes con Zenia Partners (390 € de puesta en marcha) y sube a 349 €/mes con la Oficina de IA (1.490 € de puesta en marcha)."
+ },
+ {
+  "archivo": "blog/proveedor-whatsapp-business-api-espana.html",
+  "viejo": "empiezan en 997 € de setup más 297 €/mes (Starter), 497 €/mes (Growth) o a medida (Enterprise), según los datos de octubre de 2026.",
+  "nuevo": "empiezan en 390 € de puesta en marcha más 149 €/mes (Agente de WhatsApp), o 1.490 € más 349 €/mes (Oficina de IA), según los datos de diciembre de 2026."
+ },
+ {
+  "archivo": "blog/proveedor-whatsapp-business-api-espana.html",
+  "viejo": "soporte en castellano y setup en 2-5 semanas.",
+  "nuevo": "soporte en castellano y la demo en 48 horas y, con tu visto bueno, en marcha en pocos días."
+ },
+ {
+  "archivo": "blog/rate-limits-whatsapp-business-api.html",
+  "viejo": "997 € setup + 297 €/mes (Starter)",
+  "nuevo": "390 € de puesta en marcha + 149 €/mes (Agente de WhatsApp)"
+ },
+ {
+  "archivo": "blog/rate-limits-whatsapp-business-api.html",
+  "viejo": "Planes: Starter con 997 € de setup y 297 €/mes, Growth a 497 €/mes y Enterprise a medida. Octubre de 2026, sujeto",
+  "nuevo": "Planes: Agente de WhatsApp con 390 € de puesta en marcha y 149 €/mes, y Oficina de IA con 1.490 € y 349 €/mes. Diciembre de 2026, sujeto"
+ },
+ {
+  "archivo": "blog/reactivar-clientas-inactivas-estetica.html",
+  "viejo": "En octubre de 2026, los planes son: Starter 997 € de setup único + 297 €/mes (hasta 2.000 clientas en CRM), Growth 497 €/mes (volumen alto y varios locales), Enterprise a medida. El setup incluye auditoría de la base, migración, plantillas aprobadas con Meta y 4 semanas de implementación acompañada.",
+  "nuevo": "En diciembre de 2026, los planes son: Agente de WhatsApp 390 € de puesta en marcha única + 149 €/mes, Oficina de IA 1.490 € de puesta en marcha + 349 €/mes (hasta cuatro agentes conectados al negocio). La puesta en marcha incluye auditoría de la base, migración, plantillas aprobadas con Meta y una implementación acompañada: demo en 48 horas y, con tu visto bueno, funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/reactivar-clientas-inactivas-estetica.html",
+  "viejo": "Desde 297 €/mes (plan Starter Zenia)",
+  "nuevo": "Desde 149 €/mes (Agente de WhatsApp de Zenia)"
+ },
+ {
+  "archivo": "blog/reactivar-clientas-inactivas-estetica.html",
+  "viejo": "Coste del sistema (Starter Zenia Partners)</td><td>-891 € (3 meses x 297 €)</td></tr>\n      <tr><td>Setup inicial Zenia Partners (único)</td><td>-997 €</td></tr>\n      <tr><td><strong>Retorno neto primer trimestre</strong></td><td><strong>~ +6.200 €</strong>",
+  "nuevo": "Coste del sistema (Agente de WhatsApp de Zenia Partners)</td><td>-447 € (3 meses x 149 €)</td></tr>\n      <tr><td>Puesta en marcha inicial Zenia Partners (único)</td><td>-390 €</td></tr>\n      <tr><td><strong>Retorno neto primer trimestre</strong></td><td><strong>~ +7.300 €</strong>"
+ },
+ {
+  "archivo": "blog/reactivar-socios-inactivos-gimnasio.html",
+  "viejo": "Starter 997 € setup + 297 €/mes; Growth 497 €/mes",
+  "nuevo": "Agente de WhatsApp 390 € de puesta en marcha + 149 €/mes; Oficina de IA 1.490 € + 349 €/mes"
+ },
+ {
+  "archivo": "blog/reactivar-socios-inactivos-gimnasio.html",
+  "viejo": "el plan Growth de Zenia Partners (497 €/mes, octubre de 2026) se amortiza entre el segundo y tercer mes solo con esa capa de reactivación.",
+  "nuevo": "la Oficina de IA de Zenia Partners (349 €/mes, diciembre de 2026) se amortiza solo con esa capa de reactivación."
+ },
+ {
+  "archivo": "blog/reactivar-socios-inactivos-gimnasio.html",
+  "viejo": "Setup 997 € y desde 297 €/mes (plan Starter), 497 €/mes el plan Growth, octubre de 2026.",
+  "nuevo": "Puesta en marcha 390 € y desde 149 €/mes (Agente de WhatsApp), 349 €/mes la Oficina de IA, diciembre de 2026."
+ },
+ {
+  "archivo": "blog/reactivar-socios-inactivos-gimnasio.html",
+  "viejo": "Setup 997 €, desde 297 €/mes.",
+  "nuevo": "Puesta en marcha 390 €, desde 149 €/mes."
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "desde 297 euros al mes (plan Starter de Zenia Partners) más 997 euros de setup. Añadir voz telefónica sube el rango a 497 euros al mes",
+  "nuevo": "desde 149 euros al mes (Agente de WhatsApp de Zenia Partners) más 390 euros de puesta en marcha. Añadir voz telefónica sube el rango a 349 euros al mes"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "el despliegue completo tarda entre 3 y 5 semanas: una semana para auditar flujos actuales, dos para configurar agente, CRM y guiones, una para pruebas en entorno controlado y otra de supervisión activa en producción.",
+  "nuevo": "la demo está lista en 48 horas y, con tu visto bueno, el despliegue completo queda funcionando en pocos días: primero se auditan los flujos actuales, después se configuran agente, CRM y guiones, luego se hacen pruebas en entorno controlado y, por último, supervisión activa en producción."
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "En España en noviembre de 2026 cuesta",
+  "nuevo": "En España en diciembre de 2026 cuesta"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "implementa el sistema en 3 a 5 semanas sobre WhatsApp",
+  "nuevo": "prepara la demo en 48 horas y, con tu visto bueno, implementa el sistema en pocos días sobre WhatsApp"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "<td>Agente de IA en WhatsApp (Zenia Partners Starter)</td><td>997 euros</td><td>297 euros/mes</td>",
+  "nuevo": "<td>Agente de IA en WhatsApp (Zenia Partners, Agente de WhatsApp)</td><td>390 euros</td><td>149 euros/mes</td>"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "<td>Agente de IA en WhatsApp + voz (Zenia Partners Growth)</td><td>997 euros</td><td>497 euros/mes</td><td>WhatsApp + llamadas, integraciones con calendario, email y CRM</td>",
+  "nuevo": "<td>Oficina de IA (Zenia Partners)</td><td>1.490 euros</td><td>349 euros/mes</td><td>Hasta cuatro agentes conectados al negocio: WhatsApp, agenda, seguimiento comercial y memoria de cada cliente</td>"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "Fase 1: Auditoría operativa (semana 1)",
+  "nuevo": "Fase 1: Auditoría operativa"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "Fase 2: Configuración (semanas 2 y 3)",
+  "nuevo": "Fase 2: Configuración"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "Fase 3: Pruebas controladas (semana 4)",
+  "nuevo": "Fase 3: Pruebas controladas"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "Fase 4: Supervisión activa (semana 5 en adelante)",
+  "nuevo": "Fase 4: Supervisión activa"
+ },
+ {
+  "archivo": "blog/recepcionista-virtual-ia-pymes.html",
+  "viejo": "Sistema operativo en 3-5 semanas.",
+  "nuevo": "Demo en 48 horas y, con tu visto bueno, sistema operativo en pocos días."
+ }
+]

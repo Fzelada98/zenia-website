@@ -438,7 +438,7 @@ TEMPLATE = """<!DOCTYPE html>
       <span class="text-gradient">{vertical_h1}</span> en {city_display}
     </h1>
     <p class="hero-lead" style="font-size: 1.15rem; color: #94A3B8; max-width: 720px; line-height: 1.7; margin: 20px auto 32px;">
-      {hero_intro} ZENIA despliega ese sistema en 5 semanas.
+      {hero_intro} ZENIA te lo enseña con tu web en 48 horas.
     </p>
     <div class="hero-ctas" style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
       <a href="https://wa.me/34677612799" class="btn btn-primary">Habla con nosotros por WhatsApp</a>
@@ -461,11 +461,11 @@ TEMPLATE = """<!DOCTYPE html>
       Desplegamos un agente de IA personalizado para tu negocio que responde por WhatsApp 24/7 con el tono y procesos de tu empresa. Gestiona consultas, agendamiento y seguimiento sin que tengas que contratar más personal. Se integra con tus herramientas actuales y se entrena con tu catálogo, horarios y reglas operativas.
     </p>
 
-    <h3 style="margin-top: 40px; color: #F1F5F9;">Implementación en 5 semanas</h3>
+    <h3 style="margin-top: 40px; color: #F1F5F9;">Tres pasos, y el primero no te cuesta nada</h3>
     <ul style="color: #94A3B8; line-height: 1.8; padding-left: 24px;">
-      <li><strong style="color: #F1F5F9;">Semana 1-2:</strong> Diagnóstico de tu operativa actual en {city_display}, mapeo de procesos, conexión de canales.</li>
-      <li><strong style="color: #F1F5F9;">Semana 3-4:</strong> Entrenamiento del agente con tu catálogo, tono de marca, FAQs y reglas de negocio.</li>
-      <li><strong style="color: #F1F5F9;">Semana 5:</strong> Lanzamiento, monitoreo 24/7, ajustes finos según data real.</li>
+      <li><strong style="color: #F1F5F9;">Demo con tu web en 48 h:</strong> Nos dejas tu web y en 48 horas tienes un agente con tu información, para probarlo desde el móvil como lo haría uno de tus clientes.</li>
+      <li><strong style="color: #F1F5F9;">Lo montamos y lo probamos contigo:</strong> Lo conectamos a tu WhatsApp, tu agenda y tu CRM. Antes de activarlo, repasas con tu ingeniero todo lo que dice.</li>
+      <li><strong style="color: #F1F5F9;">Lo ajustamos cada semana:</strong> Con lo que de verdad preguntan tus clientes. Cuando el WhatsApp va solo, sumamos la agenda, el seguimiento comercial y la memoria de cada cliente.</li>
     </ul>
   </div>
 </section>
@@ -524,7 +524,7 @@ if (window.innerWidth > 768) {{
       <div class="footer-brand">
         <div class="footer-logo"><svg class="zenia-mark zenia-mark--sm" viewBox="0 0 140 140" fill="none"><defs><linearGradient id="zg2-b" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient><linearGradient id="zg2-v" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6366F1"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient></defs><rect width="140" height="140" rx="28" fill="#0F172A"/><path d="M 70 18 Q 18 18 18 38 L 18 57 Q 18 63 24 63 L 88 63 Z" fill="url(#zg2-b)"/><path d="M 70 122 Q 122 122 122 102 L 122 83 Q 122 77 116 77 L 52 77 Z" fill="url(#zg2-v)"/></svg><span>ZENIA</span></div>
         <p class="footer-tagline">Go Beyond</p>
-        <p>Ayudamos a negocios a automatizar operaciones con agentes de IA y CRM inteligente. Resultados medibles en 5 semanas.</p>
+        <p>Ayudamos a negocios a automatizar operaciones con agentes de IA y CRM inteligente. La demo con tu web, en 48 horas.</p>
       </div>
       <div class="footer-columns">
         <div class="footer-col">
@@ -594,7 +594,7 @@ def render(vertical, city):
     }.get(label, label)
 
     title = f"{v['h1']} en {city_name} | IA y WhatsApp | ZENIA"
-    description = f"{v['h1']} en {city_name}. Agente de IA para WhatsApp que {v['intro_benefit']}. Implementación en 5 semanas. ZENIA."
+    description = f"{v['h1']} en {city_name}. Agente de IA para WhatsApp que {v['intro_benefit']}. Demo con tu web en 48 horas. ZENIA."
     canonical = f"https://zeniapartners.com/es/{slug(vertical, city)}.html"
 
     # Hero intro: customize template with vars
@@ -608,9 +608,9 @@ def render(vertical, city):
         (f"¿ZENIA funciona para {label} en {city_name}?",
          f"Sí. Operamos con {label} en {country}, incluida {city_name}. El agente se adapta al contexto local: horarios, idioma, canales usados por tus clientes, integraciones con plataformas locales."),
         (f"¿Cuánto cuesta implementar ZENIA para mi {label_singular} en {city_name}?",
-         "Plan Starter desde 297€/mes + 997€ setup único. Plan Growth 497€/mes recomendado para negocios con alto volumen. Plan Enterprise a medida para cadenas con múltiples localizaciones."),
+         "La demo es gratis. El agente de WhatsApp cuesta 390 € de puesta en marcha y 149 € al mes para una sede (590 € y 199 € al mes con dos o tres sedes). La «Oficina de IA», con hasta cuatro agentes conectados a lo tuyo, 1.490 € y 349 € al mes. El primer mes de cuota es gratis. Precios sin IVA, con un compromiso mínimo de tres meses."),
         ("¿En cuánto tiempo está operativo?",
-         "5 semanas desde la firma. Semana 1-2: diagnóstico y configuración. Semana 3-4: entrenamiento del agente con tu catálogo y procesos. Semana 5: lanzamiento y ajustes."),
+         "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días: lo que más puede alargarlo es la verificación del número de WhatsApp con Meta, que no depende de nosotros. En la propuesta te damos la fecha."),
         ("¿Se integra con mi herramienta actual?",
          "Sí. Conectamos con WhatsApp Business API, Instagram, calendarios, CRMs existentes, sistemas POS, plataformas de reservas y herramientas más usadas en el sector. Si tienes un caso específico, lo validamos en el diagnóstico."),
         (f"¿Mis datos de clientes en {city_name} están seguros?",

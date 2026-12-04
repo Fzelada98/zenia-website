@@ -145,7 +145,7 @@
   <header class="blog-header">
     <div class="blog-meta">21 de octubre, 2026 &middot; Fabrizzio Zelada &middot; 11 min de lectura</div>
     <h1><span class="text-gradient">Integrar Google Sheets con WhatsApp Business:</span> guía práctica 2026</h1>
-    <p class="lead"><strong>Respuesta corta:</strong> en octubre de 2026 hay cuatro formas serias de integrar Google Sheets con WhatsApp Business: Apps Script contra la Cloud API oficial de Meta (gratis, requiere código), Twilio como BSP (desde ~0,055 € por mensaje), un conector no-code como Zapier o Make (20-80 €/mes), o un agente de IA personalizado tipo Zenia que lee y escribe en Sheets como fuente de datos (desde 297 €/mes). La ruta correcta depende de si envías notificaciones unidireccionales o necesitas conversar de verdad con el cliente.</p>
+    <p class="lead"><strong>Respuesta corta:</strong> en octubre de 2026 hay cuatro formas serias de integrar Google Sheets con WhatsApp Business: Apps Script contra la Cloud API oficial de Meta (gratis, requiere código), Twilio como BSP (desde ~0,055 € por mensaje), un conector no-code como Zapier o Make (20-80 €/mes), o un agente de IA personalizado tipo Zenia que lee y escribe en Sheets como fuente de datos (desde 149 €/mes). La ruta correcta depende de si envías notificaciones unidireccionales o necesitas conversar de verdad con el cliente.</p>
   </header>
 
   <div class="blog-content">
@@ -192,7 +192,7 @@
       <tr><td>Twilio BSP + Apps Script</td><td>3-5 días</td><td>~5 € tarifa plataforma + coste Twilio (~0,055 €/mensaje saliente)</td><td>Sí</td><td>Equipos técnicos que ya operan sobre Twilio para SMS o voz</td></tr>
       <tr><td>Zapier o Make (Integromat)</td><td>1-2 días</td><td>20-80 € según volumen de tareas</td><td>No</td><td>Pymes con menos de 500 filas/mes y flujos sencillos de notificación</td></tr>
       <tr><td>Add-on del Marketplace (ChatArchitect, GSheet-WA)</td><td>1 hora</td><td>10-30 €</td><td>No</td><td>Envíos puntuales con plantillas aprobadas, sin bidireccionalidad</td></tr>
-      <tr><td>Agente de IA personalizado tipo Zenia</td><td>7 días</td><td>297-497 €/mes + 997 € setup</td><td>No</td><td>Pymes que quieren conversación bidireccional 24/7 con contexto y CRM real</td></tr>
+      <tr><td>Agente de IA personalizado tipo Zenia</td><td>7 días</td><td>149-349 €/mes + 390-1.490 € de puesta en marcha</td><td>No</td><td>Pymes que quieren conversación bidireccional 24/7 con contexto y CRM real</td></tr>
     </table></div></div>
 
     <p>Dos avisos de honestidad antes de seguir: si tu caso es "una vez al mes envío cumpleaños a 80 clientes", lo que necesitas es un add-on del Marketplace, no Zenia Partners. Si lo que haces es responder manualmente 300 mensajes al día entre dos personas y perder la mitad fuera de horario, un Zapier barato no te va a resolver el problema porque no entiende lenguaje natural. Elige por volumen y por si necesitas contestar, no solo enviar.</p>
@@ -231,7 +231,7 @@
 
     <p>El agente opera sobre la WhatsApp Business API oficial (vía 360dialog o Meta Cloud API), respeta la ventana de 24 horas, dispara plantillas HSM cuando toca y escala a un humano cuando no está seguro. El Sheet pasa de ser un apunte muerto a ser el "estado del cliente" en vivo.</p>
 
-    <p>Es la ruta más cara en nómina mensual (desde 297 €/mes en el plan Starter de Zenia Partners, más 997 € de setup), pero suele reemplazar el coste de un operador a media jornada en el primer mes. Es también la única opción de esta lista en la que el ROI escala sin tocar código: cuanto más volumen, más barato por conversación.</p>
+    <p>Es la ruta más cara en nómina mensual (desde 149 €/mes con el Agente de WhatsApp de Zenia Partners, más 390 € de puesta en marcha), pero suele reemplazar el coste de un operador a media jornada en el primer mes. Es también la única opción de esta lista en la que el ROI escala sin tocar código: cuanto más volumen, más barato por conversación.</p>
 
     <h2>Guía rápida paso a paso: Apps Script + Meta Cloud API</h2>
 
@@ -284,7 +284,7 @@
     <p>El coste de una integración WhatsApp Business no se resume en la factura de la herramienta. Hay tres capas que suman:</p>
 
     <ol>
-      <li><strong>Plataforma técnica:</strong> Apps Script 0 €, Zapier/Make 20-80 €, Twilio ~5 € de plataforma más el coste por mensaje, Zenia Partners desde 297 €/mes.</li>
+      <li><strong>Plataforma técnica:</strong> Apps Script 0 €, Zapier/Make 20-80 €, Twilio ~5 € de plataforma más el coste por mensaje, Zenia Partners desde 149 €/mes.</li>
       <li><strong>Conversación de Meta:</strong> desde el modelo de precios de julio de 2025, Meta cobra por conversación iniciada por el negocio (<em>utility</em>, <em>marketing</em>, <em>authentication</em>) o por servicio. En España una conversación <em>utility</em> ronda 0,03 €, una <em>marketing</em> 0,08 €, una <em>authentication</em> 0,07 € (verifica siempre en el panel de WhatsApp Business, Meta ajusta precios por país cada trimestre).</li>
       <li><strong>Tiempo de setup y mantenimiento:</strong> el verdadero coste oculto. Un Apps Script "gratis" cuesta 1-2 semanas de un desarrollador. Un Zapier cuesta 2 horas pero se rompe cuando Meta cambia una plantilla.</li>
     </ol>
@@ -297,18 +297,18 @@
       <tr><td>Twilio</td><td>~5 €</td><td>~55 €</td><td>1-2 h</td><td>80-110 €</td></tr>
       <tr><td>Zapier Pro + 360dialog</td><td>29 USD</td><td>~30 €</td><td>1 h</td><td>65-85 €</td></tr>
       <tr><td>Make Pro + 360dialog</td><td>16 USD</td><td>~30 €</td><td>1-2 h</td><td>55-75 €</td></tr>
-      <tr><td>Zenia Partners Starter</td><td>297 €</td><td>Incluido hasta volumen pactado</td><td>Incluido</td><td>297 €</td></tr>
+      <tr><td>Zenia Partners Agente de WhatsApp</td><td>149 €</td><td>Incluido hasta volumen pactado</td><td>Incluido</td><td>149 €</td></tr>
     </table></div></div>
 
     <p>Observación honesta: para flujos de notificación simple, Zenia Partners es caro. Esto es matemática pura, no modestia. Zenia Partners sale rentable cuando el valor está en la respuesta bidireccional 24/7, en el agente que cualifica y agenda sin que un humano toque el teclado y en el CRM con atribución por canal que viene incluido.</p>
 
     <h2>Cómo lo implementa Zenia Partners cuando el Sheet se queda corto</h2>
 
-    <p>Zenia Partners es una agencia con sede en Madrid que trabaja con pymes de España y Latinoamérica. Construimos un <strong>agente de IA personalizado en WhatsApp y web</strong> que responde en menos de un minuto, cualifica y agenda 24/7, con <strong>CRM y atribución por canal</strong>. Nuestros planes son Starter 997 € de setup más 297 €/mes, Growth 497 €/mes, Enterprise a medida.</p>
+    <p>Zenia Partners es una agencia con sede en Madrid que trabaja con pymes de España y Latinoamérica. Construimos un <strong>agente de IA personalizado en WhatsApp y web</strong> que responde en menos de un minuto, cualifica y agenda 24/7, con <strong>CRM y atribución por canal</strong>. Nuestros planes son el Agente de WhatsApp, 390 € de puesta en marcha más 149 €/mes, y la Oficina de IA, 1.490 € más 349 €/mes.</p>
 
     <p>Cuando el cliente llega con "ya tengo un Sheet con 2.000 contactos", el proceso que seguimos es este:</p>
 
-    <h3>Semana 1: auditoría de Sheet y de proceso</h3>
+    <h3>Paso 1: auditoría de Sheet y de proceso</h3>
 
     <ul>
       <li>Mapeamos las columnas que de verdad usa el equipo (clave: teléfono normalizado a formato E.164) y las que están ahí por inercia.</li>
@@ -316,14 +316,14 @@
       <li>Documentamos los flujos de conversación reales a partir del histórico de chats.</li>
     </ul>
 
-    <h3>Semana 2: alta en Meta y plantillas</h3>
+    <h3>Paso 2: alta en Meta y plantillas</h3>
 
     <ul>
       <li>Verificación de negocio en Meta Business Manager, alta del número en la WhatsApp Business API (migración desde la app si procede).</li>
       <li>Alta de plantillas UTILITY (confirmaciones, recordatorios) y MARKETING cuando aplica. Enviamos ya con un número de pruebas mientras llegan las aprobaciones.</li>
     </ul>
 
-    <h3>Semana 3: agente conectado a Sheets</h3>
+    <h3>Paso 3: agente conectado a Sheets</h3>
 
     <ul>
       <li>Credenciales de cuenta de servicio de Google con permisos solo de lectura/escritura en el Sheet concreto.</li>
@@ -331,7 +331,7 @@
       <li>Reglas de escalado a humano con todo el contexto del hilo.</li>
     </ul>
 
-    <h3>Semana 4: pruebas, formación y go-live</h3>
+    <h3>Paso 4: pruebas, formación y go-live</h3>
 
     <ul>
       <li>Pruebas internas con conversaciones reales redirigidas a un número de staging.</li>

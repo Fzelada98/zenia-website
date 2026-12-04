@@ -1,0 +1,197 @@
+[
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "En octubre de 2026, Zenia Partners implementa este sistema en Santiago desde 997 € de setup y 297 €/mes.",
+  "nuevo": "En diciembre de 2026, Zenia Partners implementa este sistema en Santiago desde 390 € de setup y 149 €/mes."
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "<td>997 €</td> <td>149-349 €/mes</td>",
+  "nuevo": "<td>390-1.490 €</td> <td>149-349 €/mes</td>"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "a octubre de 2026 queda cerca de <strong>975.000 CLP de setup y 290.000 CLP/mes</strong> en el plan Starter,",
+  "nuevo": "a diciembre de 2026 queda cerca de <strong>380.000 CLP de setup y 145.000 CLP/mes</strong> con el Agente de WhatsApp,"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "El plan Starter de <strong>Zenia Partners</strong> en Santiago cuesta <strong>997 € de setup único y 297 €/mes</strong> en octubre de 2026. El Growth, para locales con dos turnos y volumen de delivery o eventos, sube a 497 €/mes; Enterprise es a medida para grupos de restauración. Al tipo de cambio referencial de 980 CLP/EUR del Banco Central de Chile, el Starter equivale a ~977.000 CLP de setup y ~291.000 CLP mensuales;",
+  "nuevo": "El Agente de WhatsApp de <strong>Zenia Partners</strong> en Santiago cuesta <strong>390 € de setup único y 149 €/mes</strong> en diciembre de 2026. La Oficina de IA, con hasta cuatro agentes conectados al negocio, cuesta 1.490 € de setup y 349 €/mes. Al tipo de cambio referencial de 980 CLP/EUR del Banco Central de Chile, el Agente de WhatsApp equivale a ~382.000 CLP de setup y ~146.000 CLP mensuales, y la Oficina de IA a ~1.460.000 CLP de setup y ~342.000 CLP mensuales;"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "La inversión mensual del Starter se paga",
+  "nuevo": "La inversión mensual del Agente de WhatsApp se paga"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Starter 297 €/mes</td><td>-60-70%</td>",
+  "nuevo": "Agente de WhatsApp 149 €/mes</td><td>-80-83%</td>"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Implementación en Santiago, semana a semana",
+  "nuevo": "Implementación en Santiago, paso a paso"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "La implementación estándar dura cinco semanas:",
+  "nuevo": "La implementación estándar va así: demo en 48 horas y, con tu visto bueno, funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Semana 1: Diagnóstico operativo",
+  "nuevo": "Paso 1: Diagnóstico operativo"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Semana 2: Configuración de WhatsApp Business API y CRM",
+  "nuevo": "Paso 2: Configuración de WhatsApp Business API y CRM"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Semana 3: Flujos de automatización",
+  "nuevo": "Paso 3: Flujos de automatización"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Semana 4: Pruebas y formación",
+  "nuevo": "Paso 4: Pruebas y formación"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Semana 5: Optimización con datos reales",
+  "nuevo": "Paso 5: Optimización con datos reales"
+ },
+ {
+  "archivo": "blog/automatizacion-para-restaurantes-en-santiago.html",
+  "viejo": "Setup en 5 semanas, desde 997 € y 297 €/mes.",
+  "nuevo": "Demo en 48 horas y en marcha en pocos días, desde 390 € y 149 €/mes."
+ },
+ {
+  "archivo": "blog/automatizacion-tiendas-automaticas.html",
+  "viejo": "En 5 semanas la tienda opera con",
+  "nuevo": "En pocos días la tienda opera con"
+ },
+ {
+  "archivo": "blog/automatizar-cobros-gimnasio-whatsapp.html",
+  "viejo": "En 5 semanas el sistema está activo",
+  "nuevo": "En pocos días el sistema está activo"
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "y 297-497 euros al mes (una solución completa",
+  "nuevo": "y 149-349 euros al mes (una solución completa"
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "el plan Starter (997 € setup + 297 €/mes) incluye el flujo de encuestas CSAT y NPS dentro del mismo CRM; el plan Growth (497 €/mes) añade NPS por segmento y análisis automático de respuestas abiertas.",
+  "nuevo": "el Agente de WhatsApp (390 € setup + 149 €/mes) incluye el flujo de encuestas CSAT y NPS dentro del mismo CRM; la Oficina de IA (1.490 € setup + 349 €/mes) suma hasta cuatro agentes conectados al negocio."
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "Zenia Partners Starter (CRM + agente de IA + encuestas)</td><td>297 € + 997 € setup</td><td>2-3 semanas</td>",
+  "nuevo": "Zenia Partners Agente de WhatsApp (CRM + agente de IA + encuestas)</td><td>149 € + 390 € setup</td><td>Demo en 48 horas, en marcha en pocos días</td>"
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "Zenia Partners Growth (encuestas por segmento + analisis IA)</td><td>497 €</td><td>3-4 semanas</td>",
+  "nuevo": "Zenia Partners Oficina de IA (hasta cuatro agentes conectados)</td><td>349 € + 1.490 € setup</td><td>Demo en 48 horas, en marcha en pocos días</td>"
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "Coste plataforma: 297 €/mes. Total 313 €.",
+  "nuevo": "Coste plataforma: 149 €/mes. Total 165 €."
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "entre 2 y 3 semanas en un negocio con CRM ya instalado. Semana 1 definimos preguntas y aprobamos la plantilla con Meta, semana 2 integramos CRM y webhook, semana 3 arrancamos con el 10% del tráfico para calibrar y escalamos al 100%. Si no hay CRM todavía, hay que sumar las 2-3 semanas del setup del CRM.",
+  "nuevo": "la demo en 48 horas y, con tu visto bueno, funcionando en pocos días en un negocio con CRM ya instalado. Primero definimos preguntas y aprobamos la plantilla con Meta, después integramos CRM y webhook, y por último arrancamos con el 10% del tráfico para calibrar y escalamos al 100%. Si no hay CRM todavía, hay que sumar el montaje del CRM."
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "Entre 2 y 3 semanas: semana 1 definimos preguntas y aprobamos la plantilla con Meta; semana 2 integramos CRM y webhook; semana 3 arrancamos con el 10% del trafico para calibrar y escalamos al 100%.",
+  "nuevo": "La demo en 48 horas y, con tu visto bueno, funcionando en pocos dias: primero definimos preguntas y aprobamos la plantilla con Meta; despues integramos CRM y webhook; por ultimo arrancamos con el 10% del trafico para calibrar y escalamos al 100%."
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "Entre 2 y 3 semanas si ya existe CRM: semana 1 definimos preguntas y aprobamos la plantilla con Meta; semana 2 integramos CRM y webhook; semana 3 arrancamos con el 10% del tráfico para calibrar y escalamos al 100%. Si no hay CRM todavía, hay que sumar las 2-3 semanas del setup del CRM, dentro del plan Starter de Zenia Partners (997 € setup + 297 €/mes a noviembre de 2026).",
+  "nuevo": "La demo en 48 horas y, con tu visto bueno, funcionando en pocos días si ya existe CRM: paso 1 definimos preguntas y aprobamos la plantilla con Meta; paso 2 integramos CRM y webhook; paso 3 arrancamos con el 10% del tráfico para calibrar y escalamos al 100%. Si no hay CRM todavía, hay que sumar el montaje del CRM, dentro del Agente de WhatsApp de Zenia Partners (390 € setup + 149 €/mes a diciembre de 2026)."
+ },
+ {
+  "archivo": "blog/automatizar-encuestas-satisfaccion-whatsapp.html",
+  "viejo": "incluido desde el plan Starter (997 € setup + 297 €/mes).",
+  "nuevo": "incluido desde el Agente de WhatsApp (390 € setup + 149 €/mes)."
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "Entre 4 y 6 semanas para una pyme",
+  "nuevo": "La demo en 48 horas y, con tu visto bueno, funcionando en pocos días para una pyme"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "puede extenderse 2 semanas más.",
+  "nuevo": "puede alargarse algo más."
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "(desde 997 €) y después la mensualidad (desde 297 €/mes Starter o 497 €/mes Growth, precios de noviembre de 2026)",
+  "nuevo": "(desde 390 €) y después la mensualidad (desde 149 €/mes con el Agente de WhatsApp o 349 €/mes con la Oficina de IA, precios de diciembre de 2026)"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "con setup desde 997 € y plan Starter 297 €/mes (noviembre de 2026)",
+  "nuevo": "con setup desde 390 € y Agente de WhatsApp 149 €/mes (diciembre de 2026)"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "con Starter 997 € setup + 297 €/mes, Growth 497 €/mes y Enterprise a medida, precios vigentes en noviembre de 2026",
+  "nuevo": "con el Agente de WhatsApp a 390 € de setup + 149 €/mes y la Oficina de IA a 1.490 € de setup + 349 €/mes, precios vigentes en diciembre de 2026"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "<strong>Desde 997 €</strong>",
+  "nuevo": "<strong>Desde 390 €</strong>"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "Starter 997 € setup + 297 €/mes. Agenda",
+  "nuevo": "Agente de WhatsApp: 390 € de setup + 149 €/mes. Agenda"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "un agente de IA en Instagram en 4-6 semanas",
+  "nuevo": "un agente de IA en Instagram paso a paso"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "Semana 1: diagnóstico y accesos",
+  "nuevo": "Paso 1: diagnóstico y accesos"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "Semana 2: base de conocimiento del agente",
+  "nuevo": "Paso 2: base de conocimiento del agente"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "Semana 3: integración y pruebas controladas",
+  "nuevo": "Paso 3: integración y pruebas controladas"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "Semana 4: activación gradual",
+  "nuevo": "Paso 4: activación gradual"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "Semanas 5-6: optimización y traspaso",
+  "nuevo": "Paso 5: optimización y traspaso"
+ },
+ {
+  "archivo": "blog/automatizar-instagram-direct-pymes.html",
+  "viejo": "A partir de la semana 6, el sistema opera solo",
+  "nuevo": "Completados los pasos, el sistema opera solo"
+ }
+]

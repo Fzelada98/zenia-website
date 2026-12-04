@@ -1,0 +1,147 @@
+[
+ {
+  "archivo": "blog/agente-ia-para-academias-de-matematicas.html",
+  "viejo": "durante la implementación de 5 semanas.",
+  "nuevo": "durante la implementación."
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-musica.html",
+  "viejo": "En noviembre de 2026, Zenia Partners lo implanta en academias con 80 a 1.500 alumnos desde 997 € de setup y 297 €/mes.",
+  "nuevo": "En diciembre de 2026, Zenia Partners lo implanta en academias con 80 a 1.500 alumnos desde 390 € de puesta en marcha y 149 €/mes."
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-musica.html",
+  "viejo": "997 € setup + 297 a 497 €/mes",
+  "nuevo": "390 € setup + 149 a 349 €/mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-musica.html",
+  "viejo": "<strong>Starter</strong></td><td>997 €</td><td>297 €/mes</td>",
+  "nuevo": "<strong>Agente de WhatsApp</strong></td><td>390 €</td><td>149 €/mes</td>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-musica.html",
+  "viejo": "<strong>Growth</strong></td><td>997 €</td><td>497 €/mes</td><td>250 a 900</td><td>Todo Starter, más",
+  "nuevo": "<strong>Oficina de IA</strong></td><td>1.490 €</td><td>349 €/mes</td><td>250 a 900</td><td>Todo el Agente de WhatsApp, más"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-musica.html",
+  "viejo": "<tr><td><strong>Enterprise</strong></td><td>A medida</td><td>A medida</td><td>Más de 900, varios centros</td><td>Multi-sede, integraciones especiales (ERP, contabilidad), SLA dedicado</td></tr>",
+  "nuevo": ""
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-musica.html",
+  "viejo": "La implantación completa va de 4 a 6 semanas. Semana 1: auditoría del software vertical y mapeo de flujos reales. Semanas 2 y 3: conexión de WhatsApp Business Platform, carga de plantillas, construcción del agente y pruebas con secretaría. Semana 4: piloto con un instrumento o profesor concreto. Semana 5: activación total. Semana 6: ajuste fino con datos del centro.",
+  "nuevo": "La demo la tienes en 48 horas y, con tu visto bueno, funcionando en pocos días. Paso 1: auditoría del software vertical y mapeo de flujos reales. Paso 2: conexión de WhatsApp Business Platform, carga de plantillas, construcción del agente y pruebas con secretaría. Paso 3: piloto con un instrumento o profesor concreto. Paso 4: activación total. Paso 5: ajuste fino con datos del centro."
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-oposiciones.html",
+  "viejo": "con el plan Starter (297 euros mensuales) y subir a Growth cuando",
+  "nuevo": "con el Agente de WhatsApp (149 euros mensuales) y subir a la Oficina de IA cuando"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-patinaje.html",
+  "viejo": "Semana 1: diagnóstico",
+  "nuevo": "Paso 1: diagnóstico"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-patinaje.html",
+  "viejo": "Semana 2: configuración",
+  "nuevo": "Paso 2: configuración"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-patinaje.html",
+  "viejo": "Semana 3: automatización",
+  "nuevo": "Paso 3: automatización"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-patinaje.html",
+  "viejo": "Semana 4: pruebas",
+  "nuevo": "Paso 4: pruebas"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-patinaje.html",
+  "viejo": "Semana 5: optimización",
+  "nuevo": "Paso 5: optimización"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-reposteria.html",
+  "viejo": "proceso de despliegue en 5 semanas.",
+  "nuevo": "proceso de despliegue paso a paso."
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-robotica.html",
+  "viejo": "A partir de la semana 5, el sistema opera",
+  "nuevo": "Pasados esos pasos, el sistema opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-robotica.html",
+  "viejo": "Semana 1: diagnóstico",
+  "nuevo": "Paso 1: diagnóstico"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-robotica.html",
+  "viejo": "Semana 2: configuración",
+  "nuevo": "Paso 2: configuración"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-robotica.html",
+  "viejo": "Semana 3: flujos",
+  "nuevo": "Paso 3: flujos"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-robotica.html",
+  "viejo": "Semana 4: pruebas",
+  "nuevo": "Paso 4: pruebas"
+ },
+ {
+  "archivo": "blog/agente-ia-para-academias-de-teatro.html",
+  "viejo": "la implementación cabe en las 5 semanas que separan una apertura de matrícula de la siguiente.",
+  "nuevo": "la demo llega en 48 horas y, con tu visto bueno, el agente funciona en pocos días, mucho antes de la siguiente apertura de matrícula."
+ },
+ {
+  "archivo": "blog/agente-ia-para-administradores-de-fincas.html",
+  "viejo": "proceso de implementación en 5 semanas.",
+  "nuevo": "proceso de implementación paso a paso."
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-de-marketing.html",
+  "viejo": "la implementación está acotada a 5 semanas.",
+  "nuevo": "la demo llega en 48 horas y, con tu visto bueno, funciona en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-de-seguros.html",
+  "viejo": "sobre una inversión de 497 euros.",
+  "nuevo": "sobre una inversión de 349 euros."
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-de-seguros.html",
+  "viejo": "sistema operativo en 5 semanas.",
+  "nuevo": "demo en 48 horas y sistema operativo en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-de-viajes.html",
+  "viejo": "proceso de implementacion en 5 semanas.",
+  "nuevo": "proceso de implementacion paso a paso."
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-inmobiliarias.html",
+  "viejo": "proceso de implementación en 5 semanas.",
+  "nuevo": "proceso de implementación paso a paso."
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-inmobiliarias.html",
+  "viejo": "-497 a -697 &euro;/mes",
+  "nuevo": "-149 a -349 &euro;/mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-inmobiliarias.html",
+  "viejo": "+14.498 a +14.698 &euro;",
+  "nuevo": "+14.846 a +15.046 &euro;"
+ },
+ {
+  "archivo": "blog/agente-ia-para-agencias-inmobiliarias.html",
+  "viejo": "una inversión de 500 a 700 euros. <strong>El ROI se mueve entre 20x y 30x</strong>",
+  "nuevo": "una inversión de 149 a 349 euros. <strong>El ROI supera 20x</strong>"
+ }
+]

@@ -187,13 +187,13 @@ def generate_combo_page(city, vertical_slug):
     if len(title) > 60:
         title = f"{kw} {city_name} | ZENIA"
 
-    meta_desc = f"{kw} en {city_name}. Agente de IA para WhatsApp que automatiza reservas, ventas y seguimiento 24/7. Implementación en 5 semanas. ZENIA."[:155]
+    meta_desc = f"{kw} en {city_name}. Agente de IA para WhatsApp que automatiza reservas, ventas y seguimiento 24/7. Demo con tu web en 48 horas. ZENIA."[:155]
 
     canonical = f"https://zeniapartners.com/es/{slug}.html"
     og_url = canonical
 
     h1_main = f"{kw} en {city_name}"
-    lead = f"Los {label} en {city_name} operan en un mercado con {city['pymes']} PYMEs: {city['highlight']}. Los que responden primero por WhatsApp y automatizan seguimiento captan más clientes y retienen mejor. ZENIA despliega ese sistema en 5 semanas."
+    lead = f"Los {label} en {city_name} operan en un mercado con {city['pymes']} PYMEs: {city['highlight']}. Los que responden primero por WhatsApp y automatizan seguimiento captan más clientes y retienen mejor. ZENIA te lo enseña con tu web en 48 horas."
 
     # City-specific pain points (tailored hooks)
     city_pains = [
@@ -210,11 +210,11 @@ def generate_combo_page(city, vertical_slug):
         },
         {
             "q": f"¿Cuánto cuesta implementar ZENIA para mi {short} en {city_name}?",
-            "a": "Plan Starter desde 297€/mes + 997€ setup único. Plan Growth 497€/mes recomendado para locales con alto volumen. Plan Enterprise a medida para cadenas con múltiples localizaciones."
+            "a": "La demo es gratis. El agente de WhatsApp cuesta 390 € de puesta en marcha y 149 € al mes para una sede (590 € y 199 € al mes con dos o tres sedes). La «Oficina de IA», con hasta cuatro agentes conectados a lo tuyo, 1.490 € y 349 € al mes. El primer mes de cuota es gratis. Precios sin IVA, con un compromiso mínimo de tres meses."
         },
         {
             "q": "¿En cuánto tiempo está operativo?",
-            "a": "5 semanas desde la firma. Semana 1-2: diagnóstico y configuración. Semana 3-4: entrenamiento del agente con tu catálogo y procesos. Semana 5: lanzamiento y ajustes."
+            "a": "La demo, 48 horas desde que nos dejas tu web. Con tu visto bueno, lo dejamos funcionando en pocos días: lo que más puede alargarlo es la verificación del número de WhatsApp con Meta, que no depende de nosotros. En la propuesta te damos la fecha."
         },
         {
             "q": "¿Se integra con mi herramienta actual?",
@@ -368,11 +368,11 @@ def generate_combo_page(city, vertical_slug):
       Desplegamos un agente de IA personalizado para tu {short} que responde por WhatsApp 24/7 con el tono y procesos de tu negocio. Gestiona reservas, agenda, consultas y seguimiento sin que tengas que contratar más personal. Se integra con tus herramientas actuales y se entrena con tu catálogo, horarios y reglas.
     </p>
 
-    <h3 style="margin-top: 40px; color: #F1F5F9;">Implementación en 5 semanas</h3>
+    <h3 style="margin-top: 40px; color: #F1F5F9;">Tres pasos, y el primero no te cuesta nada</h3>
     <ul style="color: #94A3B8; line-height: 1.8; padding-left: 24px;">
-      <li><strong style="color: #F1F5F9;">Semana 1-2:</strong> Diagnóstico de tu operativa actual en {city_name}, mapeo de procesos, conexión de canales.</li>
-      <li><strong style="color: #F1F5F9;">Semana 3-4:</strong> Entrenamiento del agente con tu catálogo, tono de marca, FAQs y reglas de negocio.</li>
-      <li><strong style="color: #F1F5F9;">Semana 5:</strong> Lanzamiento, monitoreo 24/7, ajustes finos según data real.</li>
+      <li><strong style="color: #F1F5F9;">Demo con tu web en 48 h:</strong> Nos dejas tu web y en 48 horas tienes un agente con tu información, para probarlo desde el móvil como lo haría uno de tus clientes.</li>
+      <li><strong style="color: #F1F5F9;">Lo montamos y lo probamos contigo:</strong> Lo conectamos a tu WhatsApp, tu agenda y tu CRM. Antes de activarlo, repasas con tu ingeniero todo lo que dice.</li>
+      <li><strong style="color: #F1F5F9;">Lo ajustamos cada semana:</strong> Con lo que de verdad preguntan tus clientes. Cuando el WhatsApp va solo, sumamos la agenda, el seguimiento comercial y la memoria de cada cliente.</li>
     </ul>
   </div>
 </section>

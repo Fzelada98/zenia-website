@@ -1,0 +1,18 @@
+[
+ {"archivo":"blog/ai-agent-for-test-prep-tutors.html","viejo":"<td>$997</td><td>$297-$497/location</td>","nuevo":"<td>€390 to €1,490</td><td>€149-€349/location</td>"},
+ {"archivo":"blog/ai-agent-for-test-prep-tutors.html","viejo":"Setup $997, then $297 to $497/month per location.","nuevo":"Setup from €390, then €149 to €349/month; 2 or 3 locations are €590 plus €199/month."},
+ {"archivo":"blog/ai-agent-for-tutoring-centers.html","viejo":"<td>$997</td><td>$297-$497/location</td>","nuevo":"<td>€390 to €1,490</td><td>€149-€349/location</td>"},
+ {"archivo":"blog/ai-agent-for-tutoring-centers.html","viejo":"Setup $997, then $297 to $497/month per location.","nuevo":"Setup from €390, then €149 to €349/month; 2 or 3 locations are €590 plus €199/month."},
+ {"archivo":"blog/ai-agent-for-videographers.html","viejo":"about $497/month plus a $997 one-time setup","nuevo":"about €349/month plus a €1,490 one-time setup"},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"Setup is 2 weeks. Monthly cost sits between $297 and $597 depending on volume and the number of integrations.","nuevo":"Setup is 2 weeks. Monthly cost sits between €149 and €349 depending on the plan and the number of integrations."},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"<strong>Setup</strong>: $997 one-time","nuevo":"<strong>Setup</strong>: €390 one-time (€1,490 for the AI Office)"},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"<strong>Starter</strong> ($297/month)","nuevo":"<strong>WhatsApp agent</strong> (€149/month)"},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"<strong>Growth</strong> ($497/month): 2 to 3 locations up to 500 active members","nuevo":"<strong>AI Office</strong> (€349/month): up to 500 active members"},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"<li><strong>Scale</strong> ($797/month): 4+ locations, 500+ active members, multi-language, custom analytics, dedicated success manager</li>","nuevo":""},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"cover the Starter plan","nuevo":"cover the WhatsApp agent plan"},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"pays for Starter in month 1","nuevo":"pays for the WhatsApp agent in month 1"},
+ {"archivo":"blog/ai-agent-for-yoga-studios.html","viejo":"Setup $997, Starter $297/month.","nuevo":"Setup €390, €149/month."},
+ {"archivo":"blog/ai-crm-for-pest-control.html","viejo":"From $997 setup + $297/mo","nuevo":"From €390 setup + €149/mo"},
+ {"archivo":"blog/ai-crm-for-pest-control.html","viejo":"$997 one-time setup + $297/mo for the agent","nuevo":"€390 one-time setup + €149/mo for the agent"},
+ {"archivo":"blog/ai-crm-for-pest-control.html","viejo":"Setup $997, from $297/mo.","nuevo":"Setup €390, from €149/mo."}
+]

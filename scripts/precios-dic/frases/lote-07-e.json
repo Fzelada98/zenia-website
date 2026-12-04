@@ -1,0 +1,142 @@
+[
+ {
+  "archivo": "blog/ia-para-tiendas-deportivas.html",
+  "viejo": "El proceso completo es de 5 semanas y sigue este calendario:",
+  "nuevo": "El proceso va por pasos, con la demo en 48 horas y, con tu visto bueno, funcionando en pocos días, y sigue este recorrido:"
+ },
+ {
+  "archivo": "blog/ia-para-tiendas-deportivas.html",
+  "viejo": "Al terminar la semana 5 el sistema",
+  "nuevo": "Al terminar el último paso el sistema"
+ },
+ {
+  "archivo": "blog/ia-para-tiendas-deportivas.html",
+  "viejo": "aparece en la semana 6 (una semana después de la activación completa) en",
+  "nuevo": "aparece una semana después de la activación completa, en"
+ },
+ {
+  "archivo": "blog/green-tick-whatsapp-business-cuenta-oficial.html",
+  "viejo": "Los planes son Starter 997 € de setup más 297 €/mes, Growth 497 €/mes y Enterprise a medida.",
+  "nuevo": "Los planes son el Agente de WhatsApp, 390 € de puesta en marcha más 149 €/mes, y la Oficina de IA, 1.490 € más 349 €/mes."
+ },
+ {
+  "archivo": "blog/green-tick-whatsapp-business-cuenta-oficial.html",
+  "viejo": "desde 997 € de setup y 297 €/mes en el plan Starter, 497 €/mes en Growth y a medida en Enterprise.",
+  "nuevo": "desde 390 € de puesta en marcha y 149 €/mes con el Agente de WhatsApp, o 1.490 € y 349 €/mes con la Oficina de IA."
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "lleva alrededor de cinco semanas en el plan estándar de Zenia Partners",
+  "nuevo": "queda funcionando en pocos días, tras la demo en 48 horas y tu visto bueno, en el plan estándar de Zenia Partners"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "montamos ese sistema completo en cinco semanas desde 997 € de setup y 297 €/mes.",
+  "nuevo": "montamos ese sistema completo, con demo en 48 horas y en marcha en pocos días, desde 390 € de puesta en marcha y 149 €/mes."
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Nuestros planes empiezan en 997 € de setup y 297 €/mes (Starter), 497 €/mes (Growth) y Enterprise a medida;",
+  "nuevo": "Nuestros planes empiezan en 390 € de puesta en marcha y 149 €/mes (Agente de WhatsApp) y llegan a 1.490 € y 349 €/mes (Oficina de IA);"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Trabajamos con un calendario fijo de cinco semanas para que",
+  "nuevo": "Trabajamos con una secuencia fija de pasos para que"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Semana 1: diagnóstico operativo",
+  "nuevo": "Paso 1: diagnóstico operativo"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Semana 2: alta de la API",
+  "nuevo": "Paso 2: alta de la API"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Semana 3: flujos y pruebas internas",
+  "nuevo": "Paso 3: flujos y pruebas internas"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Semana 4: activación controlada",
+  "nuevo": "Paso 4: activación controlada"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Semana 5: optimización con datos reales",
+  "nuevo": "Paso 5: optimización con datos reales"
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "Setup en 997 €, plan Starter desde 297 €/mes, Growth desde 497 €/mes y Enterprise a medida (octubre de 2026). Sistema completo en cinco semanas.",
+  "nuevo": "Puesta en marcha de 390 € y Agente de WhatsApp desde 149 €/mes, u Oficina de IA con 1.490 € y 349 €/mes (diciembre de 2026). Demo en 48 horas y sistema funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/guia-whatsapp-business-restaurantes.html",
+  "viejo": "proceso de implementación en 5 semanas.",
+  "nuevo": "proceso de implementación paso a paso, con demo en 48 horas."
+ },
+ {
+  "archivo": "blog/handoff-agente-ia-a-humano-whatsapp.html",
+  "viejo": "<strong>Starter:</strong> 997 € de setup + 297 €/mes. Un agente de IA, un CRM, un idioma, hasta 2.000 conversaciones/mes. Handoff",
+  "nuevo": "<strong>Agente de WhatsApp:</strong> 390 € de puesta en marcha + 149 €/mes. Un agente de IA para una sede. Handoff"
+ },
+ {
+  "archivo": "blog/handoff-agente-ia-a-humano-whatsapp.html",
+  "viejo": "<strong>Growth:</strong> 497 €/mes (setup a medida según integraciones). Multiidioma, enrutamiento por skill, hasta 10.000 conversaciones/mes, integración con CRM existente (HubSpot, Pipedrive, Zoho, Odoo), dashboards personalizados. Apto para cadenas, academias, ecommerce de media tracción.",
+  "nuevo": "<strong>Oficina de IA:</strong> 1.490 € de puesta en marcha + 349 €/mes. Hasta cuatro agentes conectados al negocio (WhatsApp, agenda, seguimiento comercial y memoria de cada cliente). Apto para academias, ecommerce de media tracción."
+ },
+ {
+  "archivo": "blog/handoff-agente-ia-a-humano-whatsapp.html",
+  "viejo": "<strong>Enterprise:</strong> a medida. Multimarca, SSO, auditoría, SLAs contractuales, integraciones con telefonía y backoffice propio. Apto para grupos con varias líneas de negocio.",
+  "nuevo": "<strong>Con 2 o 3 sedes:</strong> Agente de WhatsApp por 590 € de puesta en marcha + 199 €/mes. Apto para negocios con varios locales."
+ },
+ {
+  "archivo": "blog/herramientas-automatizacion-pymes-2026.html",
+  "viejo": "<td>297 €</td><td>1-2 meses</td>",
+  "nuevo": "<td>149-349 €</td><td>1-2 meses</td>"
+ },
+ {
+  "archivo": "blog/herramientas-automatizacion-pymes-2026.html",
+  "viejo": "<td>297 €</td><td>2-3 meses</td>",
+  "nuevo": "<td>149-349 €</td><td>2-3 meses</td>"
+ },
+ {
+  "archivo": "blog/herramientas-automatizacion-pymes-2026.html",
+  "viejo": "una herramienta vertical de 297 euros mes",
+  "nuevo": "una herramienta vertical de 149 euros mes"
+ },
+ {
+  "archivo": "blog/integrar-activecampaign-con-whatsapp-business.html",
+  "viejo": "agente de IA y CRM, entre 3 y 5 semanas.",
+  "nuevo": "agente de IA y CRM, la demo en 48 horas y, con tu visto bueno, funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/integrar-activecampaign-con-whatsapp-business.html",
+  "viejo": "implementa en octubre de 2026 integraciones entre ActiveCampaign y WhatsApp Business API con tres planes: Starter (997 € de setup + 297 €/mes), Growth (497 €/mes) y Enterprise a medida.",
+  "nuevo": "implementa en diciembre de 2026 integraciones entre ActiveCampaign y WhatsApp Business API con dos planes: Agente de WhatsApp (390 € de puesta en marcha + 149 €/mes) y Oficina de IA (1.490 € + 349 €/mes)."
+ },
+ {
+  "archivo": "blog/integrar-activecampaign-con-whatsapp-business.html",
+  "viejo": "<td>3-5 semanas</td><td>Completo, con enrutado",
+  "nuevo": "<td>Demo en 48 horas; en marcha en pocos días</td><td>Completo, con enrutado"
+ },
+ {
+  "archivo": "blog/integrar-activecampaign-con-whatsapp-business.html",
+  "viejo": "En octubre de 2026, <strong>Zenia Partners</strong>",
+  "nuevo": "En diciembre de 2026, <strong>Zenia Partners</strong>"
+ },
+ {
+  "archivo": "blog/integrar-activecampaign-con-whatsapp-business.html",
+  "viejo": "cobra 997 € de setup y 297 €/mes en el plan Starter, 497 €/mes en Growth y a medida en Enterprise.",
+  "nuevo": "cobra 390 € de puesta en marcha y 149 €/mes por el Agente de WhatsApp, y 1.490 € y 349 €/mes por la Oficina de IA."
+ },
+ {
+  "archivo": "blog/integrar-activecampaign-con-whatsapp-business.html",
+  "viejo": "Setup de 3 a 5 semanas, planes desde 149 €/mes.",
+  "nuevo": "Demo en 48 horas y funcionando en pocos días, planes desde 149 €/mes."
+ }
+]

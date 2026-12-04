@@ -282,11 +282,11 @@
 
     <p>Cada mensaje de WhatsApp de un cliente existente se escribe como bloque dentro de la página del cliente en la base "Cuentas" de Notion. El equipo deja de perder contexto cuando rota un account manager o cuando soporte revisa el histórico. Esto cambia el juego para equipos pequeños: por fin hay una vista unificada del toque conversacional del cliente, no solo de las llamadas y emails.</p>
 
-    <h2>¿Cómo lo implementa Zenia Partners en 4-6 semanas?</h2>
+    <h2>¿Cómo lo implementa Zenia Partners paso a paso?</h2>
 
     <p>En <a href="/es/index.html">Zenia Partners</a>, agencia con sede en Madrid que trabaja con pymes en España y Latinoamérica, no vendemos un conector genérico ni licencias de SaaS. Montamos la integración completa Notion-WhatsApp Business con el agente de IA personalizado de cada equipo. Un desglose honesto de las fases:</p>
 
-    <h3>Semana 1: Auditoría técnica y de datos</h3>
+    <h3>Paso 1: Auditoría técnica y de datos</h3>
 
     <ul>
       <li>Revisión del workspace de Notion: bases de datos existentes, propiedades, permisos, hábitos del equipo.</li>
@@ -295,7 +295,7 @@
       <li>Decisión arquitectónica: Notion Workers nativos, n8n self-hosted o iPaaS, según perfil del cliente.</li>
     </ul>
 
-    <h3>Semana 2: Infraestructura y seguridad</h3>
+    <h3>Paso 2: Infraestructura y seguridad</h3>
 
     <ul>
       <li>Despliegue del Worker (o VPS con n8n si aplica) con backups diarios y variables de entorno cifradas.</li>
@@ -304,7 +304,7 @@
       <li>Secretos en gestor dedicado (1Password, Doppler o Vault), nunca en el código del Worker.</li>
     </ul>
 
-    <h3>Semana 3: Flujos core y agente de IA personalizado</h3>
+    <h3>Paso 3: Flujos core y agente de IA personalizado</h3>
 
     <ul>
       <li>Flujo entrante con dedupe por <code>message.id</code> y mapeo a página de contacto en Notion.</li>
@@ -313,7 +313,7 @@
       <li>Plantillas aprobadas en Meta Business Manager (bienvenida, cita, propuesta, renovación).</li>
     </ul>
 
-    <h3>Semana 4: Observabilidad y pruebas</h3>
+    <h3>Paso 4: Observabilidad y pruebas</h3>
 
     <ul>
       <li>Dashboard de métricas: latencia end-to-end, tasa de entrega, tasa de respuesta por plantilla, p95 de tiempo a primera respuesta.</li>
@@ -331,7 +331,7 @@
       <li>Backlog de mejoras priorizado para los siguientes dos sprints.</li>
     </ul>
 
-    <p><strong>En 4-6 semanas el sistema entra en producción con observabilidad completa.</strong> El tiempo exacto depende del volumen de plantillas que haya que aprobar en Meta y de si el cliente ya tiene WhatsApp Business API activo. Los planes de Zenia Partners son Starter (997 EUR de setup + 297 EUR al mes), Growth (497 EUR al mes) y Enterprise a medida; esta integración entra en Growth o Enterprise según el volumen.</p>
+    <p><strong>Con la demo en 48 horas y, con tu visto bueno, el sistema funciona en pocos días, con observabilidad completa.</strong> El tiempo exacto depende del volumen de plantillas que haya que aprobar en Meta y de si el cliente ya tiene WhatsApp Business API activo. Los planes de Zenia Partners son el Agente de WhatsApp (390 EUR de puesta en marcha + 149 EUR al mes) y la Oficina de IA (1.490 EUR de puesta en marcha + 349 EUR al mes); esta integración entra en la Oficina de IA.</p>
 
     <h2>Preguntas frecuentes</h2>
 
@@ -374,7 +374,7 @@
 
     <div class="blog-cta">
       <h3>¿Montamos tu integración Notion + WhatsApp?</h3>
-      <p>Zenia Partners implementa integraciones Notion-WhatsApp Business de nivel producción: Workers nativos o n8n, agente de IA personalizado y observabilidad end-to-end en 4-6 semanas. Agenda una llamada técnica de 30 minutos.</p>
+      <p>Zenia Partners implementa integraciones Notion-WhatsApp Business de nivel producción: Workers nativos o n8n, agente de IA personalizado y observabilidad end-to-end, con demo en 48 horas y en marcha en pocos días. Agenda una llamada técnica de 30 minutos.</p>
 <p data-zenia-oportunidad="1">La base operativa de todo esto es la misma: <a href="/es/automatizacion-whatsapp-negocios.html">automatizar WhatsApp con IA</a> para que cada conversación aterrice en tu workspace con contexto.</p>
 
       <a href="https://wa.me/34677612799?text=Hola%2C%20he%20le%C3%ADdo%20vuestro%20art%C3%ADculo%20%C2%ABIntegrar%20Notion%20con%20WhatsApp%20Business%C2%BB%20y%20quiero%20ver%20c%C3%B3mo%20aplicarlo%20en%20mi%20equipo" target="_blank" rel="noopener">Hablar por WhatsApp ahora</a> <a style="background:transparent;border:1px solid var(--border);color:var(--text-secondary);margin-left:10px" href="https://calendly.com/zeladauriartef/30min">Agendar llamada técnica</a>

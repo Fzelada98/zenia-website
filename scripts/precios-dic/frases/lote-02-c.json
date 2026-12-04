@@ -1,0 +1,227 @@
+[
+ {
+  "archivo": "blog/agente-ia-para-escuelas-de-vela.html",
+  "viejo": "5 semanas para tenerlo funcionando en tu escuela de vela",
+  "nuevo": "Demo en 48 horas y funcionando en pocos días en tu escuela de vela"
+ },
+ {
+  "archivo": "blog/agente-ia-para-estancos.html",
+  "viejo": "proceso de implementación en 5 semanas",
+  "nuevo": "demo en 48 horas y puesta en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-estudios-de-grabacion.html",
+  "viejo": "El plan Starter EUR297/mes ya cubre",
+  "nuevo": "El Agente de WhatsApp, a EUR149/mes, ya cubre"
+ },
+ {
+  "archivo": "blog/agente-ia-para-estudios-de-grabacion.html",
+  "viejo": "desde EUR297/mes",
+  "nuevo": "desde EUR149/mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-estudios-de-pilates.html",
+  "viejo": "la implementación toma 5 semanas",
+  "nuevo": "la demo llega en 48 horas y la implementación toma pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-estudios-de-podcast.html",
+  "viejo": "En 5 semanas el estudio opera",
+  "nuevo": "En pocos días el estudio opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-farmacias.html",
+  "viejo": "En cinco semanas el sistema opera",
+  "nuevo": "En pocos días el sistema opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-farmacias.html",
+  "viejo": "tu equipo en 5 semanas",
+  "nuevo": "tu equipo en pocos días, con demo en 48 horas"
+ },
+ {
+  "archivo": "blog/agente-ia-para-fisioterapia.html",
+  "viejo": "proceso de implementación en 5 semanas",
+  "nuevo": "demo en 48 horas y puesta en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-fisioterapia.html",
+  "viejo": "se puede hacer en 5 semanas y por menos",
+  "nuevo": "se puede hacer en pocos días y por menos"
+ },
+ {
+  "archivo": "blog/agente-ia-para-florerias.html",
+  "viejo": "En 5 semanas la florería opera",
+  "nuevo": "En pocos días la florería opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-floristerias.html",
+  "viejo": "En 5 semanas el sistema está vendiendo",
+  "nuevo": "En pocos días el sistema está vendiendo"
+ },
+ {
+  "archivo": "blog/agente-ia-para-fotografos.html",
+  "viejo": "por 497 euros al mes en vez de",
+  "nuevo": "por 349 euros al mes en vez de"
+ },
+ {
+  "archivo": "blog/agente-ia-para-fotografos.html",
+  "viejo": "Las cinco semanas se ejecutan en paralelo",
+  "nuevo": "El montaje se ejecuta en paralelo"
+ },
+ {
+  "archivo": "blog/agente-ia-para-fotografos.html",
+  "viejo": "entre 297 y 497 euros al mes según volumen de mensajes y complejidad de los flujos. Hay un setup único de 997 euros que cubre",
+  "nuevo": "entre 149 y 349 euros al mes según el plan. Hay una puesta en marcha única de 390 a 1.490 euros que cubre"
+ },
+ {
+  "archivo": "blog/agente-ia-para-franquicias.html",
+  "viejo": "el plan Growth de ZENIA arranca en 497€/mes",
+  "nuevo": "la Oficina de IA de ZENIA arranca en 349€/mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-franquicias.html",
+  "viejo": "tiene un setup de 997€ desde el central",
+  "nuevo": "tiene una puesta en marcha de 1.490€ desde el central"
+ },
+ {
+  "archivo": "blog/agente-ia-para-franquicias.html",
+  "viejo": "Coste del sistema central (Growth + expansiones)",
+  "nuevo": "Coste del sistema central (Oficina de IA + expansiones)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-galerias-de-arte.html",
+  "viejo": "proceso de implementación en 5 semanas",
+  "nuevo": "demo en 48 horas y puesta en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-galerias-de-arte.html",
+  "viejo": "se implementa en 5 semanas",
+  "nuevo": "se implementa en pocos días, con demo en 48 horas"
+ },
+ {
+  "archivo": "blog/agente-ia-para-gestorias.html",
+  "viejo": "El plan Starter de ZENIA está en 297 EUR/mes (agente IA + CRM + WhatsApp Business API + soporte). El plan Growth en 497 EUR/mes incluye más integraciones, multidespacho y agentes especializados por área (fiscal, laboral, mercantil). El setup inicial es 997 EUR.",
+  "nuevo": "El Agente de WhatsApp de ZENIA está en 149 EUR/mes (agente IA + CRM + WhatsApp Business API + soporte). La Oficina de IA, en 349 EUR/mes, incluye hasta cuatro agentes conectados al negocio (WhatsApp, agenda, seguimiento comercial y memoria de cada cliente). La puesta en marcha es de 390 EUR (1.490 EUR en la Oficina de IA)."
+ },
+ {
+  "archivo": "blog/agente-ia-para-gestorias.html",
+  "viejo": "Lleva un agente IA a tu gestoría en 5 semanas",
+  "nuevo": "Lleva un agente IA a tu gestoría en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-gimnasios-de-crossfit.html",
+  "viejo": "La implementación se cierra en 5 semanas y la operación es mensual. Si el box no ve retorno en 60 días se cancela sin permanencia. En el 96%",
+  "nuevo": "La demo está en 48 horas, con tu visto bueno funciona en pocos días y la operación es mensual, con un compromiso mínimo de tres meses. En el 96%"
+ },
+ {
+  "archivo": "blog/agente-ia-para-heladerias.html",
+  "viejo": "Coste del sistema (plan Starter 297 €/mes x 12)",
+  "nuevo": "Coste del sistema (Agente de WhatsApp 149 €/mes x 12)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-heladerias.html",
+  "viejo": "-3.564 €",
+  "nuevo": "-1.788 €"
+ },
+ {
+  "archivo": "blog/agente-ia-para-heladerias.html",
+  "viejo": "+34.026 €",
+  "nuevo": "+35.802 €"
+ },
+ {
+  "archivo": "blog/agente-ia-para-heladerias.html",
+  "viejo": "inferior a 3.600 euros. ROI superior a 4x",
+  "nuevo": "inferior a 1.800 euros. ROI superior a 10x"
+ },
+ {
+  "archivo": "blog/agente-ia-para-heladerias.html",
+  "viejo": "empieza en 297 €/mes con el plan Starter de ZENIA",
+  "nuevo": "empieza en 149 €/mes con el Agente de WhatsApp de ZENIA"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hostales.html",
+  "viejo": "&minus;297 a &minus;497",
+  "nuevo": "&minus;149 a &minus;349"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hostales.html",
+  "viejo": "+7.251 a +7.451 €",
+  "nuevo": "+7.399 a +7.599 €"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hostales.html",
+  "viejo": "de 300 a 500 euros",
+  "nuevo": "de 150 a 350 euros"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-boutique.html",
+  "viejo": "en fase Growth (497 euros al mes)",
+  "nuevo": "con la Oficina de IA (349 euros al mes)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-boutique.html",
+  "viejo": "En 5 semanas el sistema opera",
+  "nuevo": "En pocos días el sistema opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "Zenia Partners cobra 997 € de setup y desde 297 €/mes en el plan Starter (precios a octubre de 2026). Para alojamientos con varias casas, el plan Growth está en 497 €/mes. Grupos de alojamientos o cadenas rurales entran en Enterprise con presupuesto a medida.",
+  "nuevo": "Zenia Partners cobra 390 € de puesta en marcha y 149 €/mes por el Agente de WhatsApp (precios a diciembre de 2026). Para alojamientos con varias casas, la Oficina de IA está en 1.490 € de puesta en marcha y 349 €/mes. Con 2 o 3 sedes, el Agente de WhatsApp cuesta 590 € + 199 €/mes."
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "Zenia Partners lo implementa en unas cinco semanas por 997 € de setup y desde 297 €/mes (plan Starter), con un plan Growth de 497 €/mes para alojamientos",
+  "nuevo": "Zenia Partners prepara la demo en 48 horas y, con tu visto bueno, lo deja funcionando en pocos días por 390 € de puesta en marcha y 149 €/mes (Agente de WhatsApp), con una Oficina de IA de 1.490 € + 349 €/mes para alojamientos"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "Zenia (Starter)</strong></td><td>997 €</td><td>297 €/mes</td>",
+  "nuevo": "Zenia (Agente de WhatsApp)</strong></td><td>390 €</td><td>149 €/mes</td>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "Zenia (Growth)</strong></td><td>997 €</td><td>497 €/mes</td>",
+  "nuevo": "Zenia (Oficina de IA)</strong></td><td>1.490 €</td><td>349 €/mes</td>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "Todo lo anterior más cross-sell automatizado, flujos de recuperación post-estancia, multi-idioma con tono propio y SLA de respuesta",
+  "nuevo": "Hasta cuatro agentes conectados al negocio (WhatsApp, agenda, seguimiento comercial y memoria de cada cliente)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "Zenia Enterprise</strong></td><td>A medida</td><td>A medida</td><td>Varios alojamientos, integración con PMS legacy, dashboards personalizados, soporte prioritario</td><td>Grupos de turismo rural, redes de alojamientos y marcas con &gt;10 unidades",
+  "nuevo": "Agente de IA personalizado Zenia (2 o 3 sedes)</strong></td><td>590 €</td><td>199 €/mes</td><td>Varios alojamientos atendidos por el mismo agente de WhatsApp</td><td>Grupos de 2 o 3 alojamientos"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "El plan Starter de Zenia Partners empieza",
+  "nuevo": "El Agente de WhatsApp de Zenia Partners empieza"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "Proceso de 5 semanas",
+  "nuevo": "Demo en 48 horas y en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-hoteles-rurales.html",
+  "viejo": "implementa el agente de IA en unas 5 semanas",
+  "nuevo": "prepara la demo en 48 horas e implementa el agente de IA en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-inmobiliarias.html",
+  "viejo": "proceso de implementación en 5 semanas",
+  "nuevo": "demo en 48 horas y puesta en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-inmobiliarias.html",
+  "viejo": "El proceso es siempre el mismo y dura 5 semanas.",
+  "nuevo": "El proceso es siempre el mismo: demo en 48 horas y, con tu visto bueno, funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-para-joyerias.html",
+  "viejo": "El plan Starter es de 297 euros al mes, el Growth de 497 euros al mes y el Enterprise para joyerias con varias tiendas se cotiza segun volumen. El setup es de 997 euros pagaderos una sola vez.",
+  "nuevo": "El Agente de WhatsApp es de 149 euros al mes y la Oficina de IA de 349 euros al mes; con 2 o 3 tiendas, el Agente de WhatsApp cuesta 590 euros de puesta en marcha y 199 euros al mes. La puesta en marcha es de 390 euros (1.490 euros en la Oficina de IA), pagaderos una sola vez."
+ }
+]

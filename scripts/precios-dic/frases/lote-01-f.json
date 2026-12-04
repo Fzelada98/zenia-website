@@ -1,0 +1,172 @@
+[
+ {
+  "archivo": "blog/agente-ia-para-asadores.html",
+  "viejo": "durante las cinco semanas de puesta en marcha.",
+  "nuevo": "durante la puesta en marcha."
+ },
+ {
+  "archivo": "blog/agente-ia-para-asesores-financieros.html",
+  "viejo": "-5.964 &euro;/año (497 &euro;/mes)",
+  "nuevo": "-4.188 &euro;/año (349 &euro;/mes)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-asesores-financieros.html",
+  "viejo": "+57.536 &euro;",
+  "nuevo": "+59.312 &euro;"
+ },
+ {
+  "archivo": "blog/agente-ia-para-asesores-financieros.html",
+  "viejo": "frente a una inversión de unos 6.000 euros. <strong>El ROI es de 10x a 18x</strong>. Difícil",
+  "nuevo": "frente a una inversión de unos 4.200 euros. Difícil"
+ },
+ {
+  "archivo": "blog/agente-ia-para-asesorias-fiscales.html",
+  "viejo": "proceso de implementación en 5 semanas.",
+  "nuevo": "proceso de implementación paso a paso."
+ },
+ {
+  "archivo": "blog/agente-ia-para-asesorias-fiscales.html",
+  "viejo": "-497 &euro;/mes (plan Growth)",
+  "nuevo": "-349 &euro;/mes (Oficina de IA)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-asesorias-fiscales.html",
+  "viejo": "Amortización de setup (997 &euro; en 12 meses)</td><td>-</td><td>-83 &euro;/mes",
+  "nuevo": "Amortización de setup (1.490 &euro; en 12 meses)</td><td>-</td><td>-124 &euro;/mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-asesorias-fiscales.html",
+  "viejo": "+9.945 &euro;",
+  "nuevo": "+10.052 &euro;"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "Semana 1: Diagnóstico",
+  "nuevo": "Paso 1: Diagnóstico"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "Semana 2: Configuración",
+  "nuevo": "Paso 2: Configuración"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "Semana 3: Flujos",
+  "nuevo": "Paso 3: Flujos"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "Semana 4: Pilotaje",
+  "nuevo": "Paso 4: Pilotaje"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "Semana 5-6: Optimización",
+  "nuevo": "Paso 5: Optimización"
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "En menos de 6 semanas el sistema está en producción y generando métricas vs. línea base.",
+  "nuevo": "Con la demo en 48 horas y tu visto bueno, el sistema está en producción en pocos días y generando métricas vs. línea base."
+ },
+ {
+  "archivo": "blog/agente-ia-para-bares.html",
+  "viejo": "Sistema operativo en menos de 6 semanas.",
+  "nuevo": "Demo en 48 horas y sistema operativo en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-para-cafeterias-de-especialidad.html",
+  "viejo": "Coste inicial: 997 euros de setup, 297-497 euros al mes de operacion",
+  "nuevo": "Coste inicial: 390 euros de puesta en marcha, 149-349 euros al mes de operacion"
+ },
+ {
+  "archivo": "blog/agente-ia-para-cafeterias-de-especialidad.html",
+  "viejo": "Setup en 5 semanas, integracion",
+  "nuevo": "Demo en 48 horas y en marcha en pocos dias, integracion"
+ },
+ {
+  "archivo": "blog/agente-ia-para-cafeterias.html",
+  "viejo": "arranca en 297 €/mes (plan Starter de Zenia). Setup inicial 997 € único.",
+  "nuevo": "arranca en 149 €/mes (Agente de WhatsApp de Zenia). Puesta en marcha inicial de 390 € único."
+ },
+ {
+  "archivo": "blog/agente-ia-para-cafeterias.html",
+  "viejo": "con un coste de 297 €. El ROI sigue siendo de <strong>7,5x</strong>",
+  "nuevo": "con un coste de 149 €. El ROI sigue siendo de <strong>15x</strong>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-call-center.html",
+  "viejo": "Semana 1: Discovery",
+  "nuevo": "Paso 1: Discovery"
+ },
+ {
+  "archivo": "blog/agente-ia-para-call-center.html",
+  "viejo": "Semana 2: Diseno",
+  "nuevo": "Paso 2: Diseno"
+ },
+ {
+  "archivo": "blog/agente-ia-para-call-center.html",
+  "viejo": "Semana 3: Integracion",
+  "nuevo": "Paso 3: Integracion"
+ },
+ {
+  "archivo": "blog/agente-ia-para-call-center.html",
+  "viejo": "Semana 4: Construccion",
+  "nuevo": "Paso 4: Construccion"
+ },
+ {
+  "archivo": "blog/agente-ia-para-call-center.html",
+  "viejo": "Semana 5: QA",
+  "nuevo": "Paso 5: QA"
+ },
+ {
+  "archivo": "blog/agente-ia-para-call-center.html",
+  "viejo": "Semana 6: Despliegue",
+  "nuevo": "Paso 6: Despliegue"
+ },
+ {
+  "archivo": "blog/agente-ia-para-campamentos-de-verano.html",
+  "viejo": "El plan Starter de ZENIA (297 euros al mes)",
+  "nuevo": "El Agente de WhatsApp de ZENIA (149 euros al mes)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-campamentos-de-verano.html",
+  "viejo": "(setup 997 &euro; + Growth 497 &euro; al mes)</td><td>-6.961 &euro; al ano",
+  "nuevo": "(setup 1.490 &euro; + Oficina de IA 349 &euro; al mes)</td><td>-5.678 &euro; al ano"
+ },
+ {
+  "archivo": "blog/agente-ia-para-campamentos-de-verano.html",
+  "viejo": "+74.455 &euro;",
+  "nuevo": "+75.738 &euro;"
+ },
+ {
+  "archivo": "blog/agente-ia-para-campamentos-de-verano.html",
+  "viejo": "Setup en 5 semanas, operativo antes",
+  "nuevo": "Demo en 48 horas y en marcha en pocos dias, operativo antes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-casas-rurales.html",
+  "viejo": "el plan Starter de 297 euros al mes cubre todo lo descrito. Para complejos de 5+ casas, plan Growth de 497 euros al mes . Setup unico de 997 euros.",
+  "nuevo": "el Agente de WhatsApp de 149 euros al mes cubre todo lo descrito. Para complejos de 5+ casas, la Oficina de IA de 349 euros al mes. Puesta en marcha unica de 390 euros (1.490 la Oficina de IA)."
+ },
+ {
+  "archivo": "blog/agente-ia-para-casas-rurales.html",
+  "viejo": "el plan Starter de <strong>297 euros al mes</strong> cubre todo lo descrito. Para complejos de 5+ casas, plan Growth de <strong>497 euros al mes</strong>. Setup unico de 997 euros.",
+  "nuevo": "el Agente de WhatsApp de <strong>149 euros al mes</strong> cubre todo lo descrito. Para complejos de 5+ casas, la Oficina de IA de <strong>349 euros al mes</strong>. Puesta en marcha unica de 390 euros (1.490 la Oficina de IA)."
+ },
+ {
+  "archivo": "blog/agente-ia-para-centros-de-estetica.html",
+  "viejo": "ROI calculado e implementación en 5 semanas.",
+  "nuevo": "ROI calculado e implementación paso a paso."
+ },
+ {
+  "archivo": "blog/agente-ia-para-centros-de-estetica.html",
+  "viejo": "Operativo en cinco semanas.",
+  "nuevo": "Demo en 48 horas y, con tu visto bueno, funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-para-cervecerias.html",
+  "viejo": "inversión mensual de 297-497 euros. <strong>El ROI está entre 17x y 35x</strong> y el payback de la implementación (setup 997 euros) se cierra entre la tercera y la sexta semana.",
+  "nuevo": "inversión mensual de 149-349 euros. <strong>El ROI está entre 24x y 56x</strong> y el payback de la implementación (puesta en marcha 390 euros) se cierra en el primer mes."
+ }
+]

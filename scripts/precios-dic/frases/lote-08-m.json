@@ -1,0 +1,72 @@
+[
+ {
+  "archivo": "blog/integrar-make-con-whatsapp-business.html",
+  "viejo": "<td>1-2 semanas</td><td>4-6 semanas</td>",
+  "nuevo": "<td>1-2 semanas</td><td>Demo en 48 horas, en marcha en pocos días</td>"
+ },
+ {
+  "archivo": "blog/integrar-notion-con-whatsapp-business.html",
+  "viejo": "Zenia Partners en 4-6 semanas?",
+  "nuevo": "Zenia Partners paso a paso?"
+ },
+ {
+  "archivo": "blog/integrar-notion-con-whatsapp-business.html",
+  "viejo": "Semana 1: Auditoría técnica",
+  "nuevo": "Paso 1: Auditoría técnica"
+ },
+ {
+  "archivo": "blog/integrar-notion-con-whatsapp-business.html",
+  "viejo": "Semana 2: Infraestructura y seguridad",
+  "nuevo": "Paso 2: Infraestructura y seguridad"
+ },
+ {
+  "archivo": "blog/integrar-notion-con-whatsapp-business.html",
+  "viejo": "Semana 3: Flujos core",
+  "nuevo": "Paso 3: Flujos core"
+ },
+ {
+  "archivo": "blog/integrar-notion-con-whatsapp-business.html",
+  "viejo": "Semana 4: Observabilidad y pruebas",
+  "nuevo": "Paso 4: Observabilidad y pruebas"
+ },
+ {
+  "archivo": "blog/integrar-notion-con-whatsapp-business.html",
+  "viejo": "observabilidad end-to-end en 4-6 semanas.",
+  "nuevo": "observabilidad end-to-end, con demo en 48 horas y en marcha en pocos días."
+ },
+ {
+  "archivo": "blog/integrar-pipedrive-con-whatsapp-business.html",
+  "viejo": "lo implementa ZENIA en 4-6 semanas</h2>",
+  "nuevo": "lo implementa ZENIA paso a paso</h2>"
+ },
+ {
+  "archivo": "blog/integrar-pipedrive-con-whatsapp-business.html",
+  "viejo": "Semana 1: Auditoría técnica",
+  "nuevo": "Paso 1: Auditoría técnica"
+ },
+ {
+  "archivo": "blog/integrar-pipedrive-con-whatsapp-business.html",
+  "viejo": "Semana 2: Infraestructura y seguridad",
+  "nuevo": "Paso 2: Infraestructura y seguridad"
+ },
+ {
+  "archivo": "blog/integrar-pipedrive-con-whatsapp-business.html",
+  "viejo": "Semana 3: Flujos core",
+  "nuevo": "Paso 3: Flujos core"
+ },
+ {
+  "archivo": "blog/integrar-pipedrive-con-whatsapp-business.html",
+  "viejo": "Semana 4: Observabilidad y pruebas",
+  "nuevo": "Paso 4: Observabilidad y pruebas"
+ },
+ {
+  "archivo": "blog/integrar-pipedrive-con-whatsapp-business.html",
+  "viejo": "En 4-6 semanas el sistema entra en producción con observabilidad completa.",
+  "nuevo": "Con la demo en 48 horas y, con tu visto bueno, el sistema funciona en pocos días, con observabilidad completa."
+ },
+ {
+  "archivo": "blog/integrar-pipedrive-con-whatsapp-business.html",
+  "viejo": "observabilidad end-to-end en 4-6 semanas.",
+  "nuevo": "observabilidad end-to-end, con demo en 48 horas y en marcha en pocos días."
+ }
+]

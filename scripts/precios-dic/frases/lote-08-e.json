@@ -1,0 +1,6 @@
+[
+ {"archivo":"blog/integrar-zendesk-con-whatsapp-business.html","viejo":"<li></li>","nuevo":""},
+ {"archivo":"blog/latencia-whatsapp-business-api.html","viejo":"Planes: Starter 997 € de setup más 297 €/mes, Growth 497 €/mes, Enterprise a medida (precios de noviembre de 2026).","nuevo":"Planes: Agente de WhatsApp 390 € de puesta en marcha más 149 €/mes, Oficina de IA 1.490 € de puesta en marcha más 349 €/mes (precios de diciembre de 2026)."},
+ {"archivo":"blog/lead-scoring-automatico-con-ia.html","viejo":"<td>997 &euro;</td><td>297-497 &euro;/mes (plan Starter o Growth)</td>","nuevo":"<td>390-1.490 &euro;</td><td>149-349 &euro;/mes (Agente de WhatsApp u Oficina de IA)</td>"},
+ {"archivo":"blog/lead-scoring-automatico-con-ia.html","viejo":"Plan Starter 997 € de setup + 297 €/mes, Growth 497 €/mes, Enterprise a medida.","nuevo":"Agente de WhatsApp 390 € de puesta en marcha + 149 €/mes, Oficina de IA 1.490 € de puesta en marcha + 349 €/mes."}
+]

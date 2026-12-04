@@ -1,0 +1,237 @@
+[
+ {
+  "archivo": "blog/agente-ia-para-karaokes.html",
+  "viejo": "Coste del sistema (Growth 497 €/mes)",
+  "nuevo": "Coste del sistema (Oficina de IA 349 €/mes)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-karaokes.html",
+  "viejo": "frente a una inversion de 497 euros. <strong>El ROI es de 9x a 19x",
+  "nuevo": "frente a una inversion de 349 euros. <strong>El ROI es de 13x a 24x"
+ },
+ {
+  "archivo": "blog/agente-ia-para-karaokes.html",
+  "viejo": "El sistema esta operando en 5 semanas.",
+  "nuevo": "La demo esta lista en 48 horas y el sistema operando en pocos dias."
+ },
+ {
+  "archivo": "blog/agente-ia-para-karaokes.html",
+  "viejo": "En 5 semanas el karaoke opera",
+  "nuevo": "En pocos dias el karaoke opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-karting.html",
+  "viejo": "desde 997 euros y cuota mensual entre 297 y 497 euros",
+  "nuevo": "desde 390 euros y cuota mensual entre 149 y 349 euros"
+ },
+ {
+  "archivo": "blog/agente-ia-para-karting.html",
+  "viejo": "En 5 semanas el circuito opera",
+  "nuevo": "En pocos días el circuito opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-logopedas.html",
+  "viejo": "ronda los 997 € de implementación con planes mensuales desde 297 €/mes",
+  "nuevo": "ronda los 390 € de implementación con planes mensuales desde 149 €/mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-logopedas.html",
+  "viejo": "(Zenia Partners)</td><td>997 €</td>",
+  "nuevo": "(Zenia Partners)</td><td>390 € a 1.490 €</td>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-logopedas.html",
+  "viejo": "el proyecto tipo son 3-4 semanas de implementación, con planes mensuales desde 297 €/mes (Starter), 497 €/mes (Growth) o Enterprise a medida.",
+  "nuevo": "el proyecto tipo arranca con la demo en 48 horas y, con tu visto bueno, funciona en pocos días, con planes mensuales desde 149 €/mes (Agente de WhatsApp) o 349 €/mes (Oficina de IA)."
+ },
+ {
+  "archivo": "blog/agente-ia-para-ludotecas.html",
+  "viejo": "Coste del agente ZENIA (Starter/Growth)",
+  "nuevo": "Coste del agente ZENIA (Agente de WhatsApp / Oficina de IA)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-ludotecas.html",
+  "viejo": "una inversión de 297 a 497 euros.",
+  "nuevo": "una inversión de 149 a 349 euros."
+ },
+ {
+  "archivo": "blog/agente-ia-para-ludotecas.html",
+  "viejo": "setup (997 euros)",
+  "nuevo": "setup (390 euros)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-ludotecas.html",
+  "viejo": "La implementación estándar dura cinco semanas y sigue este orden:",
+  "nuevo": "La implementación estándar arranca con una demo en 48 horas, queda en marcha en pocos días y sigue este orden:"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "dura cinco semanas y tiene entregables semanales",
+  "nuevo": "arranca con una demo en 48 horas, queda en marcha en pocos días y tiene entregables en cada paso"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "Semana 1: Diagnóstico de comunicación y flujos",
+  "nuevo": "Paso 1: Diagnóstico de comunicación y flujos"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "Semana 2: Configuración del agente y conexiones",
+  "nuevo": "Paso 2: Configuración del agente y conexiones"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "Semana 3: Flujos conversacionales y protocolos",
+  "nuevo": "Paso 3: Flujos conversacionales y protocolos"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "Semana 4: Pruebas controladas y formación del equipo",
+  "nuevo": "Paso 4: Pruebas controladas y formación del equipo"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "Semana 5: Optimización con datos reales",
+  "nuevo": "Paso 5: Optimización con datos reales"
+ },
+ {
+  "archivo": "blog/agente-ia-para-medicos.html",
+  "viejo": "entran en producción en 5 semanas",
+  "nuevo": "con demo en 48 horas, entran en producción en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-museos.html",
+  "viejo": "frente a una inversion de 497 euros. <strong>El ROI se mueve entre 15x y 32x",
+  "nuevo": "frente a una inversion de 349 euros. <strong>El ROI se mueve entre 21x y 43x"
+ },
+ {
+  "archivo": "blog/agente-ia-para-museos.html",
+  "viejo": "En 5 semanas el museo",
+  "nuevo": "En pocos días el museo"
+ },
+ {
+  "archivo": "blog/agente-ia-para-notarias.html",
+  "viejo": "Cinco semanas, sin interrumpir la operativa.",
+  "nuevo": "Demo en 48 horas y en marcha en pocos días, sin interrumpir la operativa."
+ },
+ {
+  "archivo": "blog/agente-ia-para-nutricionistas.html",
+  "viejo": "Coste del sistema (plan Starter)",
+  "nuevo": "Coste del sistema (Agente de WhatsApp)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-nutricionistas.html",
+  "viejo": "frente a 297 euros de inversión. <strong>ROI de 11x a 23x</strong>",
+  "nuevo": "frente a 149 euros de inversión. <strong>ROI superior a 22x</strong>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-nutricionistas.html",
+  "viejo": "coste del plan Growth de 497 euros/mes",
+  "nuevo": "coste de la Oficina de IA de 349 euros/mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-opticas.html",
+  "viejo": "una inversión inicial de 997 euros de setup y entre 297 y 497 euros mensuales. <strong>El ROI conservador es de 20x",
+  "nuevo": "una inversión inicial de 390 a 1.490 euros de puesta en marcha y entre 149 y 349 euros mensuales. <strong>El ROI conservador es de 28x"
+ },
+ {
+  "archivo": "blog/agente-ia-para-ortopedias.html",
+  "viejo": "En 5 semanas la ortopedia",
+  "nuevo": "En pocos días la ortopedia"
+ },
+ {
+  "archivo": "blog/agente-ia-para-ortopedias.html",
+  "viejo": "la implementación son cinco semanas",
+  "nuevo": "la implementación son pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-osteopatas.html",
+  "viejo": "lo monta en 4-5 semanas desde 997 € de setup y 297 €/mes.",
+  "nuevo": "lo monta en pocos días, con demo en 48 horas, desde 390 € de puesta en marcha y 149 €/mes."
+ },
+ {
+  "archivo": "blog/agente-ia-para-osteopatas.html",
+  "viejo": "997-9.000 €",
+  "nuevo": "390-9.000 €"
+ },
+ {
+  "archivo": "blog/agente-ia-para-osteopatas.html",
+  "viejo": "(plan Growth Zenia Partners)",
+  "nuevo": "(Oficina de IA Zenia Partners)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-osteopatas.html",
+  "viejo": "tu clínica en 4-5 semanas, con DPA sanitario firmado y tono clínico definido contigo. Plan Starter 997 € de setup + 297 €/mes, Growth 497 €/mes, Enterprise a medida.",
+  "nuevo": "tu clínica con demo en 48 horas y en marcha en pocos días, con DPA sanitario firmado y tono clínico definido contigo. Agente de WhatsApp 390 € de puesta en marcha + 149 €/mes, Oficina de IA 1.490 € + 349 €/mes."
+ },
+ {
+  "archivo": "blog/agente-ia-para-pastelerias.html",
+  "viejo": "El plan Starter está dimensionado",
+  "nuevo": "El Agente de WhatsApp está dimensionado"
+ },
+ {
+  "archivo": "blog/agente-ia-para-pastelerias.html",
+  "viejo": "Coste del sistema ZENIA Starter",
+  "nuevo": "Coste del sistema ZENIA (Agente de WhatsApp)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-pastelerias.html",
+  "viejo": "frente a una inversión de 297 euros. <strong>El ROI mínimo es de 12x",
+  "nuevo": "frente a una inversión de 149 euros. <strong>El ROI mínimo es de 23x"
+ },
+ {
+  "archivo": "blog/agente-ia-para-pastelerias.html",
+  "viejo": "A las 5 semanas tu pastelería opera",
+  "nuevo": "En pocos días tu pastelería opera"
+ },
+ {
+  "archivo": "blog/agente-ia-para-pastelerias.html",
+  "viejo": "Operativo en 5 semanas.",
+  "nuevo": "Demo en 48 horas y en marcha en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-para-perfumerias.html",
+  "viejo": "entre <strong>297 y 497 euros al mes</strong>",
+  "nuevo": "entre <strong>149 y 349 euros al mes</strong>"
+ },
+ {
+  "archivo": "blog/agente-ia-para-perfumerias.html",
+  "viejo": "un pago único de 997 euros",
+  "nuevo": "un pago único de 390 a 1.490 euros"
+ },
+ {
+  "archivo": "blog/agente-ia-para-perfumerias.html",
+  "viejo": "arrancamos con un plan de 5 semanas",
+  "nuevo": "arrancamos con una demo en 48 horas y, con tu visto bueno, en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-pizzerias.html",
+  "viejo": "Coste de ZENIA Starter o Growth",
+  "nuevo": "Coste de ZENIA (Agente de WhatsApp u Oficina de IA)"
+ },
+ {
+  "archivo": "blog/agente-ia-para-pizzerias.html",
+  "viejo": "una inversión de 300 a 500 euros. <strong>El payback del setup completo (997 euros) ocurre en la quinta semana",
+  "nuevo": "una inversión de 150 a 350 euros. <strong>El payback del setup completo (390 a 1.490 euros) ocurre en el primer mes"
+ },
+ {
+  "archivo": "blog/agente-ia-para-pizzerias.html",
+  "viejo": "El proceso completo dura cinco semanas.",
+  "nuevo": "El proceso completo: demo en 48 horas y, con tu visto bueno, funcionando en pocos días."
+ },
+ {
+  "archivo": "blog/agente-ia-para-pizzerias.html",
+  "viejo": "Al cabo de las 5 semanas el agente está operativo",
+  "nuevo": "En pocos días el agente está operativo"
+ },
+ {
+  "archivo": "blog/agente-ia-para-podologos.html",
+  "viejo": "ponemos el sistema en marcha en 4-5 semanas",
+  "nuevo": "hacemos la demo en 48 horas y ponemos el sistema en marcha en pocos días"
+ },
+ {
+  "archivo": "blog/agente-ia-para-psicologos.html",
+  "viejo": "arranca en 297 euros al mes con la configuración inicial (setup 997 euros)",
+  "nuevo": "arranca en 149 euros al mes con la configuración inicial (setup 390 euros)"
+ }
+]

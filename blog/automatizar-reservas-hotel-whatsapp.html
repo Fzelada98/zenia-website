@@ -290,17 +290,17 @@
       <tr><td>Horas de recepción liberadas</td><td>+1.344 &euro;</td></tr>
       <tr><td>Reducción de errores de overbooking</td><td>+650 &euro;</td></tr>
       <tr><td><strong>Total impacto bruto estimado</strong></td><td><strong>+41.378 &euro;/mes</strong></td></tr>
-      <tr><td>Coste del sistema (CRM + agente IA + WABA + conversaciones Meta)</td><td>-497 a -697 &euro;/mes</td></tr>
+      <tr><td>Coste del sistema (CRM + agente IA + WABA + conversaciones Meta)</td><td>-349 a -549 &euro;/mes</td></tr>
       <tr><td><strong>ROI neto mensual</strong></td><td><strong>+40.681 a +40.881 &euro;</strong></td></tr>
     </table></div></div>
 
     <p>Siendo conservador y recortando las partidas incrementales a un tercio (asumiendo que no todo el huésped nocturno habría reservado en tu hotel igualmente), el retorno queda en 14.000-16.000 euros/mes frente a una inversión de 500-700 euros. <strong>El ROI mínimo es de 20x</strong>, y la mayoría de la economía viene del canal directo, no del ahorro operativo.</p>
 
-    <h2>Cómo lo implementa ZENIA en 5 semanas</h2>
+    <h2>Cómo lo implementa ZENIA: demo en 48 horas y en marcha en pocos días</h2>
 
-    <p>En <a href="/es/index.html">ZENIA</a> no vendemos licencias de un asistente genérico. Implementamos la pila completa (WhatsApp Business API + agente de IA personalizado + conector PMS + pasarela de pago + CRM) adaptada al stack real del hotel. El plazo estándar es cinco semanas para hoteles de 15-80 habitaciones.</p>
+    <p>En <a href="/es/index.html">ZENIA</a> no vendemos licencias de un asistente genérico. Implementamos la pila completa (WhatsApp Business API + agente de IA personalizado + conector PMS + pasarela de pago + CRM) adaptada al stack real del hotel. Para hoteles de 15-80 habitaciones, la demo está en 48 horas y, con tu visto bueno, funcionando en pocos días.</p>
 
-    <h3>Semana 1: Diagnóstico operativo y auditoría de canales</h3>
+    <h3>Paso 1: Diagnóstico operativo y auditoría de canales</h3>
 
     <ul>
       <li>Volumen y origen de consultas: WhatsApp, email, teléfono, formulario web, OTA</li>
@@ -310,16 +310,16 @@
       <li>Base histórica de huéspedes (para campañas de reactivación)</li>
     </ul>
 
-    <h3>Semana 2: Provisioning WhatsApp Business API + plantillas Meta</h3>
+    <h3>Paso 2: Provisioning WhatsApp Business API + plantillas Meta</h3>
 
     <ul>
       <li>Alta del número en Cloud API de Meta (migración si usabas la app verde)</li>
       <li>Verificación de perfil business, logo, descripción, catálogo de servicios</li>
       <li>Diseño y envío a aprobación de HSM: confirmación de reserva, recordatorio 72 h, pre-arrival upsell, post-stay encuesta</li>
-      <li>Meta tarda 24-48 h en aprobar plantillas; provisionar en semana 2 evita bloqueo en semana 5</li>
+      <li>Meta tarda 24-48 h en aprobar plantillas; provisionar en el paso 2 evita bloqueo en el paso 5</li>
     </ul>
 
-    <h3>Semana 3: Integración PMS + conector del motor de reservas</h3>
+    <h3>Paso 3: Integración PMS + conector del motor de reservas</h3>
 
     <ul>
       <li>Conexión con Cloudbeds, Mews, Apaleo, Opera Cloud o channel manager (SiteMinder, SynXis, D-Edge)</li>
@@ -328,7 +328,7 @@
       <li>Importación de histórico de huéspedes al CRM, segmentación por idioma y país de origen</li>
     </ul>
 
-    <h3>Semana 4: Entrenamiento del agente y pruebas E2E</h3>
+    <h3>Paso 4: Entrenamiento del agente y pruebas E2E</h3>
 
     <ul>
       <li>Pre-clasificación de intents (disponibilidad, cancelación, mascotas, parking, grupos, early check-in)</li>
@@ -337,16 +337,16 @@
       <li>Formación del equipo de recepción en la bandeja compartida y en el escalado desde el agente</li>
     </ul>
 
-    <h3>Semana 5: Go-live gradual y calibración con datos reales</h3>
+    <h3>Paso 5: Go-live gradual y calibración con datos reales</h3>
 
     <ul>
       <li>Activación en el canal real durante 72 h con monitoreo continuo</li>
       <li>Primera revisión de métricas: tiempo de respuesta, tasa de resolución autónoma, inquiry-to-booking</li>
       <li>Activación de flujos secundarios: recordatorio 72 h con upsell, post-stay con petición de reseña, reactivación a 90 días</li>
-      <li>Reporte comparativo semana 1 vs. semana 5 y plan de iteración mensual</li>
+      <li>Reporte comparativo del paso 1 vs. el paso 5 y plan de iteración mensual</li>
     </ul>
 
-    <p><strong>Al final de la quinta semana el sistema está operando en producción con métricas medibles.</strong> A partir del segundo mes los flujos se afinan sobre datos reales del hotel, no sobre supuestos de la implantación.</p>
+    <p><strong>Al final del paso 5 el sistema está operando en producción con métricas medibles.</strong> A partir del segundo mes los flujos se afinan sobre datos reales del hotel, no sobre supuestos de la implantación.</p>
 
     <h2>Qué perfiles de hotel sacan más retorno</h2>
 
@@ -399,7 +399,7 @@
 
     <div class="blog-cta">
       <h3>¿Listo para automatizar las reservas de tu hotel?</h3>
-      <p>En ZENIA implementamos agentes de IA personalizados para hoteles que gestionan reservas por WhatsApp 24/7, integrados con tu PMS y motor de reservas. Sistema operativo en cinco semanas. Reserva una llamada de 30 minutos y te enseñamos cómo encaja en el stack real de tu hotel.</p>
+      <p>En ZENIA implementamos agentes de IA personalizados para hoteles que gestionan reservas por WhatsApp 24/7, integrados con tu PMS y motor de reservas. Demo en 48 horas y sistema en marcha en pocos días. Reserva una llamada de 30 minutos y te enseñamos cómo encaja en el stack real de tu hotel.</p>
 <p data-zenia-oportunidad="1">Todo esto parte del mismo pilar: <a href="/es/automatizacion-whatsapp-negocios.html">automatizar WhatsApp con IA</a> para que ninguna consulta de huésped se quede sin respuesta durante la noche.</p>
 
       <a href="https://wa.me/34677612799?text=Hola%2C%20he%20le%C3%ADdo%20vuestro%20art%C3%ADculo%20%C2%ABAutomatizar%20Reservas%20de%20Hotel%20por%20WhatsApp%C2%BB%20y%20quiero%20ver%20c%C3%B3mo%20aplicarlo%20en%20mi%20hotel" target="_blank" rel="noopener">Hablar por WhatsApp ahora</a> <a style="background:transparent;border:1px solid var(--border);color:var(--text-secondary);margin-left:10px" href="https://calendly.com/zeladauriartef/30min">Agendar llamada gratuita</a>

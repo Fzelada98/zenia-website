@@ -74,7 +74,7 @@ GRUPOS = [
     <h2>¿Cuánto cuesta y para quién no tiene sentido?</h2>
     <p>El coste de un programa de fidelización por WhatsApp tiene tres capas, y conviene sumarlas antes de contratar nada:</p>
     <ul>
-      <li><strong>Software (CRM y plataforma de WhatsApp).</strong> En Zenia Partners, plan Starter (997 € de alta + 297 €/mes) o Growth (497 €/mes), con el agente de IA personalizado incluido. Herramientas como Wati, Clientify o 360dialog van de 50 a 400 €/mes según volumen y número de usuarios (octubre de 2026).</li>
+      <li><strong>Software (CRM y plataforma de WhatsApp).</strong> En Zenia Partners, el agente de WhatsApp cuesta 390 € de puesta en marcha y 149 € al mes para una sede, y la Oficina de IA, con hasta cuatro agentes, 1.490 € y 349 € al mes (diciembre de 2026, sin IVA, con el primer mes de cuota gratis). Herramientas como Wati, Clientify o 360dialog van de 50 a 400 €/mes según volumen y número de usuarios (octubre de 2026).</li>
       <li><strong>Mensajes de Meta.</strong> La API cobra aparte las plantillas según su categoría (utilidad para recordatorios y confirmaciones, marketing para promociones), con precios públicos por país. Un negocio con unos 2.000 clientes y los flujos de esta guía activos suele gastar entre 60 y 180 €/mes.</li>
       <li><strong>Implantación.</strong> Lo que más tiempo come es limpiar la base de clientes y conectar el TPV o la tienda online para que cada compra sume sola en el CRM. Si cada venta hay que anotarla a mano, el programa muere en pocas semanas.</li>
     </ul>
@@ -190,7 +190,7 @@ GRUPOS = [
       <li><strong>Agenda</strong>: el agente nunca es el único que reserva. Los profesionales mantienen su calendario y el agente escribe sobre él sin pisar huecos.</li>
       <li><strong>Fechas y precios, siempre desde la base de datos</strong>: el agente redacta, pero no inventa un precio ni una hora.</li>
     </ul>
-    <p>Precios de Zenia Partners (octubre de 2026): alta única de 997 € (diagnóstico, conexión con WhatsApp Business API, integración con agenda y CRM y entrenamiento con tu catálogo y tu tono), plan Starter a 297 €/mes (agente en WhatsApp y web, agenda, recordatorios y CRM básico) y plan Growth a 497 €/mes (añade Instagram, campañas de reactivación, atribución por canal y conexión con el software de la clínica). Para varios centros o varios idiomas, plan Enterprise a medida.</p>
+    <p>Precios de Zenia Partners (diciembre de 2026, sin IVA): el agente de WhatsApp cuesta 390 € de puesta en marcha y 149 € al mes para una sede (590 € y 199 € al mes con dos o tres sedes). La Oficina de IA, con hasta cuatro agentes conectados a la clínica (WhatsApp, agenda, seguimiento comercial y memoria de cada paciente), 1.490 € y 349 € al mes. El primer mes de cuota es gratis y el compromiso mínimo es de tres meses.</p>
 ''',
     },
     {

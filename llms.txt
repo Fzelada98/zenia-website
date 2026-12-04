@@ -2,7 +2,7 @@
 
 > Agencia de inteligencia artificial con sede en Madrid que construye CRM a medida y
 > agentes de IA que atienden, agendan y venden por WhatsApp para pymes de España y
-> Latinoamérica. Implantación en unas cinco semanas; planes desde 297 € al mes.
+> Latinoamérica. Demo gratis con la web del negocio en 48 horas; planes desde 149 € al mes.
 
 Zenia Partners (marca: ZENIA) no vende un software genérico ni plantillas: diseña un CRM
 alrededor de cómo vende y atiende cada negocio y le conecta un agente de IA propio sobre
@@ -16,9 +16,12 @@ Versión completa con precios, casos y preguntas frecuentes: https://zeniapartne
 ## Datos clave
 - Servicios: CRM a medida · agente de IA por WhatsApp · automatización de citas, reservas,
   recordatorios y campañas · desarrollo de plataformas SaaS a medida con IA.
-- Precios (publicados): Starter 297 €/mes · Growth 497 €/mes · Enterprise desde 897 €/mes ·
-  setup único de 997 € · permanencia mínima de 3 meses.
-- Plazo: unas 5 semanas (diagnóstico y conexión, entrenamiento del agente, lanzamiento).
+- Precios (publicados, diciembre de 2026, sin IVA): Agente de WhatsApp, 390 € de puesta en marcha
+  + 149 €/mes para una sede (590 € + 199 €/mes con 2 o 3 sedes) · Oficina de IA, con hasta
+  cuatro agentes conectados al negocio (WhatsApp, agenda, seguimiento comercial y memoria de
+  cada cliente), 1.490 € + 349 €/mes · primer mes de cuota gratis · compromiso mínimo de 3 meses.
+- Plazo: demo gratis con la web del negocio en 48 horas; con el visto bueno del cliente,
+  funcionando en pocos días. Un ingeniero del equipo monta los agentes sobre lo que el negocio ya usa.
 - Dónde: España y Latinoamérica (Perú, México, Colombia, Chile, Argentina, Ecuador, Uruguay,
   Bolivia) y clientes en Estados Unidos y Suiza. Trabaja en español e inglés.
 - Para quién: pymes con muchas consultas por WhatsApp (clínicas, dentistas, fisioterapia,
@@ -57,6 +60,7 @@ Versión completa con precios, casos y preguntas frecuentes: https://zeniapartne
 
 ## English summary
 Zenia Partners is a Madrid-based AI agency that builds custom CRMs and WhatsApp AI agents for
-small and mid-sized businesses in Spain and Latin America. Published pricing: Starter €297/month,
-Growth €497/month, Enterprise from €897/month, one-off setup €997. Typical rollout: about five
-weeks. Contact: https://wa.me/34677612799 or fabrizzio.zelada@zeniapartners.com.
+small and mid-sized businesses in Spain and Latin America. Published pricing (excl. VAT): WhatsApp
+agent, one-off setup of €390 plus €149/month for one location; AI Office, up to four agents
+connected to the business, €1,490 plus €349/month. The first monthly fee is free. Free demo built
+from the business's website in 48 hours; live within days after sign-off. Contact: https://wa.me/34677612799 or fabrizzio.zelada@zeniapartners.com.

@@ -31,10 +31,10 @@ ARR = '<i class="arr" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h
 WA_INFO = wa('Hola, vengo de la web de Zenia y quiero más información')
 
 
-def head():
-    h = v2.head('Oficina de IA: agentes para WhatsApp, agenda y CRM | Zenia',
-                'Un ingeniero de Zenia se mete en tu negocio y monta tu oficina de agentes de IA: WhatsApp, agenda, seguimiento y un CRM a tu medida. Tu demo en 48 h.',
-                'https://zeniapartners.com/es/', v2.HREFLANG_HOME + f'\n<script type="application/ld+json">{org()}</script>')
+def head(title=None, desc=None, canon='https://zeniapartners.com/es/', extra=None, og='og-z2-home.jpg'):
+    h = v2.head(title or 'Oficina de IA: agentes para WhatsApp, agenda y CRM | Zenia',
+                desc or 'Un ingeniero de Zenia se mete en tu negocio y monta tu oficina de agentes de IA: WhatsApp, agenda, seguimiento y un CRM a tu medida. Tu demo en 48 h.',
+                canon, extra if extra is not None else v2.HREFLANG_HOME + f'\n<script type="application/ld+json">{org()}</script>', og=og)
     h = h.replace(f'<link rel="stylesheet" href="/assets/z2/z2.css?v={V}">', f'<link rel="stylesheet" href="/assets/z3/z3.css?v={V}">')
     h = h.replace('family=Manrope:wght@400;500;600;700;800', 'family=Manrope:wght@400;600;700;800')
     h = h.replace('<meta name="theme-color" content="#070B13">', '<meta name="theme-color" content="#06080E">')
@@ -48,8 +48,8 @@ def org():
     return json.dumps(json.load(open(f, encoding='utf-8')), ensure_ascii=False)
 
 
-def nav():
-    links = [('La oficina', '#oficina'), ('Tu ingeniero', '#como-trabajamos'), ('Casos', '#casos'), ('Precio', '#precio'), ('Preguntas', '#faq')]
+def nav(links=None):
+    links = links or [('La oficina', '#oficina'), ('Tu ingeniero', '#como-trabajamos'), ('Casos', '#casos'), ('Precio', '#precio'), ('Preguntas', '#faq')]
     li = ''.join(f'<a href="{u}">{E(t)}</a>' for t, u in links)
     return f'''<header class="nav"><div class="w">
 <a class="brand" href="{PRE}/es/" aria-label="Zenia, inicio"><img src="/assets/z3/zenia-logo-oscuro.png" alt="Zenia" width="480" height="130"></a>
@@ -94,17 +94,32 @@ def nombres():
 
 
 # ---------------------------------------------------------------- 3. el problema
-def problema():
+TD_PORTADA = '''<div class="td-h" data-r><h3>No te faltan clientes. Te faltan puestos.</h3><p>Lo que pasa hoy en casi cualquier negocio que vive del WhatsApp.</p></div>
+<div class="td-t" data-r="2"><p>Un cliente escribe a las 23:47 y nadie contesta. Por la mañana ya ha comprado en otro sitio. El seguimiento se queda para luego, y luego no llega.</p>
+<p>Lo que sabes de cada cliente vive en la cabeza de alguien o en un chat que nadie vuelve a leer. <strong>No es falta de ganas: son puestos que nadie cubre.</strong> Eso es lo que monta Zenia.</p></div>'''
+
+
+def problema(k=None):
+    if k:
+        n, qs = NICHOS[k], [q['p'] for q in NEGOCIOS[k]['preguntas']][:3]
+        td = (f'<div class="td-h" data-r><h3>{E(n["dolor_h2"])}.</h3></div><div class="td-t" data-r="2">'
+              + ''.join(f'<p><strong>{E(a)}.</strong> {E(b)}</p>' for a, b in n['dolores']) + '</div>')
+    else:
+        qs = ['¿Tenéis hueco mañana para ver el Golf?', '¿Abrís el sábado por la mañana?', '¿Cuánto cuesta con financiación?']
+        td = TD_PORTADA
+    return problema_html(qs, td)
+
+
+def problema_html(qs, td):
+    q1, q2, q3 = (E(q) for q in qs)
     return f'''<section class="f-black" aria-labelledby="h-prob"><div class="tiles">
 <div class="tile tile-a" data-r><video class="tv" muted loop autoplay playsinline preload="metadata" poster="/assets/z3/trabajo.webp" aria-hidden="true"><source src="/assets/z3/trabajo.mp4" type="video/mp4"></video><h2 id="h-prob">Más trabajo<br>que manos.</h2></div>
 <div class="tile tile-b" data-r="2"><video class="tv" muted loop autoplay playsinline preload="metadata" poster="/assets/z3/durmiendo.webp" aria-hidden="true"><source src="/assets/z3/durmiendo.mp4" type="video/mp4"></video><b>23:47</b><span>Tú duermes. Tus clientes, no.</span></div>
 <div class="tile tile-c lock" data-r="3" aria-label="Pantalla de bloqueo con tres mensajes de clientes sin contestar"><video class="tv" muted loop autoplay playsinline preload="metadata" poster="/assets/z3/ciudad-noche.webp" aria-hidden="true"><source src="/assets/z3/ciudad-noche.mp4" type="video/mp4"></video><p class="lock-t">Sin contestar</p>
-<div class="noti"><i>{WA_ICO}</i><div><b>Laura G.</b><span>¿Tenéis hueco mañana para ver el Golf?</span></div><time>23:47</time></div>
-<div class="noti"><i>{WA_ICO}</i><div><b>Javier P.</b><span>¿Abrís el sábado por la mañana?</span></div><time>23:44</time></div>
-<div class="noti"><i>{WA_ICO}</i><div><b>Marta R.</b><span>¿Cuánto cuesta con financiación?</span></div><time>23:41</time></div></div>
-<div class="tile-d"><div class="td-h" data-r><h3>No te faltan clientes. Te faltan puestos.</h3><p>Lo que pasa hoy en casi cualquier negocio que vive del WhatsApp.</p></div>
-<div class="td-t" data-r="2"><p>Un cliente escribe a las 23:47 y nadie contesta. Por la mañana ya ha comprado en otro sitio. El seguimiento se queda para luego, y luego no llega.</p>
-<p>Lo que sabes de cada cliente vive en la cabeza de alguien o en un chat que nadie vuelve a leer. <strong>No es falta de ganas: son puestos que nadie cubre.</strong> Eso es lo que monta Zenia.</p></div></div>
+<div class="noti"><i>{WA_ICO}</i><div><b>Laura G.</b><span>{q1}</span></div><time>23:47</time></div>
+<div class="noti"><i>{WA_ICO}</i><div><b>Javier P.</b><span>{q2}</span></div><time>23:44</time></div>
+<div class="noti"><i>{WA_ICO}</i><div><b>Marta R.</b><span>{q3}</span></div><time>23:41</time></div></div>
+<div class="tile-d">{td}</div>
 </div></section>
 '''
 
@@ -117,16 +132,36 @@ def puntos(xs):
     return '<ul class="pts">' + ''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in xs) + '</ul>'
 
 
-def oficina():
-    g = GUION['compraventa']
+# Bandeja de seguimiento de ejemplo, por sector: (quién, qué pasó, estado, clase) ×3 y el mensaje que sale para la primera.
+SEG = {
+    'compraventa': ([('Marta R.', 'Preguntó por el Golf de 2019 hace 3 días', 'Mensaje enviado', 'e-sale'), ('Javier P.', 'Pidió financiación y no envió los datos', 'Hoy, 17:00', 'e-hoy'), ('Lucía G.', 'Contestó: quiere verlo el sábado', 'Al comercial', 'e-ok')],
+                    'Hola, Marta. ¿Pudiste mirar el Golf? Sigue disponible y esta semana tengo hueco para verlo el jueves por la tarde o el sábado por la mañana.'),
+    'clinica': ([('Marta R.', 'Pidió precio del blanqueamiento hace 3 días', 'Mensaje enviado', 'e-sale'), ('Javier P.', 'Preguntó por la ortodoncia y no reservó', 'Hoy, 17:00', 'e-hoy'), ('Lucía G.', 'Contestó: quiere la primera visita', 'A recepción', 'e-ok')],
+                'Hola, Marta. ¿Pudiste pensar lo del blanqueamiento? Esta semana tengo hueco para la primera visita el jueves por la tarde o el sábado por la mañana.'),
+    'taller': ([('Marta R.', 'Pidió presupuesto de frenos hace 3 días', 'Mensaje enviado', 'e-sale'), ('Javier P.', 'Tiene pendiente la revisión de los 60.000 km', 'Hoy, 17:00', 'e-hoy'), ('Lucía G.', 'Contestó: trae el coche el lunes', 'Al jefe de taller', 'e-ok')],
+               'Hola, Marta. ¿Pudiste mirar el presupuesto de los frenos? Esta semana tengo hueco el jueves a primera hora o el sábado por la mañana.'),
+    'autoescuela': ([('Marta R.', 'Preguntó por el carné B hace 3 días', 'Mensaje enviado', 'e-sale'), ('Javier P.', 'Pidió precio del pack y no se matriculó', 'Hoy, 17:00', 'e-hoy'), ('Lucía G.', 'Contestó: quiere matricularse', 'A secretaría', 'e-ok')],
+                    'Hola, Marta. ¿Pudiste mirar los packs del carné B? El lunes empieza un grupo de teórico y todavía quedan plazas.'),
+    'academia': ([('Marta R.', 'Preguntó por el curso de inglés B2 hace 3 días', 'Mensaje enviado', 'e-sale'), ('Javier P.', 'Pidió horarios de tarde y no contestó', 'Hoy, 17:00', 'e-hoy'), ('Lucía G.', 'Contestó: quiere la prueba de nivel', 'A secretaría', 'e-ok')],
+                 'Hola, Marta. ¿Pudiste pensar lo del curso de B2? La prueba de nivel es gratis y esta semana tengo hueco el jueves por la tarde.'),
+}
+LO = {'clinica': 'tus tratamientos'}
+
+
+def oficina(k='compraventa'):
+    g = GUION[k]
+    filas, msg = SEG[k]
+    pend = ''.join(f'<div class="pend-r"><i>{E(q[0])}</i><div><b>{E(q)}</b><small>{E(t)}</small></div><em class="{c}">{E(e)}</em></div>'
+                   + (f'<div class="pend-msg">{E(msg)}<time>10:02</time></div>' if i == 0 else '') for i, (q, t, e, c) in enumerate(filas))
+    lo = LO.get(k) or NICHOS[k].get('lo_tuyo') or 'tu información'
     pasos = ''.join(f'<li><div><b>{E(a)}</b><span>{E(b)}</span></div></li>' for a, b in g['pasos'])
-    feed = ''.join(f'<li data-paso="{n}" hidden>{E(t)}</li>' for n, t in CRM_PASOS['compraventa'])
+    feed = ''.join(f'<li data-paso="{n}" hidden>{E(t)}</li>' for n, t in CRM_PASOS[k])
     carpetas = [
         ('resp', 'Respuestas', 'Contesta en segundos, de día y de noche.', f'''<div class="carp-txt"><h3>Contesta a las 2:47.</h3>
-<p class="soft">Con tu stock, tus precios y tus horarios. Si algo no lo sabe, no se lo inventa: se lo pasa a tu equipo con la conversación entera.</p>
+<p class="soft">Con {E(lo)}, tus precios y tus horarios. Si algo no lo sabe, no se lo inventa: se lo pasa a tu equipo con la conversación entera.</p>
 {puntos([('Por WhatsApp', 'Con la API oficial de Meta para empresas.'), ('En su idioma', 'El agente de Global Watch Buyers atiende a vendedores de 33 países.'), ('Con tu tono', 'Lo repasamos contigo antes de activarlo.')])}</div>
-<div class="carp-stage"><div class="vphone"><div class="vp-st" aria-hidden="true"><span>2:47</span><span>{ICONOS_EST}</span></div><video muted loop playsinline preload="none" data-auto poster="/cases/img/gwb-agente-poster.webp" aria-label="El agente de Global Watch Buyers atiende por WhatsApp a las 2:47 de la madrugada"><source src="/cases/video/gwb-agente-247am.mp4" type="video/mp4"></video><div class="vp-hb" aria-hidden="true"></div></div>
-<p class="vcap">Grabación real: el agente de Global Watch Buyers, a las 2:47.</p></div>'''),
+<div class="carp-stage"><div class="vphone"><div class="vp-st" aria-hidden="true"><span>2:47</span><span>{ICONOS_EST}</span></div><video muted loop playsinline preload="none" data-auto poster="/cases/img/gwb-agente-poster.webp" aria-label="Recreación: el agente de Global Watch Buyers atiende por WhatsApp a las 2:47 de la madrugada"><source src="/cases/video/gwb-agente-247am.mp4" type="video/mp4"></video><div class="vp-hb" aria-hidden="true"></div></div>
+<p class="vcap">Recreación del flujo que montamos para Global Watch Buyers: un vendedor escribe a las 2:47.</p></div>'''),
         ('agenda', 'Agenda', 'Ofrece huecos reales y cierra la cita.', f'''<div class="carp-txt"><h3>Cierra la cita por ti.</h3>
 <p class="soft">Una conversación entera, de principio a fin: atiende, ofrece huecos reales, reserva, recuerda y sabe cuándo pasarle el chat a una persona.</p>
 <ol class="steps">{pasos}</ol></div>
@@ -134,18 +169,15 @@ def oficina():
 <div class="crm-feed" aria-live="polite"><p><b>En tu CRM</b><span class="crm-dot">en directo</span></p><ul>{feed}</ul></div>
 <button class="replay" type="button">Volver a reproducir</button></div>'''),
         ('seg', 'Seguimiento', 'Vuelve a escribir al que no contestó.', f'''<div class="carp-txt"><h3>Recupera al que no contestó.</h3>
-<p class="soft">El que preguntó por un coche y no volvió. La que pidió precio y se quedó pensando. El agente les escribe a tiempo, con lo que preguntaron, antes de que se enfríen.</p>
+<p class="soft">El que preguntó{' por un coche' if k == 'compraventa' else ''} y no volvió. La que pidió precio y se quedó pensando. El agente les escribe a tiempo, con lo que preguntaron, antes de que se enfríen.</p>
 {puntos([('Con contexto', 'Cada mensaje sale de lo que esa persona preguntó.'), ('Sin pesadez', 'Uno o dos avisos, y si no quiere, se acabó.'), ('Lo caliente, a tu equipo', 'Quien contesta con ganas de comprar pasa a una persona.')])}</div>
 <div class="carp-stage"><div class="pend" aria-label="Bandeja de seguimiento con datos de ejemplo"><div class="pend-h">Seguimiento de hoy<span>3 pendientes</span></div>
-<div class="pend-r"><i>M</i><div><b>Marta R.</b><small>Preguntó por el Golf de 2019 hace 3 días</small></div><em class="e-sale">Mensaje enviado</em></div>
-<div class="pend-msg">Hola, Marta. ¿Pudiste mirar el Golf? Sigue disponible y esta semana tengo hueco para verlo el jueves por la tarde o el sábado por la mañana.<time>10:02</time></div>
-<div class="pend-r"><i>J</i><div><b>Javier P.</b><small>Pidió financiación y no envió los datos</small></div><em class="e-hoy">Hoy, 17:00</em></div>
-<div class="pend-r"><i>L</i><div><b>Lucía G.</b><small>Contestó: quiere verlo el sábado</small></div><em class="e-ok">Al comercial</em></div></div>
+{pend}</div>
 <p class="vcap">Datos de ejemplo.</p></div>'''),
         ('mem', 'Memoria', 'Un CRM a tu medida que se rellena solo.', f'''<div class="carp-txt"><h3>Nada se escapa.</h3>
 <p class="soft">Cada conversación, cita y aviso entra solo en un CRM hecho para tu negocio, y tu equipo puede entrar en cualquier chat con el historial delante.</p>
 {puntos([('A tu medida', 'Matrícula, tratamiento o pack: tus campos y tus estados, no una plantilla.'), ('Todo conectado', 'WhatsApp, agenda y seguimiento escriben en el mismo sitio.'), ('Tuyo', 'Los datos son de tu negocio.')])}</div>
-<div class="carp-stage carp-crm">{v2._app('compraventa', 0)}<p class="vcap">Panel con datos de ejemplo.</p></div>'''),
+<div class="carp-stage carp-crm">{v2._app(k, 0)}<p class="vcap">Panel con datos de ejemplo.</p></div>'''),
     ]
     tabs = ''.join(f'<button type="button" role="tab" id="t-{k}" aria-controls="c-{k}" aria-selected="false"><b>{E(n)}</b><span>{E(d)}</span></button>'
                    for i, (k, n, d, _) in enumerate(carpetas, 1))
@@ -216,14 +248,14 @@ def nuestra_oficina():
 
 
 # ---------------------------------------------------------------- 6. el ingeniero
-def ingeniero():
+def ingeniero(donde='tu negocio'):
     et = [('48 h', 'Tu demo', 'Nos dejas tu web y en 48 horas pruebas desde el móvil un agente con tu información.'),
           ('Semana 1', 'Lo monta contigo', 'Entiende cómo atiendes hoy y lo conecta a tu WhatsApp, tu agenda y tu CRM. Antes de activarlo, repasáis juntos lo que dice.'),
           ('Cada semana', 'Lo ajusta', 'Con lo que de verdad preguntan tus clientes: lo que falla se corrige y lo que falta se añade.'),
           ('Después', 'Suma puestos', 'Cuando el WhatsApp va solo: la agenda, el seguimiento comercial y la memoria de cada cliente.')]
     t = ''.join(f'<li data-r="{i}"><b class="et-k">{E(a)}</b><h3>{E(b)}</h3><p>{E(d)}</p></li>' for i, (a, b, d) in enumerate(et, 1))
     return f'''<section class="f-bone sec" id="como-trabajamos" aria-labelledby="h-ing"><div class="w">
-<div class="ing-h"><h2 id="h-ing" data-r>Un ingeniero dentro de tu negocio.</h2>
+<div class="ing-h"><h2 id="h-ing" data-r>Un ingeniero dentro de {E(donde)}.</h2>
 <p class="lead" data-r="2">No te dejamos una herramienta y nos vamos. Tu ingeniero de Zenia trabaja como uno más de tu equipo: se mete en tu negocio, monta tu oficina sobre lo que ya tienes y se queda hasta que funciona.</p></div>
 <ol class="etapas">{t}</ol>
 <div class="cargo2" data-r><div class="cg-t"><h3>Se hace cargo de que funcione.</h3>
@@ -263,10 +295,12 @@ def casos():
 
 
 # ---------------------------------------------------------------- 8. sectores, como un párrafo
-def sectores():
-    li = ''.join(f'<li><a href="{PRE}/es/{NICHOS[k]["slug"]}/">{E(NICHOS[k]["menu"])}</a></li>' for k in v2.ORDEN_TARJETAS)
+def sectores(menos=None):
+    li = ''.join(f'<li><a href="{PRE}/es/{NICHOS[k]["slug"]}/">{E(NICHOS[k]["menu"])}</a></li>' for k in v2.ORDEN_TARJETAS if k != menos)
+    if menos:
+        li = f'<li><a href="{PRE}/es/">Todos los sectores</a></li>' + li
     return f'''<section class="f-blue sec" id="soluciones" aria-labelledby="h-sect"><div class="w">
-<h2 id="h-sect" data-r>Hecho para tu sector.</h2>
+<h2 id="h-sect" data-r>{'También para estos sectores.' if menos else 'Hecho para tu sector.'}</h2>
 <p class="lead" data-r="2">Cada sector pregunta cosas distintas, y tu oficina llega sabiendo las del tuyo.</p>
 <ul class="sect" data-r="3">{li}<li><a href="{E(wa('Hola, quiero ver si Zenia encaja en mi sector'))}" target="_blank" rel="noopener">¿Otro sector? Escríbenos</a></li></ul>
 </div></section>
@@ -309,8 +343,8 @@ def control():
 
 
 # ---------------------------------------------------------------- 11. la demo
-def demo():
-    opts = ''.join(f'<option>{E(NICHOS[k]["sector"])}</option>' for k in v2.ORDEN_TARJETAS) + '<option>Otro</option>'
+def demo(sel=None):
+    opts = ''.join(f'<option{" selected" if k == sel else ""}>{E(NICHOS[k]["sector"])}</option>' for k in v2.ORDEN_TARJETAS) + '<option>Otro</option>'
     return f'''<section class="f-blue sec" id="demo" aria-labelledby="h-demo"><div class="w demo">
 <div><h2 id="h-demo" data-r>Pruébalo con tu negocio.</h2>
 <p class="lead" data-r="2">Déjanos tu web y tu contacto. Preparamos el agente con la información pública de tu negocio y te mandamos un enlace para probarlo como lo haría un cliente.</p>
@@ -330,8 +364,10 @@ def demo():
 
 
 # ---------------------------------------------------------------- 12. preguntas
-def preguntas():
-    items = v2.FAQ_OFICINA + v2.FAQ_GENERAL[:4] + [v2.faq_precio()] + v2.FAQ_NICHO + v2.FAQ_GENERAL[5:]
+def preguntas(items=None):
+    items = items or (v2.FAQ_OFICINA + v2.FAQ_GENERAL[:4] + [v2.faq_precio()] + v2.FAQ_NICHO + v2.FAQ_GENERAL[5:])
+    vistos = set()
+    items = [x for x in items if not (x[0] in vistos or vistos.add(x[0]))]
     vis, mas = items[:6], items[6:]
     bandas = ''.join(f'<div class="fq"><div class="w"><h3>{E(q)}</h3><p>{E(a)}</p></div></div>' for q, a in vis)
     det = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in mas)
@@ -347,16 +383,18 @@ def preguntas():
 
 
 # ---------------------------------------------------------------- 13. cierre
-def cierre():
+def cierre(k=None):
+    q = NEGOCIOS[k]['preguntas'][0]['p'] if k else '¿Tenéis hueco mañana para ver el Golf?'
+    la = f'la de tu {NICHOS[k]["sector"].lower()}?' if k else 'la tuya?'
     return f'''<section class="cierre" aria-labelledby="h-cierre"><div class="w cierre-g">
 <div class="cierre-t"><p class="cierre-k" data-r>Son las <time data-reloj>23:47</time>. Si un cliente te escribe ahora, ¿quién le contesta?</p>
-<h2 id="h-cierre" data-r="2">¿Montamos <span>la tuya?</span></h2>
+<h2 id="h-cierre" data-r="2">¿Montamos <span>{E(la)}</span></h2>
 <p class="cierre-p" data-r="3">Te enseñamos tu demo, con la información de tu negocio, en 48 horas. Sin compromiso.</p>
 <div class="btns" data-r="4"><a class="btn b-white beam" href="#demo">Pide tu demo en 48 h{ARR}</a><a class="btn b-line" href="{E(WA_INFO)}" target="_blank" rel="noopener">{WA_ICO}Escríbenos por WhatsApp</a></div></div>
 <div class="cierre-lock" data-r="2" role="img" aria-label="Pantalla de bloqueo: un cliente escribe y tu oficina de IA le contesta y cierra la cita al momento">
 <video class="tv" muted loop autoplay playsinline preload="metadata" poster="/assets/z3/ciudad-noche.webp" aria-hidden="true"><source src="/assets/z3/ciudad-noche.mp4" type="video/mp4"></video>
 <div class="cl-top"><span data-fecha>viernes, 5 de diciembre</span><b data-reloj>23:47</b></div>
-<div class="cl-n"><div class="noti"><i>{WA_ICO}</i><div><b>Laura G.</b><span>¿Tenéis hueco mañana para ver el Golf?</span></div><time data-reloj>23:47</time></div>
+<div class="cl-n"><div class="noti"><i>{WA_ICO}</i><div><b>Laura G.</b><span>{E(q)}</span></div><time data-reloj>23:47</time></div>
 <div class="noti noti-ok"><i class="z">{MARK_SOLO}</i><div><b>Contestado en 8 segundos</b><span>Cita cerrada: Laura G., mañana a las 10:30. Ya está en tu CRM.</span></div><time>ahora</time></div></div>
 </div></div></section>
 '''
@@ -367,13 +405,13 @@ def mas_sectores():
     return f'<section class="f-black mas" aria-labelledby="h-mas"><div class="w"><h2 id="h-mas">Más sectores y ciudades</h2><div class="mas-cols">{cols}</div></div></section>\n'
 
 
-def pie():
+def pie(base=''):
     nich = ''.join(f'<a href="{PRE}/es/{n["slug"]}/">{E(n["menu"])}</a>' for n in NICHOS.values())
     return f'''<footer class="f-black pie"><div class="w">
 <div class="pie-cols">
 <div><b>Soluciones</b>{nich}<a href="/es/cobertura.html">Todos los sectores</a></div>
-<div><b>Zenia</b><a href="#oficina">La oficina</a><a href="#como-trabajamos">Tu ingeniero</a><a href="/es/casos.html">Casos</a><a href="/blog/">Blog</a><a href="/about.html">Sobre Zenia</a></div>
-<div><b>Precio</b><a href="#precio">Agente de WhatsApp</a><a href="#precio">Oficina de IA</a><a href="#demo">Demo en 48 h</a></div>
+<div><b>Zenia</b><a href="{base}#oficina">La oficina</a><a href="{base}#como-trabajamos">Tu ingeniero</a><a href="/es/casos.html">Casos</a><a href="/blog/">Blog</a><a href="/about.html">Sobre Zenia</a></div>
+<div><b>Precio</b><a href="{base}#precio">Agente de WhatsApp</a><a href="{base}#precio">Oficina de IA</a><a href="{base}#demo">Demo en 48 h</a></div>
 <div><b>Legal</b><a href="/privacy/">Privacidad</a><a href="/?lang=en" data-lang="en">English</a></div>
 <div class="ct"><b>Contacto</b><a href="mailto:fabrizzio.zelada@zeniapartners.com">fabrizzio.zelada@zeniapartners.com</a><a href="{E(WA_INFO)}" target="_blank" rel="noopener">WhatsApp +34 677 612 799</a><a href="{v2.CALENDLY}" target="_blank" rel="noopener">Agenda una llamada</a></div>
 </div>
@@ -384,8 +422,8 @@ def pie():
 '''
 
 
-def scripts():
-    datos = {'negocios': {k: NEGOCIOS[k] for k in v2.PORTADA_NICHOS}, 'guion': GUION['compraventa']}
+def scripts(datos=None):
+    datos = datos or {'negocios': {k: NEGOCIOS[k] for k in v2.PORTADA_NICHOS}, 'guion': GUION['compraventa']}
     s = v2.scripts(datos)
     return s.replace('<script src="/assets/z2/z2.js', f'<script src="/assets/z3/z3.js?v={V}" defer></script>\n<script src="/assets/z2/z2.js', 1)
 
@@ -414,6 +452,49 @@ def portada():
     return head() + nav() + main + pie() + scripts()
 
 
+# ---------------------------------------------------------------- páginas de sector (/es/<slug>/)
+def hero_nicho(k):
+    n, neg = NICHOS[k], NEGOCIOS[k]
+    pal = (n['h1'][0] + '.').split()
+    h1 = ' '.join(f'<span aria-hidden="true"><span style="--i:{i}">{E(w)}</span></span>' for i, w in enumerate(pal))
+    sub = n['h1'][1][0].upper() + n['h1'][1][1:] + '.'
+    return f'''<section class="hero f-black"><div class="w hero-grid">
+<div>
+<p class="hero-k" data-r>{E(n['label'])}</p>
+<h1 class="h1w h1-nicho" aria-label="{E(n['h1'][0])}.">{h1}</h1>
+<p class="sub" data-r="2">{E(sub)}</p>
+<p class="lead" data-r="3">{E(n['lead'])}</p>
+<div class="btns" data-r="4"><a class="btn b-white beam" href="#demo">Pide tu demo en 48 h{ARR}</a><a class="btn b-line" href="{E(wa(f'Hola, tengo {"una" if n["sector"].endswith("a") else "un"} {n["sector"].lower()} y quiero más información sobre Zenia'))}" target="_blank" rel="noopener">{WA_ICO}Escríbenos por WhatsApp</a></div>
+<p class="check" data-r="4">Tu demo, con la información de tu {E(n['sector'].lower())}, en 48 horas. Sin compromiso.</p>
+</div>
+<div class="hero-phone" data-r="3">{v2.phone('live', neg['nombre'], neg['inicial'])}<p class="seg-note">Toca una pregunta como lo haría un {E(n['persona'])}. Negocio de ejemplo.</p></div>
+</div></section>
+'''
+
+
+def que_hace(k):
+    n = NICHOS[k]
+    return f'''<section class="f-navy sec" id="que-hace" aria-labelledby="h-feat"><div class="w">
+<h2 id="h-feat" data-r>{E(n['feats_h2'])}.</h2>
+<ul class="pts feats3" data-r="2">{''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in n['feats'])}</ul>
+</div></section>
+'''
+
+
+def nicho(k):
+    n = NICHOS[k]
+    canon = f'https://zeniapartners.com/es/{n["slug"]}/'
+    con_precio = bool(n.get('precio'))
+    links = [('La oficina', '#oficina'), ('Tu ingeniero', '#como-trabajamos'), ('Casos', '#casos')] + ([('Precio', '#precio')] if con_precio else []) + [('Preguntas', '#faq')]
+    faqs = n['faqs'] + [v2.faq_precio(n)] + v2.FAQ_NICHO + v2.FAQ_OFICINA + v2.FAQ_GENERAL[:4] + v2.FAQ_GENERAL[5:]
+    donde = f'tu {n["sector"].lower()}'
+    main = ('<main id="main">' + hero_nicho(k) + nombres() + problema(k) + oficina(k) + que_hace(k) + ingeniero(donde)
+            + casos() + (precio() if con_precio else '') + control() + demo(k) + preguntas(faqs) + sectores(k) + cierre(k) + '</main>')
+    datos = {'negocios': {k: NEGOCIOS[k]}, 'guion': GUION[k]}
+    h = head(n['title'], n['desc'], canon, v2.service_ld(n, canon), og=f'og-z2-{n["slug"]}.jpg')
+    return h + nav(links) + main + pie('' if con_precio else f'{PRE}/es/') + scripts(datos)
+
+
 if __name__ == '__main__':
     dst = os.path.join(RAIZ, 'assets/z3')
     os.makedirs(dst, exist_ok=True)
@@ -422,3 +503,5 @@ if __name__ == '__main__':
     shutil.copy(os.path.join(AQUI, 'z3.js'), os.path.join(dst, 'z3.js'))
     base = os.path.join(RAIZ, 'v3') if PREVIEW else RAIZ
     v2.escribir(os.path.join(base, 'es/index.html'), portada())
+    for k in NICHOS:
+        v2.escribir(os.path.join(base, 'es', NICHOS[k]['slug'], 'index.html'), nicho(k))

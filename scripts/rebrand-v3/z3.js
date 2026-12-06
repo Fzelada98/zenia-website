@@ -131,6 +131,50 @@
     }
   }
 
+  /* medición: qué secciones llegan a la pantalla y qué se toca. Solo totales, sin cookies ni identificador.
+     Va a zenia-leads (/web/evento) al cerrar o esconder la página. No cuenta navegadores automáticos ni vistas previas. */
+  if (/zeniapartners\.com$/.test(location.hostname) && !navigator.webdriver && navigator.sendBeacon) {
+    var VER = root.getAttribute('data-ver') || 'v3', t0m = Date.now(), vistas = {}, nuevas = [], acc = [], mandado = false;
+    var nombre = function (el) {
+      var s = el && el.closest && el.closest('section');
+      if (!s) return el && el.closest && el.closest('nav,header') ? 'menu' : 'flotante';
+      if (el.closest('.pz')) return 'puestos';
+      var k = s.id || (s.getAttribute('aria-labelledby') || '').replace(/^h-/, '');
+      return k || (s.classList.contains('hero') ? 'cabecera' : 'otra');
+    };
+    var nota = function (s) { if (!vistas[s]) { vistas[s] = 1; nuevas.push(s); } };
+    if ('IntersectionObserver' in window) {
+      var io3 = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { nota(e.target.matches('.pz') ? 'puestos' : nombre(e.target)); io3.unobserve(e.target); } });
+      }, { rootMargin: '-35% 0px -35% 0px', threshold: 0 });
+      [].forEach.call(doc.querySelectorAll('main section, body > section, .pz, footer'), function (el) {
+        if (el.tagName === 'FOOTER') { new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { nota('final'); o.disconnect(); } }).observe(el); }
+        else io3.observe(el);
+      });
+    }
+    doc.addEventListener('click', function (e) {
+      var el = e.target.closest && e.target.closest('a,button,[role="tab"]'); if (!el) return;
+      var s = nombre(el), h = el.getAttribute('href') || '', txt = ((el.getAttribute('role') === 'tab' && el.querySelector('b')) || el).textContent.trim().toLowerCase().split(/\s+/).slice(0, 3).join(' ');
+      var tipo = el.getAttribute('role') === 'tab' ? 'pestaña:' + txt
+        : /wa\.me|whatsapp/.test(h) || el.hasAttribute('data-wa') ? 'whatsapp'
+        : h === '#demo' || /demo/.test(txt) ? 'demo'
+        : h.charAt(0) === '#' ? 'ir:' + h.slice(1)
+        : h ? 'enlace:' + h.replace(/^https?:\/\/[^/]+/, '').split('?')[0]
+        : 'botón:' + txt;
+      if (acc.length < 50) acc.push(s + ':' + tipo);
+    }, true);
+    doc.addEventListener('submit', function (e) { if (acc.length < 50) acc.push(nombre(e.target) + ':formulario enviado'); }, true);
+    var manda = function () {
+      if (!nuevas.length && !acc.length && mandado) return;
+      var cuerpo = JSON.stringify({ p: location.pathname, v: VER, d: window.innerWidth < 760 ? 'm' : 'o', n: mandado ? 0 : 1,
+        s: nuevas, a: acc, t: Math.round((Date.now() - t0m) / 1000) });
+      try { navigator.sendBeacon('https://zenia-leads.onrender.com/web/evento', new Blob([cuerpo], { type: 'text/plain' })); } catch (e) {}
+      mandado = true; nuevas = []; acc = [];
+    };
+    doc.addEventListener('visibilitychange', function () { if (doc.visibilityState === 'hidden') manda(); });
+    window.addEventListener('pagehide', manda);
+  }
+
   /* vídeos en bucle: quietos si el visitante lo pide */
   if (quieto) [].forEach.call(doc.querySelectorAll('video[autoplay]'), function (v) { v.removeAttribute('autoplay'); v.pause(); });
 })();

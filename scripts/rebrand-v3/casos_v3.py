@@ -51,6 +51,7 @@ def cabecera(ruta_publicada):
     h = re.sub(r'<style.*?</style>', '', h, flags=re.S)
     h = re.sub(r'<link[^>]+(?:fonts\.googleapis|fonts\.gstatic|rel="stylesheet")[^>]*>', '', h)
     h = re.sub(r'<script>document\.documentElement\.classList[^<]*</script>', '', h)
+    h = re.sub(r'<meta name="theme-color"[^>]*>', '', h)  # se pone abajo; así no se duplica al regenerar
     h = re.sub(r'<html[^>]*>', '<html lang="es" class="nojs">', h, count=1)
     if PREVIEW:
         h = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex, nofollow">', h)

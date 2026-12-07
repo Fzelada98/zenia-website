@@ -5,6 +5,9 @@
   var doc = document, root = doc.documentElement;
   root.classList.remove('nojs'); root.classList.add('js');
   var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var EN = /^en/i.test(root.lang || '');
+  /* la hora como se dice en cada idioma: «23:47» o «11:47 pm» */
+  var hhmm = function (d) { var h = d.getHours(), m = ('0' + d.getMinutes()).slice(-2); return EN ? ((h % 12) || 12) + ':' + m + (h < 12 ? ' am' : ' pm') : h + ':' + m; };
 
   /* aparición */
   var rs = doc.querySelectorAll('[data-r]');
@@ -62,9 +65,9 @@
   var relojes = doc.querySelectorAll('[data-reloj]'), fechas = doc.querySelectorAll('[data-fecha]');
   if (relojes.length) {
     var pon = function () {
-      var d = new Date(), h = d.getHours() + ':' + ('0' + d.getMinutes()).slice(-2);
+      var d = new Date(), h = hhmm(d);
       [].forEach.call(relojes, function (el) { el.textContent = h; });
-      try { var f = d.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+      try { var f = d.toLocaleDateString(EN ? 'en-GB' : 'es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
         [].forEach.call(fechas, function (el) { el.textContent = f; }); } catch (e) {}
     };
     pon(); setInterval(pon, 15000);
@@ -82,13 +85,13 @@
   /* cifras que cuentan al entrar en pantalla: «1.420», «525.000 €», «2 M$», «33 países»… */
   var cifras = doc.querySelectorAll('.ofi-stats b,.idx-row strong');
   if (cifras.length && 'IntersectionObserver' in window && !quieto) {
-    var fmt = function (n, conPunto) { var t = String(Math.round(n)); return conPunto ? t.replace(/\B(?=(\d{3})+(?!\d))/g, '.') : t; };
+    var fmt = function (n, sep) { var t = String(Math.round(n)); return sep ? t.replace(/\B(?=(\d{3})+(?!\d))/g, sep) : t; };
     var io2 = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (!e.isIntersecting) return; io2.unobserve(e.target);
-        var el = e.target, txt = el.textContent, m = txt.match(/\d[\d.]*/);
+        var el = e.target, txt = el.textContent, m = txt.match(/\d[\d.,]*\d|\d/);
         if (!m) return;
-        var conPunto = m[0].indexOf('.') > -1, fin = +m[0].replace(/\./g, ''), pre = txt.slice(0, m.index), post = txt.slice(m.index + m[0].length);
+        var conPunto = m[0].indexOf(',') > -1 ? ',' : m[0].indexOf('.') > -1 ? '.' : '', fin = +m[0].replace(/[.,]/g, ''), pre = txt.slice(0, m.index), post = txt.slice(m.index + m[0].length);
         var t0 = null, dur = 1400;
         el.style.minWidth = el.offsetWidth + 'px';
         var paso = function (t) { if (!t0) t0 = t; var k = Math.min(1, (t - t0) / dur), ease = 1 - Math.pow(1 - k, 3);
@@ -105,7 +108,7 @@
     [].forEach.call(pz.querySelectorAll('.pz-svg *'), function (el) {
       try { if (el.getTotalLength) el.style.setProperty('--l', Math.ceil(el.getTotalLength() + 2)); } catch (e) {}
     });
-    var hora = function (minAtras) { var d = new Date(Date.now() - minAtras * 60000); return d.getHours() + ':' + ('0' + d.getMinutes()).slice(-2); };
+    var hora = function (minAtras) { return hhmm(new Date(Date.now() - minAtras * 60000)); };
     if (feed) [].forEach.call(feed.querySelectorAll('time'), function (t, i) { t.textContent = hora(i * 3 + 1); });
     var puestos = [].slice.call(pz.querySelectorAll('li[data-log]'));
     if (feed && puestos.length && !quieto && 'IntersectionObserver' in window) {

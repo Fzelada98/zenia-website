@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-03",
+  "lastRun": "2026-12-10",
   "posts": [
     {
       "slug": "mensajes-masivos-por-whatsapp-business-api",
@@ -5427,6 +5427,15 @@
       "status": "published",
       "date": "2026-12-01",
       "source": "generated"
+    },
+    {
+      "slug": "whatsapp-compraventa-coches-fuera-de-horario",
+      "keyword": "whatsapp compraventa coches fuera de horario",
+      "tier": 1,
+      "cluster": "compraventas",
+      "status": "published",
+      "date": "2026-12-10",
+      "source": "nicho"
     }
   ]
 }

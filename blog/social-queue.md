@@ -12044,3 +12044,15 @@ Write-up: https://zeniapartners.com/blog/mensajes-masivos-por-whatsapp-business-
 #WhatsAppBusinessAPI #CloudAPI #AIAgents #SystemsIntegration
 
 ---
+
+## 2026-12-10 - After-hours WhatsApp agent for used-car dealers (LinkedIn company page: Zenia Partners)
+
+Used-car buyers message dealerships between 20:00 and 09:00 and on weekends, so first-response latency is decided while nobody is at the desk.
+Our design: WhatsApp Business Platform webhook, an LLM agent grounded on the dealer's live stock (read from the website feed, a CSV or the DMS API), and write-back of the booked slot to the dealer's calendar.
+The agent only answers from retrieved stock fields (price, mileage, year, warranty terms). Anything it cannot confirm, plus pricing negotiation and trade-in valuation, is handed to a human with the full thread.
+Reference point on why latency matters: an HBR study (2011) of 1.25M B2B web leads found contact within one hour made qualification about 7x more likely than a one-hour-later contact.
+Write-up: https://zeniapartners.com/blog/whatsapp-compraventa-coches-fuera-de-horario.html
+
+#AIAgents #WhatsAppBusinessAPI #Automotive #SystemsIntegration
+
+---

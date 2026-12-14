@@ -45,7 +45,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
 
 BEACON = ('<script>document.addEventListener("click",function(e){var t=e.target,'
           'a=t.closest?t.closest(\'a[href*="wa.me"]\'):null;if(!a)return;'
-          'try{navigator.sendBeacon("https://zenia-leads.onrender.com/lead",'
+          'try{navigator.sendBeacon("https://zenia-leads-vmox.onrender.com/lead",'
           'JSON.stringify({site:"zenia",path:location.pathname+location.search,ref:document.referrer||""}))}'
           'catch(r){}},true);</script>')
 QUALIFY = '<script src="/assets/qualify.js?v=4" defer></script>'
@@ -55,7 +55,11 @@ QUALIFY = '<script src="/assets/qualify.js?v=4" defer></script>'
 # La dirección antigua va partida a propósito: así ninguna búsqueda de la cadena entera da con
 # este archivo ni lo «corrige» a él.
 REGISTRO_ANTIGUO = 'https://gaia-relojes.' + 'onrender.com/gwb/lead'
-REGISTRO = 'https://zenia-leads.onrender.com/lead'
+REGISTRO = 'https://zenia-leads-vmox.onrender.com/lead'
+# 14-dic-2026: el registro se mudó al espacio de Render de Zenia. La dirección vieja (partida a propósito,
+# para que ninguna búsqueda la «corrija») solo redirige: cualquier página que la traiga se pasa a la nueva.
+HOST_ANTIGUO = 'https://zenia-leads.' + 'onrender.com'
+HOST = 'https://zenia-leads-vmox.onrender.com'
 
 # Marca fija (no es un bloque zx: no se borra en cada pasada) que dice dónde van los planes en las
 # landings nacionales y de ciudad sin sector. La pone scripts/precios-dic/aplicar.py al quitar las
@@ -558,7 +562,7 @@ def procesar(raiz='.', solo=None):
         rel = os.path.relpath(f, raiz).replace(os.sep, '/')
         with open(f, encoding='utf-8') as fh:
             h = fh.read()
-        n = aplicar(rel, h.replace(REGISTRO_ANTIGUO, REGISTRO), idiomas)
+        n = aplicar(rel, h.replace(REGISTRO_ANTIGUO, REGISTRO).replace(HOST_ANTIGUO, HOST), idiomas)
         if n != h:
             with open(f, 'w', encoding='utf-8') as fh:
                 fh.write(n)

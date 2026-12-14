@@ -171,7 +171,7 @@
       if (!nuevas.length && !acc.length && mandado) return;
       var cuerpo = JSON.stringify({ p: location.pathname, v: VER, d: window.innerWidth < 760 ? 'm' : 'o', n: mandado ? 0 : 1,
         s: nuevas, a: acc, t: Math.round((Date.now() - t0m) / 1000) });
-      try { navigator.sendBeacon('https://zenia-leads.onrender.com/web/evento', new Blob([cuerpo], { type: 'text/plain' })); } catch (e) {}
+      try { navigator.sendBeacon('https://zenia-leads-vmox.onrender.com/web/evento', new Blob([cuerpo], { type: 'text/plain' })); } catch (e) {}
       mandado = true; nuevas = []; acc = [];
     };
     doc.addEventListener('visibilitychange', function () { if (doc.visibilityState === 'hidden') manda(); });

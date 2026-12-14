@@ -103,7 +103,7 @@
         busy = false;
       }, Math.max(0, 900 - (Date.now() - t0)));
     };
-    fetch('https://zenia-leads.onrender.com/demo/chat', {
+    fetch('https://zenia-leads-vmox.onrender.com/demo/chat', {
       method: 'POST', headers: { 'Content-Type': 'text/plain' },
       body: JSON.stringify({ slug: location.pathname.split('/').filter(Boolean).pop(), mensajes: hist, sid: sid, qa: !!QA })
     }).then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
@@ -182,12 +182,12 @@
   try {
     var qa = /[?&]qa\b/.test(location.search) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || navigator.webdriver;
     if (!qa && navigator.sendBeacon) {
-      navigator.sendBeacon('https://zenia-leads.onrender.com/lead', JSON.stringify({ site: 'zenia-demo', kind: 'demo', brand: D.nombre, path: location.pathname, ref: document.referrer || '' }));
+      navigator.sendBeacon('https://zenia-leads-vmox.onrender.com/lead', JSON.stringify({ site: 'zenia-demo', kind: 'demo', brand: D.nombre, path: location.pathname, ref: document.referrer || '' }));
     }
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href*="wa.me"],a[href*="calendly.com"]');
       if (!a || qa) return;
-      navigator.sendBeacon('https://zenia-leads.onrender.com/lead', JSON.stringify({ site: 'zenia', src: 'demo', brand: D.nombre, path: location.pathname, ref: document.referrer || '' }));
+      navigator.sendBeacon('https://zenia-leads-vmox.onrender.com/lead', JSON.stringify({ site: 'zenia', src: 'demo', brand: D.nombre, path: location.pathname, ref: document.referrer || '' }));
     }, true);
   } catch (e) {}
 })();

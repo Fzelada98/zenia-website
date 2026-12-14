@@ -75,7 +75,7 @@ def pie(wa_txt):
 
 
 COLA = ('<script>document.addEventListener("click",function(e){var t=e.target,a=t.closest?t.closest(\'a[href*="wa.me"]\'):null;if(!a)return;'
-        'try{navigator.sendBeacon("https://zenia-leads.onrender.com/lead",JSON.stringify({site:"zenia",path:location.pathname+location.search,ref:document.referrer||""}))}catch(r){}},true);</script>\n'
+        'try{navigator.sendBeacon("https://zenia-leads-vmox.onrender.com/lead",JSON.stringify({site:"zenia",path:location.pathname+location.search,ref:document.referrer||""}))}catch(r){}},true);</script>\n'
         f'<script src="/assets/z3/z3.js?v={V}" defer></script>\n'
         '<script src="/assets/qualify.js?v=4" defer></script>\n'
         '<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "eceeed460f6d465bba3b970417d5f6b0"}\'></script>\n'

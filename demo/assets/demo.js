@@ -14,10 +14,10 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function scroll() { body.scrollTop = body.scrollHeight; }
 
-  function bubble(dir, text, extra) {
+  function bubble(dir, text, extra, hh) {
     var m = document.createElement('div');
     m.className = 'msg ' + dir;
-    m.innerHTML = '<span>' + esc(text) + '</span>' + (extra || '') + '<time>' + hora() + '</time>';
+    m.innerHTML = '<span>' + esc(text) + '</span>' + (extra || '') + '<time>' + (hh || hora()) + '</time>';
     body.appendChild(m); scroll(); return m;
   }
   function typing(ms, then) {
@@ -28,14 +28,15 @@
   }
   function espera(texto) { return 700 + Math.min(1500, texto.length * 9); }
 
-  function fila(motivo, detalle, estado, clase) {
+  function fila(motivo, detalle, estado, clase, hh) {
     var vacio = rows.querySelector('.crm-empty'); if (vacio) vacio.remove();
     var tr = document.createElement('tr'); tr.className = 'new';
-    tr.innerHTML = '<td>' + hora() + '</td><td>' + esc(motivo) + '</td><td class="opt">' + esc(detalle) + '</td><td><span class="state ' + clase + '">' + esc(estado) + '</span></td>';
+    tr.innerHTML = '<td>' + (hh || hora()) + '</td><td>' + esc(motivo) + '</td><td class="opt">' + esc(detalle) + '</td><td><span class="state ' + clase + '">' + esc(estado) + '</span></td>';
     rows.insertBefore(tr, rows.firstChild);
     document.getElementById('kOk').textContent = n.ok;
     document.getElementById('kCita').textContent = n.cita;
     document.getElementById('kEsc').textContent = n.esc;
+    if (typeof resumen === 'function') resumen();
   }
 
   function huecos() {
@@ -173,6 +174,50 @@
         };
       });
     });
+  }
+
+
+  // 19-dic-2026 (plan de outreach del 14-dic): con «piloto»: true en los datos, la demo arranca sola con una conversación
+  // de la noche (guion de la ficha: «arranque»), enseña el «resumen de la mañana» que le llegaría al dueño y cambia el
+  // botón principal por «Activar mi piloto de 14 días». Sin «piloto», nada de esto se ejecuta (las demás demos no cambian).
+  var resumen = null;
+  if (D.piloto) {
+    var crm = document.querySelector('.crm');
+    var caja2 = document.createElement('div');
+    caja2.className = 'crm-card'; caja2.id = 'resumenManana';
+    caja2.style.cssText = 'display:block;margin-top:14px';
+    crm.appendChild(caja2);
+    resumen = function () {
+      var t = n.ok + n.cita + n.esc;
+      var partes = [t + (t === 1 ? ' conversación atendida' : ' conversaciones atendidas')];
+      if (n.cita) partes.push(n.cita + (n.cita === 1 ? ' cita reservada' : ' citas reservadas'));
+      if (n.esc) partes.push(n.esc + (n.esc === 1 ? ' consulta pasada a tu equipo con todo el contexto' : ' consultas pasadas a tu equipo con todo el contexto'));
+      caja2.innerHTML = '<div style="grid-column:1/-1"><small>Esto te llegaría mañana a las 8:00 por WhatsApp</small>' +
+        '<b>Buenos días. Mientras estabais cerrados: ' + esc(partes.join(', ')) + '.</b> Tienes el detalle de cada una en el CRM.</div>';
+    };
+    resumen();
+    var btns = document.querySelector('.cta .btns');
+    if (btns) {
+      var a = document.createElement('a'); a.className = 'btn btn-primary'; a.target = '_blank'; a.rel = 'noopener';
+      a.href = 'https://wa.me/34677612799?text=' + encodeURIComponent('Hola Fabrizzio, quiero activar el piloto de 14 días en ' + D.nombre + '.');
+      a.textContent = 'Activar mi piloto de 14 días';
+      var viejo = btns.querySelector('.btn-primary'); if (viejo) viejo.className = 'btn btn-ghost';
+      btns.insertBefore(a, btns.firstChild);
+    }
+    var A = D.arranque;
+    if (A && A.pregunta && A.respuesta) {
+      busy = true;
+      var dia = body.querySelectorAll('.chat-day'); if (dia.length) dia[dia.length - 1].textContent = 'Anoche';
+      setTimeout(function () {
+        bubble('in', A.pregunta, '', A.hora);
+        typing(1400, function () {
+          bubble('out', A.respuesta, '', A.hora_resp || A.hora);
+          n.ok++; fila(MOTIVO[A.tipo] || 'Precio', A.pregunta, 'Respondido', 'ok', A.hora);
+          var d2 = document.createElement('div'); d2.className = 'chat-day'; d2.textContent = 'Ahora pregúntale tú';
+          body.appendChild(d2); scroll(); busy = false;
+        });
+      }, 900);
+    }
   }
 
   document.getElementById('phoneTime').textContent = hora();

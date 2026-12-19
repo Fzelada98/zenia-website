@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Demo para Fierro Motor · Zenia Partners</title>
+<meta name="description" content="Demo privada: así contestaría el WhatsApp de Fierro Motor un agente de IA.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/assets/demo.css?v=1">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eceeed460f6d465bba3b970417d5f6b0"}'></script>
+</head>
+<body>
+<header class="wrap top"><a class="wordmark" href="https://zeniapartners.com/es/">ZENIA</a><small>Demo privada<span class="largo"> para Fierro Motor</span></small></header>
+<main>
+<section class="wrap hero">
+  <p class="eyebrow">Preparada para Fierro Motor</p>
+  <h1>Así contestaría el WhatsApp de <em>Fierro Motor</em></h1>
+  <p class="lead">Un agente de IA que responde en segundos a quien pregunta por una moto, también de noche y en fin de semana, con la información de tu web, y concierta la visita.</p>
+  <p class="hint"><span class="dot"></span><span><b>Pruébalo:</b> toca una pregunta debajo del chat, como haría un comprador desde el móvil.</span></p>
+</section>
+<div class="wrap scene">
+  <div class="crm" aria-label="CRM a medida de Fierro Motor">
+    <div class="crm-top"><span class="crm-brand">Fierro Motor <span>· CRM a medida</span></span><span class="crm-live">En directo</span></div>
+    <div class="crm-kpis">
+      <div class="crm-kpi"><small>Respondidas por el agente</small><strong id="kOk">0</strong></div>
+      <div class="crm-kpi"><small>Citas reservadas</small><strong id="kCita">0</strong></div>
+      <div class="crm-kpi"><small>Pasadas a tu equipo</small><strong id="kEsc">0</strong></div>
+    </div>
+    <div class="crm-section">
+      <p class="crm-title"><b>Conversaciones de esta visita</b><em>4 sedes</em></p>
+      <table class="crm-table"><thead><tr><th>Hora</th><th>Motivo</th><th class="opt">Detalle</th><th>Estado</th></tr></thead>
+      <tbody id="crmRows"><tr class="crm-empty"><td colspan="4">Aún no hay conversaciones: toca una pregunta en el WhatsApp.</td></tr></tbody></table>
+    </div>
+    <div class="crm-card" id="crmCard" hidden>
+      <div><small>Contacto</small>Laura Gómez (ejemplo)</div>
+      <div><small>Origen</small>WhatsApp · atendido por el agente</div>
+      <div><small>Servicio</small><span data-k="servicio"></span></div>
+      <div><small>Sede</small><span data-k="sede"></span></div>
+      <div><small>Cuándo</small><span data-k="cuando"></span></div>
+      <div><small>Recordatorio</small>El día antes, por WhatsApp</div>
+    </div>
+  </div>
+  <div class="phone" style="--brand:#2563EB">
+    <div class="phone-status" aria-hidden="true"><span id="phoneTime">9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
+    <div class="chat">
+      <div class="chat-head"><span class="chat-avatar" aria-hidden="true">F</span><div class="chat-who"><strong>Fierro Motor</strong><span class="chat-status" id="chatStatus">en línea</span></div></div>
+      <div class="chat-body" id="chatBody" aria-live="polite">
+        <div class="chat-day">Hoy</div>
+        <div class="chat-lock">Los mensajes están cifrados de extremo a extremo.</div>
+        <div class="chat-day">Toca una pregunta de abajo para empezar</div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+      <div class="chat-input" aria-hidden="true"><span>Mensaje</span><i></i></div>
+    </div>
+    <noscript><p style="color:#fff;padding:12px">Activa JavaScript para probar la demo.</p></noscript>
+  </div>
+</div>
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Qué cambia</p>
+  <h2>Lo que cambia en <em>Fierro Motor</em></h2>
+  <div class="grid3">
+    <div class="glass"><h3>Hoy</h3><p>La tienda cierra a las 19:00 entre semana, el sábado a la una y el domingo no abre; el taller, a las 16:00. Quien escribe por la tarde, el sábado o el domingo para pedir una prueba, el precio final de una moto, un recambio o una cita de taller espera hasta el día siguiente, y con 97 modelos nuevos y seis marcas son muchas preguntas parecidas que se repiten cada día.</p></div>
+    <div class="glass"><h3>Con el agente</h3><p>Contesta en segundos a cualquier hora, reparte cada consulta a su sede y reserva sin que nadie tenga que coger el teléfono.</p></div>
+    <div class="glass"><h3>Tu equipo</h3><p>Ve cada conversación en el CRM, con su sede y su motivo, y solo entra en lo que necesita una persona.</p></div>
+  </div>
+  <div class="sedes" aria-label="Sedes"><span>Fierro Motor Tenerife (SYM, MACBOR, QJ MOTOR, KOVE y NIU)</span><span>Suzuki Fierro Tenerife</span><span>Taller Fierro Motor</span><span>Fierro Motor La Palma</span></div>
+</div></section>
+<section class="band cta"><div class="wrap">
+  <h2>¿Lo vemos con <em>tus preguntas</em>?</h2>
+  <p class="lead">Dime a qué hora te viene bien a partir de las 19:00 y te llamo yo: en 30 minutos te enseño cómo quedaría conectado a tu agenda y a tu WhatsApp, con las preguntas que de verdad les hacen tus compradores. Sin compromiso.</p>
+  <div class="btns"><a class="btn btn-primary" href="https://wa.me/34677612799?text=Hola%20Fabrizzio%2C%20he%20visto%20la%20demo%20de%20Fierro%20Motor%20y%20me%20gustar%C3%ADa%20verlo%20con%20m%C3%A1s%20calma." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-ghost" href="mailto:fabrizzio.zelada@zeniapartners.com?subject=Demo%20de%20Fierro%20Motor">Responder por correo</a></div>
+  <p class="note">Demo preparada por Zenia Partners con la información pública de fierromotor.com, consultada en diciembre de 2026. No está conectada a la agenda de Fierro Motor: los huecos y el nombre del comprador son de ejemplo. En el agente real, lo que no sabe lo pasa a una persona de tu equipo.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Zenia Partners · Madrid</span><a href="https://zeniapartners.com/es/">zeniapartners.com</a></div></footer>
+<script type="application/json" id="demo-data">{"nombre": "Fierro Motor", "vertical": "motos", "conversacion": [{"pregunta": "Hola, ¿cuánto cuesta el SYM Jet 14 de 125?", "respuesta": "¡Hola! El SYM Jet 14 LC 125 está a 2.599 € y ahora lleva 5 años de garantía, seguro gratis el primer año (consultar condiciones) y matrícula gratis; solo se suman 50 € de montaje y residuos. Lo puedes llevar con el carnet B de más de 3 años. ¿Quieres pasarte a verlo?", "tipo": "precio"}, {"pregunta": "Tengo carnet de coche, ¿qué scooter tenéis por menos de 2.600 €?", "respuesta": "Con el B de más de 3 años te encajan, por ejemplo, el Suzuki Address 125 (2.199 €), el Suzuki Burgman Street 125 Ex (2.499 €) y el SYM Symphony SR 125 ABS (2.599 €, con top case de serie y matrícula gratis). ¿Lo quieres para ciudad o para hacer kilómetros?", "tipo": "precio"}, {"pregunta": "¿Se puede probar alguna moto antes de comprarla?", "respuesta": "Sí, tenemos tres motos de demostración para probar: el SYM MAXSYM TL 508, el QJ MOTOR FORT 4.0 y el QJ MOTOR MTX 125. Si te interesa otro modelo, el equipo mira si hay unidad para probarlo. ¿Cuál te gustaría probar y qué día te viene bien?", "tipo": "info"}, {"pregunta": "¿Cuánto me quedaría al mes la Suzuki GSX-8S?", "respuesta": "La cuota exacta te la prepara el equipo con tu caso: depende de la entrada y del plazo, y se puede estudiar sin entrada y hasta 10 años. La GSX-8S 2026 está a 7.999 €, más matriculación y montaje. ¿Me dices tu nombre y a qué hora te va bien que te llamen?", "tipo": "derivar"}, {"pregunta": "Necesito unas pastillas de freno para mi Burgman 125 de 2019", "respuesta": "Eso te lo mira el departamento de recambios. Pásame el modelo exacto, el año y, si lo tienes a mano, el número de bastidor, y te mandan el precio y si lo tienen en stock. Si prefieres, escríbeles directamente al WhatsApp de recambios, 610 789 172.", "tipo": "derivar"}, {"pregunta": "Mi moto está en garantía y le hace un ruido raro, ¿qué hago?", "respuesta": "Tráela a nuestro taller oficial, en la Calle Islas Filipinas, 9, que abre de lunes a viernes de 8:00 a 16:00. Dime qué moto es, la matrícula y qué ruido le notas, y te pedimos cita. También puedes escribir al WhatsApp del taller, 600 459 945.", "tipo": "derivar"}, {"pregunta": "¿Tenéis motos de segunda mano?", "respuesta": "Sí, ahora mismo tenemos tres scooters de ocasión: Honda SH MODE 125 de 2022 con 14.446 km (2.799 €), QJ MOTOR LTR 125 de 2025 con 429 km (2.899 €) y SYM JET 14 50cc de 2020 (1.850 €). Todas con 1 año de garantía y traspaso incluido. ¿Te pasas a verlas por la calle Goya?", "tipo": "precio"}, {"pregunta": "¿Abrís el sábado por la tarde?", "respuesta": "El sábado abrimos solo por la mañana, de 10:00 a 13:00. De lunes a viernes, de 8:00 a 19:00, en la C/ Velázquez, 1 y la C/ Goya, 3 de Santa Cruz. ¿Qué moto quieres ver y te la dejamos preparada?", "tipo": "horario"}], "cita_demo": {"pregunta": "Quiero probar el SYM MAXSYM TL 508", "servicio": "prueba del SYM MAXSYM TL 508 (moto de demostración)", "sede": "Fierro Motor Tenerife (C/ Velázquez, 1, Santa Cruz de Tenerife)", "respuesta_intro": "¡Genial! El MAXSYM TL 508 es una de nuestras motos de demostración, así que te lo dejamos preparado para que lo pruebes. Tengo estos huecos:", "chip": "Quiero verla", "horas": ["10:00", "11:00", "12:00"], "dias": [1, 2, 3, 4, 5, 6]}, "ia": true, "piloto": true, "arranque": {"hora": "22:40", "hora_resp": "22:40", "tipo": "precio", "pregunta": "Buenas noches, ¿el QJ MOTOR FORT 4.0 se puede probar? ¿Cuánto cuesta?", "respuesta": "¡Hola! Sí, el QJ MOTOR FORT 4.0 es una de nuestras motos de demostración, así que lo puedes probar con cita. Está a 4.999 € con 6 años de garantía, seguro gratis el primer año (consultar condiciones) y matrícula gratis; solo se suman 50 € de montaje y residuos. Se lleva con el A2. ¿Qué día te viene bien para probarlo?"}}</script>
+<script src="/demo/assets/demo.js?v=5"></script>
+</body>
+</html>

@@ -129,3 +129,6 @@ section.band{border-top:1px solid var(--line);padding:clamp(48px,7vw,88px) 0}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--ink-mute);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+/* 19-dic-2026: display:grid anulaba el atributo hidden y la ficha de cita salía vacía antes de reservar */
+.crm-card[hidden]{display:none}

@@ -178,8 +178,8 @@
 
 
   // 19-dic-2026 (plan de outreach del 14-dic): con «piloto»: true en los datos, la demo arranca sola con una conversación
-  // de la noche (guion de la ficha: «arranque»), enseña el «resumen de la mañana» que le llegaría al dueño y cambia el
-  // botón principal por «Activar mi piloto de 14 días». Sin «piloto», nada de esto se ejecuta (las demás demos no cambian).
+  // de la noche (guion de la ficha: «arranque») y enseña el «resumen de la mañana» que le llegaría al dueño.
+  // Sin «piloto», nada de esto se ejecuta (las demás demos no cambian). Los botones de la página no se tocan (sin oferta de piloto).
   var resumen = null;
   if (D.piloto) {
     var crm = document.querySelector('.crm');
@@ -196,14 +196,6 @@
         '<b>Buenos días. Mientras estabais cerrados: ' + esc(partes.join(', ')) + '.</b> Tienes el detalle de cada una en el CRM.</div>';
     };
     resumen();
-    var btns = document.querySelector('.cta .btns');
-    if (btns) {
-      var a = document.createElement('a'); a.className = 'btn btn-primary'; a.target = '_blank'; a.rel = 'noopener';
-      a.href = 'https://wa.me/34677612799?text=' + encodeURIComponent('Hola Fabrizzio, quiero activar el piloto de 14 días en ' + D.nombre + '.');
-      a.textContent = 'Activar mi piloto de 14 días';
-      var viejo = btns.querySelector('.btn-primary'); if (viejo) viejo.className = 'btn btn-ghost';
-      btns.insertBefore(a, btns.firstChild);
-    }
     var A = D.arranque;
     if (A && A.pregunta && A.respuesta) {
       busy = true;

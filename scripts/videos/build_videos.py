@@ -14,7 +14,7 @@ Cada nicho lleva la duración de su vídeo («seg») y la página a la que enlaz
 19-nov-2026, prueba A/B: una ficha con "variante": "B" lleva SU vídeo (v/media/p/<slug>-<codigo>.mp4 y .jpg, medio minuto,
 el WhatsApp con el nombre del negocio; lo hace «Vídeos por nicho/v2/hacer.py») y otro texto. Las demás no cambian.
 Las páginas generadas desde ese día llevan además el contador de Cloudflare (respaldo si gaia no guarda las reproducciones)."""
-import html
+import html, re
 import json
 import os
 import sys
@@ -229,13 +229,34 @@ def pagina_gratis(p, n, datos, noche, seg, med, og):
 '''
 
 
+def _v3(h, p):
+    """19-dic-2026: vídeo v3 «la oficina de IA» (web real del negocio, WhatsApp, portales, Instagram, agenda, tasación,
+    financiación, seguimiento y CRM; ~58 s, voz). Misma URL y mismos archivos que el v2: cambia el texto de la página y
+    se fuerza la recarga del vídeo con ?v=3. Solo fichas con "video": "v3"."""
+    if p.get('video') != 'v3':
+        return h
+    nombre = html.escape(str(p['nombre']), quote=True)
+    R = [(r'<title>[^<]*</title>', f'<title>La oficina de IA de {nombre} | Zenia</title>'),
+         (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="Lo que haría por {nombre} una oficina de IA: WhatsApp, Instagram, portales, agenda, tasación, financiación y seguimiento.">'),
+         (r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="La oficina de IA de {nombre}">'),
+         (r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="WhatsApp, Instagram, portales, agenda y seguimiento: la oficina de IA de {nombre}.">'),
+         (r'<h1>.*?</h1>', f'<h1>La oficina de IA de <span>{nombre}</span></h1>'),
+         (r'<p class="lead">.*?</p>', '<p class="lead">WhatsApp, Instagram y los portales contestados a cualquier hora, la visita en la agenda, '
+                                      + ('la señal de la reserva, las dudas del viaje' if p.get('nicho') == 'campers' else 'la tasación, la financiación')
+                                      + f' y el seguimiento de quien no vuelve. Lo que haría por {nombre} una oficina de IA, en menos de un minuto.</p>')]
+    for pat, rep in R:
+        h = re.sub(pat, lambda m, rep=rep: rep, h, count=1, flags=re.S)
+    h = re.sub(r'(poster="[^"?]+\.jpg)"', lambda m: m.group(1) + '?v=3"', h, count=1)
+    h = re.sub(r'(src="[^"?]+\.mp4)"', lambda m: m.group(1) + '?v=3"', h, count=1)
+    return h.replace('La conversación del vídeo es de ejemplo.', 'Las conversaciones y cifras del vídeo son de ejemplo.')
+
 def main():
     lista = json.load(open(sys.argv[1], encoding='utf-8'))
     raiz = sys.argv[2] if len(sys.argv) > 2 else '.'
     for p in lista:
         d = os.path.join(raiz, 'v', f"{p['slug']}-{p['codigo']}")
         os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(pagina(p))
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(_v3(pagina(p), p))
     print(len(lista), 'páginas en', os.path.join(raiz, 'v'))
 
 

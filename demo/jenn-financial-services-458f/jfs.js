@@ -128,7 +128,7 @@
       d.documentos.forEach(function (x) {
         if (x.estado === 'received' && prev[x.doc.toLowerCase()] !== 'received') { G.docs++; act(k, x.doc + ' received · saved to the client folder', 'ok'); }
       });
-      if (hadNone) act(k, 'Checklist sent to the client: ' + d.documentos.length + ' documents, with the secure portal link', 'cal');
+      if (hadNone) act(k, 'Checklist sent to the client: ' + d.documentos.length + (d.documentos.length === 1 ? ' document' : ' documents') + ', with the secure portal link', 'cal');
       else if (nuevos.length) act(k, 'Added to checklist: ' + nuevos.map(function (x) { return x.doc; }).join(', '));
       c.docs = d.documentos;
     }

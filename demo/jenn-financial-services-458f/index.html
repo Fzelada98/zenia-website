@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Private demo for Jenn Financial Services · Zenia Partners</title>
+<meta name="description" content="A private demo for Jenn Financial Services: an AI assistant that answers client texts, missed calls and emails, collects documents and books consultations.">
+<meta property="og:title" content="Private demo for Jenn Financial Services">
+<meta property="og:description" content="Text it like a client would. A real AI answers, builds the document checklist and books the consultation.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="jfs.css?v=3">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eceeed460f6d465bba3b970417d5f6b0"}'></script>
+</head>
+<body>
+<header class="wrap top"><a class="wordmark" href="https://zeniapartners.com/">ZENIA</a><small>Private demo<span class="largo"> · Jenn Financial Services</span></small></header>
+<main>
+<section class="wrap hero">
+ <div class="hero-txt">
+  <p class="eyebrow">Prepared for Jenn Financial Services · Seminole, FL</p>
+  <h1>Every client text answered in seconds, <em>all tax season long</em></h1>
+  <p class="lead">An AI assistant on the JFS business line. It answers texts and missed calls in seconds, day or night, builds each client’s document checklist, books the consultation with you and logs everything in your CRM, whether you go with TaxDome, Karbon or Canopy.</p>
+  <p class="hint"><span class="dot"></span><span><b>Try it:</b> you’re the client. Text anything you like, or tap a suggestion. A real AI answers, and the client record fills itself in as you go.</span></p>
+ </div>
+ <aside class="setup" aria-label="Set up for JFS">
+  <p class="k">Set up for JFS</p>
+  <ul>
+   <li><span>Services it knows</span><b>Tax preparation &amp; planning · Bookkeeping · Payroll · Financial consulting</b></li>
+   <li><span>Your packages</span><b>Strategic Tax Blueprint $99 · SecureTax Solutions $149 · Precision Audit Solutions $199</b></li>
+   <li><span>Where</span><b>Seminole, FL · phone, Zoom &amp; client portal</b></li>
+   <li><span>Channels</span><b>Texts (most of your clients) · missed calls · email</b></li>
+  </ul>
+ </aside>
+</section>
+
+<div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Demo scenarios">
+    <button class="tab" role="tab" aria-selected="true" data-k="text"><span class="n">1</span><span><b>A client texts you</b><small>Live: type anything</small></span></button>
+    <button class="tab" role="tab" aria-selected="false" data-k="call"><span class="n">2</span><span><b>You miss a call</b><small>Texted back in seconds</small></span></button>
+    <button class="tab" role="tab" aria-selected="false" data-k="email"><span class="n">3</span><span><b>An email comes in</b><small>Answered and logged</small></span></button>
+  </div>
+</div>
+
+<div class="wrap scene">
+  <section class="crm" aria-label="Client workspace">
+    <div class="crm-top">
+      <span class="crm-brand"><span class="mk">JFS</span>Client workspace <span>· tax season 2027</span></span>
+      <span class="sync"><span class="live">Live</span><span class="hide-sm">Synced to</span>
+        <span class="seg" role="group" aria-label="CRM"><button type="button" aria-pressed="true" data-crm="TaxDome">TaxDome</button><button type="button" aria-pressed="false" data-crm="Karbon">Karbon</button><button type="button" aria-pressed="false" data-crm="Canopy">Canopy</button></span></span>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><small>Avg. reply time</small><strong id="kTime">–</strong></div>
+      <div class="kpi"><small>Messages answered</small><strong id="kAns">0</strong></div>
+      <div class="kpi"><small>Documents received</small><strong id="kDocs">0</strong></div>
+      <div class="kpi"><small>Booked · flagged for you</small><strong id="kBook">0 · 0</strong></div>
+    </div>
+    <div class="crm-body">
+      <div class="col">
+        <p class="lbl">Client <em id="srcTag">Text message</em></p>
+        <div class="client"><span class="av" id="cAv">?</span><span><b id="cName">New contact</b><small id="cPhone">(727) 555-0148</small></span></div>
+        <dl class="facts">
+          <dt>Needs</dt><dd id="cSvc" class="empty">Waiting for the first message</dd>
+          <dt>Situation</dt><dd id="cSit" class="empty">The assistant fills this in</dd>
+          <dt id="pipeLbl">Pipeline</dt><dd id="pipeName">Individual tax return 2026</dd>
+        </dl>
+        <div class="stages" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="stage-names"><span>New</span><span>Intake</span><span>Docs requested</span><span>Docs in</span><span>Booked</span></div>
+        <p class="lbl">Document checklist <em id="docsWhere">Client folder › 2026 return</em></p>
+        <ul class="docs" id="docs"><li class="empty">Builds itself as soon as the client explains their situation.</li></ul>
+        <div class="flag" id="flag"><b>Needs you · Jenn calls the client</b><small id="flagWhy"></small></div>
+        <div class="appt" id="appt"><b id="apptWhen"></b><small id="apptWho"></small><br><small>Reminder texts the day before and 1 hour before.</small></div>
+      </div>
+      <div class="col">
+        <p class="lbl">Activity <em>today</em></p>
+        <ul class="acts" id="acts"><li class="empty">Every message, file and booking shows up here.</li></ul>
+      </div>
+    </div>
+    <div class="crm-foot" id="crmFoot">Contacts, documents and stages are written to TaxDome automatically. You only step in when the assistant flags something for you.</div>
+  </section>
+
+  <div class="phone" aria-label="Client phone">
+    <div class="island" aria-hidden="true"></div>
+    <div class="status" aria-hidden="true"><span id="clock">9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
+    <div class="screen">
+      <div class="ios-head"><span class="back" aria-hidden="true">‹</span><span class="ios-av">JFS</span><span class="ios-name">Jenn Financial Services</span><span class="ios-sub" id="chan">Text Message · SMS</span></div>
+      <div class="thread on" id="t-text" aria-live="polite">
+        <div class="sys"><b>Text Message</b><br>Today</div>
+        <div class="note-demo">Demo: names, numbers and times are examples.</div>
+      </div>
+      <div class="thread" id="t-call" aria-live="polite"></div>
+      <div class="thread" id="t-email" aria-live="polite"></div>
+      <div class="chips" id="chips" role="group" aria-label="Suggested messages"></div>
+      <div class="bar">
+        <button class="plus" id="plus" type="button" aria-label="Attach a document">+</button>
+        <div class="attmenu" id="attmenu" role="menu"></div>
+        <label class="field"><input id="inp" type="text" maxlength="500" placeholder="Text Message" aria-label="Type a message" autocomplete="off"><button class="send" id="send" type="button" aria-label="Send" disabled><svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" d="M12 4l7 7-1.4 1.4L13 7.8V20h-2V7.8l-4.6 4.6L5 11z"/></svg></button></label>
+      </div>
+      <div class="overlay" id="overlay" aria-hidden="true"><div class="sub">incoming call…</div><div class="who">(727) 555-0193</div><div class="sub">Jenn is with a client</div><div class="ring"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div></div>
+    </div>
+    <noscript><p style="color:#fff;padding:12px">Turn on JavaScript to try the demo.</p></noscript>
+  </div>
+  <p class="below">The client record below updates with every message ↓</p>
+</div>
+
+<section class="band"><div class="wrap morning">
+  <div>
+    <p class="eyebrow">Every morning at 8:00</p>
+    <h2>One text tells you <em>what happened overnight</em></h2>
+    <p class="lead">No inbox to dig through. The assistant handles the routine questions, chases the missing documents and books the consultations. You get a short summary, and only the things that truly need you.</p>
+    <p class="lead" style="font-size:1rem">This summary is built from what you just did in the demo.</p>
+  </div>
+  <div class="lock" aria-label="Morning summary">
+    <div class="clock">8:00</div>
+    <div class="date" id="mDate">Tuesday, December 22</div>
+    <div class="notif"><div class="nh"><b>JFS Assistant</b><span>now</span></div><span id="morning">Good morning, Jenn. Try the demo above and your summary shows up here.</span></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Your CRM, your choice</p>
+  <h2>Works the same with <em>TaxDome, Karbon or Canopy</em></h2>
+  <p class="lead">You’re trying Karbon and looking at TaxDome and Canopy. Pick the one that fits you. The assistant sits on top and keeps it up to date.</p>
+  <div class="grid3">
+    <div class="glass"><p class="k">TaxDome</p><h3>Portal-first</h3><p>The assistant creates the contact, texts the client their portal link, files what they send into the client’s folder and moves the job along your pipeline.</p></div>
+    <div class="glass"><p class="k">Karbon</p><h3>Workflow-first</h3><p>Every text and email lands on the client’s timeline, the work item is created with the checklist, and anything flagged becomes a task for you.</p></div>
+    <div class="glass"><p class="k">Canopy</p><h3>All-in-one</h3><p>Contact, documents and engagement stay up to date, so when you open the client file everything is already there.</p></div>
+  </div>
+  <p class="note">How it connects depends on each platform’s integrations. Before going live we set it up with you on the CRM you choose and test it with real cases.</p>
+</div></section>
+
+<section class="band"><div class="wrap grid2" style="margin-top:0;align-items:start">
+  <div>
+    <p class="eyebrow">Built for a tax practice</p>
+    <h2>What it <em>never</em> does</h2>
+    <p class="lead">Your clients trust you with their finances. The assistant is set up so it can’t put that at risk.</p>
+  </div>
+  <ul class="checks">
+    <li><b>No tax advice.</b> Whether a credit applies or how big the refund will be is your call. It books the conversation with you.</li>
+    <li><b>No sensitive data by text.</b> If a client tries to text an SSN or bank number, it asks them not to and sends the secure portal link.</li>
+    <li><b>IRS letters, audits and payment issues go straight to you,</b> with the client’s best time to call.</li>
+    <li><b>It never pretends to be you.</b> If someone asks, it says it’s your virtual assistant and that you review every return.</li>
+    <li><b>You see everything.</b> Every conversation is in the CRM, and you can take over any chat at any moment.</li>
+  </ul>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <p class="eyebrow">Next step</p>
+  <h2>Want it on your number <em>before tax season starts</em>?</h2>
+  <p class="lead">On a 30-minute call I’ll show you how it plugs into the CRM you pick, and we set it up with your real hours, prices and checklist. Tell me what time works for you and I’ll call you.</p>
+  <div class="btns"><a class="btn btn-primary" href="https://wa.me/34677612799?text=Hi%20Fabrizzio%2C%20I%20just%20tried%20the%20JFS%20demo.%20Let%27s%20talk!" target="_blank" rel="noopener">Message me on WhatsApp</a><a class="btn btn-ghost" href="mailto:fabrizzio.zelada@zeniapartners.com?subject=JFS%20demo">Reply by email</a></div>
+  <p class="note">Demo prepared by Zenia Partners for Jenn Financial Services with the public information from jennfinancialservices.com and your JFS profile. It isn’t connected to your phone line or your CRM: client names, phone numbers, hours and appointment times are examples. In the real setup the assistant uses your hours, prices and document list, and anything it doesn’t know goes to you.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Zenia Partners</span><a href="https://zeniapartners.com/">zeniapartners.com</a></div></footer>
+<script src="jfs.js?v=3"></script>
+</body>
+</html>

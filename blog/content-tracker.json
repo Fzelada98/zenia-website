@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-10",
+  "lastRun": "2026-12-24",
   "posts": [
     {
       "slug": "mensajes-masivos-por-whatsapp-business-api",
@@ -5435,6 +5435,15 @@
       "cluster": "compraventas",
       "status": "published",
       "date": "2026-12-10",
+      "source": "nicho"
+    },
+    {
+      "slug": "whatsapp-autoescuela-alumnos-que-no-contestas",
+      "keyword": "whatsapp autoescuela alumnos que no contestas",
+      "tier": 1,
+      "cluster": "autoescuelas",
+      "status": "published",
+      "date": "2026-12-24",
       "source": "nicho"
     }
   ]

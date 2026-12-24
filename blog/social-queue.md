@@ -12056,3 +12056,17 @@ Write-up: https://zeniapartners.com/blog/whatsapp-compraventa-coches-fuera-de-ho
 #AIAgents #WhatsAppBusinessAPI #Automotive #SystemsIntegration
 
 ---
+
+## 2026-12-24 - WhatsApp agent for driving schools: architecture notes
+
+Most driving schools answer WhatsApp inquiries hours late, because the person at the front desk is also the one handling payments and the DGT paperwork. We build the first-response layer as an agent, not a script.
+
+Architecture: WhatsApp Business Platform (Meta Cloud API) webhook, an LLM with retrieval over the school's own website as the only source of truth, a calendar integration for visit slots, and a handoff queue that passes the full transcript to a human when confidence is low or the topic is out of scope (exam dates, refunds, complaints).
+
+Design constraints: answers must trace to published content, the agent never invents prices, and coexistence mode keeps the school's existing number usable in the Business app. Median first response is in seconds; we track time-to-first-response and visits booked per week as the two core metrics.
+
+Write-up (in Spanish): https://zeniapartners.com/blog/whatsapp-autoescuela-alumnos-que-no-contestas.html
+
+#AI #WhatsAppAPI #LLM #softwareengineering
+
+---

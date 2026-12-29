@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-24",
+  "lastRun": "2026-12-29",
   "posts": [
     {
       "slug": "mensajes-masivos-por-whatsapp-business-api",
@@ -5444,6 +5444,15 @@
       "cluster": "autoescuelas",
       "status": "published",
       "date": "2026-12-24",
+      "source": "nicho"
+    },
+    {
+      "slug": "whatsapp-academia-consultas-matricula",
+      "keyword": "whatsapp academia consultas matricula",
+      "tier": 1,
+      "cluster": "academias",
+      "status": "published",
+      "date": "2026-12-29",
       "source": "nicho"
     }
   ]

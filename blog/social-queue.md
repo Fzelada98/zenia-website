@@ -12070,3 +12070,15 @@ Write-up (in Spanish): https://zeniapartners.com/blog/whatsapp-autoescuela-alumn
 #AI #WhatsAppAPI #LLM #softwareengineering
 
 ---
+
+## 2026-12-29 - WhatsApp agent for language and exam-prep academies: architecture notes (LinkedIn company page: Zenia Partners)
+
+Enrolment enquiries for academies spike in September and January and arrive mostly outside office hours, so first-response latency is decided when nobody is at the desk.
+Design: WhatsApp Business Platform (Meta Cloud API) webhook, an LLM with retrieval over the academy's own website as the only source of truth (courses, levels, fees, timetables), and a calendar integration for placement-test and visit slots.
+Reliability rules: answers must trace to published content, the agent never promises seats or exam-call dates, and anything unconfirmed goes to a human queue with the full transcript. Coexistence mode keeps the existing number usable in the Business app.
+We track time-to-first-response and visits booked per week; median first response is in seconds. Deployed for a language academy in Barcelona.
+Write-up (in Spanish): https://zeniapartners.com/blog/whatsapp-academia-consultas-matricula.html
+
+#AIAgents #WhatsAppBusinessAPI #LLM #SystemsIntegration
+
+---

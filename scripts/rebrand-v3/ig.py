@@ -188,7 +188,7 @@ CSS = '''
 .ig-b .btn{min-height:56px;font-size:17.5px;padding:0 16px}.ig-b .wa{background:#25D366;color:#fff;padding:0}.ig-b .wa svg{width:28px;height:28px}
 @media (min-width:601px) and (max-width:899px){.esc{max-width:none;margin-top:-30px}}
 .nav .brand{padding:7px 0}
-@media (min-width:620px){.gr{grid-template-columns:repeat(4,1fr);gap:34px 18px}.pb .re{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px}.ot{grid-template-columns:repeat(3,1fr);gap:28px}.ot strong{font-size:clamp(38px,5.4vw,76px);white-space:nowrap}.pl{grid-template-columns:1fr 1fr}.px ol{grid-template-columns:repeat(3,1fr)}.id ul{grid-template-columns:1fr 1fr}.cen .btn{width:auto}.ig-c li{width:120px}}
+@media (min-width:620px){.gr{grid-template-columns:repeat(4,1fr);gap:34px 18px}.pb .re{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px}.ot{grid-template-columns:repeat(2,1fr);gap:28px}.ot strong{font-size:clamp(38px,6.4vw,92px);white-space:nowrap}.pl{grid-template-columns:1fr 1fr}.px ol{grid-template-columns:repeat(3,1fr)}.id ul{grid-template-columns:1fr 1fr}.cen .btn{width:auto}.ig-c li{width:120px}}
 @media (min-width:900px){
 .ig-h{min-height:min(calc(100svh - 68px),56.25vw);display:grid;align-items:center}
 .ig-t{padding-top:0;padding-bottom:40px;width:100%}.ig-t>*{max-width:46%}.ig-t h1{font-size:clamp(50px,5vw,80px);max-width:54%}.ig-t .ig-l{font-size:clamp(18px,1.5vw,23px);margin-top:22px}
@@ -272,7 +272,7 @@ JS = r'''
     manda({kind:'qualify',src:'demo-form',brand:window.__sector?D.n[window.__sector][0]:'Otro',model:'Ver mi demo',contact:tel.value.trim().slice(0,120),city:(neg+(ex?' · '+ex:'')).slice(0,120),year:red==='ig'?'Instagram':'TikTok'});
     ev('generate_lead',{method:red+'_bio'});pon(neg);
     $$('#p1,#p2,#pf').forEach(function(x){x.hidden=true});$$('.hecho').forEach(function(x){x.hidden=false});$('.ig-b').classList.remove('on');window.__hecho=true;
-    (f.id==='pf'?$('.fin .hecho'):$('.ig-h .hecho')).focus();
+    var listo=f.id==='pf'?$('.fin .hecho'):$('.ig-h .hecho');listo.focus({preventScroll:true});listo.scrollIntoView({block:'center',behavior:quieto?'auto':'smooth'});
   }
   $('#p1').addEventListener('submit',function(e){e.preventDefault();var i=this.elements.negocio;if(i.value.trim().length<2){falta(this,'Escribe el nombre de tu negocio.',i);return}
     falta(this,'');clearTimeout(tmp);pon(i.value,i);this.hidden=true;$('#p2').hidden=false;ev('demo_paso_1',{source:red+'_bio'});$('#p2').elements.contacto.focus({preventScroll:ancho})});
@@ -296,6 +296,24 @@ def escena():
 
 def aviso(sala, tit, txt, hora, on=False):
     return f'<div{" class=on" if on else ""}><div class="av-i"><i><img src="{A}/sala-{sala}.webp" alt="" loading="lazy" width="640" height="640"></i><div><b>{E(tit)}</b><span>{E(txt)}</span></div><time>{hora}</time></div></div>'
+
+
+GWB_CSS = '''
+.gw{margin-top:56px}.gw-m{position:relative;overflow:hidden;border-radius:24px;background:#0a0a0a;aspect-ratio:390/676;max-width:430px;margin:0 auto;box-shadow:0 0 0 1px rgba(255,255,255,.13)}
+.gw-v{position:absolute;left:0;top:5.917%;width:100%;height:68.67%;object-fit:cover}.gw-c{position:absolute;left:0;top:0;width:100%;height:auto}
+.gw-t{margin-top:22px}.gw-t b{display:block;font-size:16px;color:var(--sky);margin-top:10px}.gw-t span{display:block;font-size:17.5px;line-height:1.45;color:var(--ink-soft);margin-top:4px;max-width:46ch}.gw-t a{display:inline-block;margin-top:14px;padding:6px 0;font-weight:700}
+@media (min-width:900px){.gw{margin-top:84px}.gw-m{aspect-ratio:1440/680;max-width:none}.gw-v{left:4%;top:0;height:132.35%}.gw-t{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 44px;align-items:center;margin-top:30px}.gw-t b{margin-top:0}}
+'''
+GWB_JS = r'''
+(function(){var m=document.querySelector('.gw-m');if(!m||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||(navigator.connection&&navigator.connection.saveData)||!('IntersectionObserver' in window))return;var v=null;
+new IntersectionObserver(function(x){if(x[0].isIntersecting){if(!v){v=document.createElement('video');v.className='gw-v';v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.src='/assets/ig/gwb-web-'+(matchMedia('(min-width:900px)').matches?'ancho':'movil')+'.mp4';v.style.opacity=0;v.addEventListener('playing',function(){v.style.opacity=1});m.insertBefore(v,m.querySelector('.gw-p').nextSibling)}var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(v)v.pause()},{rootMargin:'200px 0px'}).observe(m)})();
+'''
+
+
+def caso_gwb(cifra, titulo, texto, utm):
+    """La portada nueva de Global Watch Buyers en movimiento: la película del reloj con la web de verdad encima (captura sin fondo)."""
+    return f'''<div class="gw"><div class="gw-m" role="img" aria-label="La portada nueva de Global Watch Buyers, con un reloj de oro en 3D que se abre pieza a pieza"><picture class="gw-p"><source media="(min-width:900px)" srcset="{A}/gwb-web-ancho.jpg"><img class="gw-v" src="{A}/gwb-web-movil.jpg" alt="" loading="lazy" width="640" height="768"></picture><picture><source media="(min-width:900px)" srcset="{A}/gwb-web-ancho-capa.webp"><img class="gw-c" src="{A}/gwb-web-movil-capa.webp" alt="" loading="lazy" width="780" height="1400"></picture></div>
+<div class="gw-t"><strong>{cifra}</strong><div><b>{titulo}</b><span>{texto}</span></div><a href="https://globalwatchbuyers.com/es?utm_source={utm}&amp;utm_medium=zenia&amp;utm_campaign=caso" target="_blank" rel="noopener">Ver su web</a></div></div>'''
 
 
 def pagina(red):
@@ -342,7 +360,7 @@ def pagina(red):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/assets/z3/z3.css?v={V}">
-<style>{CSS}{css_c}</style>
+<style>{CSS}{GWB_CSS}{css_c}</style>
 <script>document.documentElement.classList.replace("nojs","js")</script>
 </head>
 <body>
@@ -379,7 +397,8 @@ def pagina(red):
 <section class="pb f-black sec" id="pruebas" aria-labelledby="h-pb"><div class="w">
 <h2 id="h-pb" data-r>Ya mueve negocios de verdad.</h2>
 <div class="re"><img src="{A}/reel-gimnasio.webp" alt="El vídeo del gimnasio para arreglar tu coche" loading="lazy" width="720" height="900" data-r><div data-r="2"><strong>+1 millón</strong><p>de reproducciones en Instagram con un solo vídeo, el del gimnasio para arreglar tu coche. También lo hicimos con IA, en casa.</p></div></div>
-<ul class="ot"><li data-r><strong>2 M$</strong><b>Throwin’ Salt</b><span>en relojes de lujo publicados en eBay desde un WhatsApp.</span></li><li data-r="2"><strong>33 países</strong><b>Global Watch Buyers</b><span>desde los que escriben vendedores de relojes de lujo, a cualquier hora.</span></li><li data-r="3"><strong>525.000 €</strong><b>Migrafácil</b><span>de demanda que nadie atendía, encontrada al leer 941 comentarios con IA. No son ventas.</span></li></ul>
+{caso_gwb('33 países', 'Global Watch Buyers', 'Su web nueva, montada por nosotros. El reloj es 3D y se abre pieza a pieza. Le escriben vendedores de relojes de lujo de 33 países, a cualquier hora.', 'instagram' if ig else 'tiktok')}
+<ul class="ot"><li data-r><strong>2 M$</strong><b>Throwin’ Salt</b><span>en relojes de lujo publicados en eBay desde un WhatsApp.</span></li><li data-r="2"><strong>525.000 €</strong><b>Migrafácil</b><span>de demanda que nadie atendía, encontrada al leer 941 comentarios con IA. No son ventas.</span></li></ul>
 <p class="ig-n" style="margin-top:34px"><a href="/es/casos.html">Ver cada caso con sus cifras</a></p></div></section>
 <section class="px f-bone sec" id="precio" aria-labelledby="h-px"><div class="w">
 <h2 id="h-px" data-r>Primero la pruebas. Luego decides.</h2>
@@ -408,7 +427,7 @@ def pagina(red):
 <div class="ig-b"><a class="btn b-luz" href="#demo">Pide tu demo en 48 h{ARR}</a><a class="btn wa" href="{wa}" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-directo>{WA_ICO}</a></div>
 <!-- Cada solicitud y cada clic a WhatsApp se registran con la página de origen (/ig o /tiktok, más ?p=… si lo hay) en el registro de leads de Zenia. -->
 <script type="application/json" id="ig-data">{datos}</script>
-<script>{JS}</script>
+<script>{JS}{GWB_JS}</script>
 <script src="/assets/z3/z3.js?v={V}" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "eceeed460f6d465bba3b970417d5f6b0"}}'></script>
 </body>

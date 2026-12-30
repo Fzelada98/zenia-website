@@ -104,10 +104,12 @@ def nombres():
          ('Throwin’ Salt Co.', '/assets/z3/ts-logo.png', 'High-end watches · USA', CASO_EN['ts']),
          ('Migrafácil', '/cases/img/migrafacil-mark.png', 'Study and work in Europe', CASO_EN['mf']),
          ('Croian & Hein', '/cases/img/croian-mark.svg', 'Rare wines · Switzerland', CASO_EN['ch']),
-         ('Cicero', '/cases/img/cicero-mark.svg', 'Public affairs with AI', CASO_EN['ci'])]
-    li = ''.join(f'<a class="cli" href="{u}"><img src="{src}" alt="" height="56" loading="lazy"><span><b>{E(n)}</b><em>{E(d)}</em></span></a>' for n, src, d, u in t)
+         ('Cicero', '/cases/img/cicero-mark.svg', 'Public affairs with AI', CASO_EN['ci']),
+         ('28 Timepieces', '/assets/z3/28tp-logo.png', 'Luxury watches · Bolivia', '')]
+    # sin ficha de caso todavía (u vacío) = recuadro sin enlace
+    li = ''.join((f'<a class="cli" href="{u}">' if u else '<div class="cli">') + f'<img src="{src}" alt="" height="56" loading="lazy"><span><b>{E(n)}</b><em>{E(d)}</em></span>' + ('</a>' if u else '</div>') for n, src, d, u in t)
     return f'''<section class="clientes f-navy" aria-labelledby="h-cli"><div class="w">
-<h2 id="h-cli" class="cli-h">Businesses already working with systems built by Zenia</h2>
+<h2 id="h-cli" class="cli-h">Businesses that work with Zenia</h2>
 <div class="cli-row">{li}</div></div></section>
 '''
 

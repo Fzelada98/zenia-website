@@ -85,10 +85,12 @@ def nombres():
          ('Throwin’ Salt Co.', '/assets/z3/ts-logo.png', 'Relojes de alta gama · EE. UU.', '/es/caso-throwin-salt-gaia.html'),
          ('Migrafácil', '/cases/img/migrafacil-mark.png', 'Estudiar y trabajar en Europa', '/es/caso-migrafacil.html'),
          ('Croian & Hein', '/cases/img/croian-mark.svg', 'Vinos raros · Suiza', '/es/caso-croian-hein.html'),
-         ('Cicero', '/cases/img/cicero-mark.svg', 'Asuntos públicos con IA', '/es/caso-cicero.html')]
-    li = ''.join(f'<a class="cli" href="{u}"><img src="{src}" alt="" height="56" loading="lazy"><span><b>{E(n)}</b><em>{E(d)}</em></span></a>' for n, src, d, u in t)
+         ('Cicero', '/cases/img/cicero-mark.svg', 'Asuntos públicos con IA', '/es/caso-cicero.html'),
+         ('28 Timepieces', '/assets/z3/28tp-logo.png', 'Relojes de lujo · Bolivia', '')]
+    # sin ficha de caso todavía (u vacío) = recuadro sin enlace
+    li = ''.join((f'<a class="cli" href="{u}">' if u else '<div class="cli">') + f'<img src="{src}" alt="" height="56" loading="lazy"><span><b>{E(n)}</b><em>{E(d)}</em></span>' + ('</a>' if u else '</div>') for n, src, d, u in t)
     return f'''<section class="clientes f-navy" aria-labelledby="h-cli"><div class="w">
-<h2 id="h-cli" class="cli-h">Negocios que ya trabajan con sistemas montados por Zenia</h2>
+<h2 id="h-cli" class="cli-h">Negocios que trabajan con Zenia</h2>
 <div class="cli-row">{li}</div></div></section>
 '''
 

@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-29",
+  "lastRun": "2026-12-31",
   "posts": [
     {
       "slug": "mensajes-masivos-por-whatsapp-business-api",
@@ -5453,6 +5453,15 @@
       "cluster": "academias",
       "status": "published",
       "date": "2026-12-29",
+      "source": "nicho"
+    },
+    {
+      "slug": "whatsapp-taller-citas-presupuestos",
+      "keyword": "whatsapp taller citas presupuestos",
+      "tier": 1,
+      "cluster": "talleres",
+      "status": "published",
+      "date": "2026-12-31",
       "source": "nicho"
     }
   ]

@@ -12082,3 +12082,15 @@ Write-up (in Spanish): https://zeniapartners.com/blog/whatsapp-academia-consulta
 #AIAgents #WhatsAppBusinessAPI #LLM #SystemsIntegration
 
 ---
+
+## 2026-12-31 - WhatsApp agent for auto repair shops: architecture notes (LinkedIn company page: Zenia Partners)
+
+A workshop's phone rings when nobody can answer it: hands in an engine bay, car on the lift. First-response latency is decided by that, not by staffing.
+Design: WhatsApp Business Platform (Meta Cloud API) webhook, an LLM with retrieval over the shop's own website and price list as the only source of truth, and a calendar integration that offers real slots.
+Reliability rules: prices come only from the published tariff and are returned as estimates, the agent never diagnoses a fault from a message, and anything unconfirmed goes to a human queue with the full transcript. Outbound notices (car ready, inspection reminders) use Meta-approved templates and only for opted-in customers. Coexistence mode keeps the existing number usable in the Business app.
+We track time-to-first-response and appointments booked per week; median first response is in seconds.
+Write-up (in Spanish): https://zeniapartners.com/blog/whatsapp-taller-citas-presupuestos.html
+
+#AIAgents #WhatsAppBusinessAPI #LLM #SystemsIntegration
+
+---

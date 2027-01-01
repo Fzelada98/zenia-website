@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Demo para Rueda Store · Zenia Partners</title>
+<meta name="description" content="Demo privada: así contestaría el WhatsApp de Rueda Store un agente de IA.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/assets/demo.css?v=1">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eceeed460f6d465bba3b970417d5f6b0"}'></script>
+<style>.precio-dia{align-self:center;width:94%;background:#ffd666;color:#1a1400;border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.35;margin:4px 0;animation:pop .22s ease-out}
+.precio-dia small{display:block;font-size:13px;margin-bottom:4px}.precio-dia b{display:block;font-weight:700}.precio-dia form{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:10px 0 0}
+.precio-dia label{font-size:13px;flex:1 1 110px}.precio-dia label span{display:flex;align-items:center;gap:6px;font-size:16px;font-weight:700}
+.precio-dia input{width:100%;min-width:0;height:44px;border:1px solid #7a5d00;border-radius:8px;background:#fff;color:#1a1400;font:inherit;font-size:16px;padding:0 10px}
+.precio-dia button{height:44px;border:0;border-radius:8px;background:#1a1400;color:#fff;font:inherit;font-weight:700;padding:0 16px;cursor:pointer}.precio-dia button:focus-visible,.precio-dia input:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.precio-dia.hecho{width:auto;padding:4px 12px;border-radius:8px}.precio-dia.hecho small{margin:0}@media (prefers-reduced-motion:reduce){.precio-dia{animation:none}}</style>
+</head>
+<body>
+<header class="wrap top"><a class="wordmark" href="https://zeniapartners.com/es/">ZENIA</a><small>Demo privada<span class="largo"> para Rueda Store</span></small></header>
+<main>
+<section class="wrap hero">
+  <p class="eyebrow">Preparada para Rueda Store</p>
+  <h1>Así contestaría el WhatsApp de <em>Rueda Store</em></h1>
+  <p class="lead">Pregunta la medida, la marca y el coche a cualquier hora. Tú solo escribes el precio del día: el agente se lo manda al cliente y le da la cita.</p>
+  <p class="hint"><span class="dot"></span><span><b>Pruébalo:</b> toca una pregunta debajo del chat, como haría un cliente desde el móvil.</span></p>
+</section>
+<div class="wrap scene">
+  <div class="crm" aria-label="CRM a medida de Rueda Store">
+    <div class="crm-top"><span class="crm-brand">Rueda Store <span>· CRM a medida</span></span><span class="crm-live">En directo</span></div>
+    <div class="crm-kpis">
+      <div class="crm-kpi"><small>Respondidas por el agente</small><strong id="kOk">0</strong></div>
+      <div class="crm-kpi"><small>Citas reservadas</small><strong id="kCita">0</strong></div>
+      <div class="crm-kpi"><small>Pasadas a tu equipo</small><strong id="kEsc">0</strong></div>
+    </div>
+    <div class="crm-section">
+      <p class="crm-title"><b>Conversaciones de esta visita</b><em>ruedastore.com</em></p>
+      <table class="crm-table"><thead><tr><th>Hora</th><th>Motivo</th><th class="opt">Detalle</th><th>Estado</th></tr></thead>
+      <tbody id="crmRows"><tr class="crm-empty"><td colspan="4">Aún no hay conversaciones: toca una pregunta en el WhatsApp.</td></tr></tbody></table>
+    </div>
+    <div class="crm-card" id="crmCard" hidden>
+      <div><small>Contacto</small>Laura Gómez (ejemplo)</div>
+      <div><small>Origen</small>WhatsApp · atendido por el agente</div>
+      <div><small>Servicio</small><span data-k="servicio"></span></div>
+      <div><small>Sede</small><span data-k="sede"></span></div>
+      <div><small>Cuándo</small><span data-k="cuando"></span></div>
+      <div><small>Recordatorio</small>El día antes, por WhatsApp</div>
+    </div>
+  </div>
+  <div class="phone" style="--brand:#2563EB">
+    <div class="phone-status" aria-hidden="true"><span id="phoneTime">9:41</span><span><svg viewBox="0 0 16 12"><path fill="currentColor" d="M0 9h2v3H0zM4 6h2v6H4zM8 3h2v9H8zM12 0h2v12h-2z"/></svg><svg viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="currentColor"/></svg></span></div>
+    <div class="chat">
+      <div class="chat-head"><span class="chat-avatar" aria-hidden="true">R</span><div class="chat-who"><strong>Rueda Store</strong><span class="chat-status" id="chatStatus">en línea</span></div></div>
+      <div class="chat-body" id="chatBody" aria-live="polite">
+        <div class="chat-day">Hoy</div>
+        <div class="chat-lock">Los mensajes están cifrados de extremo a extremo.</div>
+        <div class="chat-day">Toca una pregunta de abajo para empezar</div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+      <div class="chat-input" aria-hidden="true"><span>Mensaje</span><i></i></div>
+    </div>
+    <noscript><p style="color:#fff;padding:12px">Activa JavaScript para probar la demo.</p></noscript>
+  </div>
+</div>
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Qué cambia</p>
+  <h2>Lo que cambia en <em>Rueda Store</em></h2>
+  <div class="grid3">
+    <div class="glass"><h3>Hoy</h3><p>Casi todos escriben para pedir precio, y el precio cambia cada semana. Hay que parar, preguntar la medida, la marca y el coche, mirarlo y contestar. Y después, buscar hueco para la cita.</p></div>
+    <div class="glass"><h3>Con el agente</h3><p>Pregunta lo que falta a cualquier hora y te deja la consulta lista. Tú contestas con un número y él se encarga del resto: el total, la cita y el recordatorio.</p></div>
+    <div class="glass"><h3>Tu equipo</h3><p>Ves todas las consultas en una lista, con su medida y su coche, y sabes a cuáles les falta tu precio.</p></div>
+  </div>
+  
+</div></section>
+<section class="band cta"><div class="wrap">
+  <h2>¿Lo vemos con <em>tus preguntas</em>?</h2>
+  <p class="lead">Dime a qué hora te viene bien a partir de las 19:00 y te llamo yo: en 30 minutos te enseño cómo quedaría conectado a tu agenda y a tu WhatsApp, con las preguntas que de verdad les hacen tus clientes. Sin compromiso.</p>
+  <div class="btns"><a class="btn btn-primary" href="https://wa.me/34677612799?text=Hola%20Fabrizzio%2C%20he%20visto%20la%20demo%20de%20Rueda%20Store%20y%20me%20gustar%C3%ADa%20verlo%20con%20m%C3%A1s%20calma." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-ghost" href="mailto:fabrizzio.zelada@zeniapartners.com?subject=Demo%20de%20Rueda%20Store">Responder por correo</a></div>
+  <p class="note">Demo preparada por Zenia Partners con la información pública de ruedastore.com, consultada en enero de 2027. No está conectada a la agenda de Rueda Store: los huecos y el nombre del cliente son de ejemplo. En el agente real, el aviso del precio te llegaría a tu WhatsApp, y lo que no sabe lo pasa a una persona de tu equipo.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Zenia Partners · Madrid</span><a href="https://zeniapartners.com/es/">zeniapartners.com</a></div></footer>
+<script type="application/json" id="demo-data">{"nombre": "Rueda Store", "vertical": "taller", "conversacion": [{"pregunta": "¿Cuánto me salen 4 Hankook 205/55 R16 para un Seat León?", "respuesta": "Apuntado: 4 Hankook 205/55 R16 para un Seat León. Te paso el precio de hoy en un momento.", "tipo": "precio"}, {"pregunta": "No sé la medida de mis ruedas", "respuesta": "Está en el lateral del neumático, algo como 205/55 R16. Si no la ves clara, mándanos una foto. ¿Qué coche es?", "tipo": "info"}, {"pregunta": "¿Qué lleva el cambio de aceite?", "respuesta": "El aceite que pide el fabricante de tu coche y, de regalo, una revisión básica de más de 30 puntos de seguridad. ¿Qué coche es?", "tipo": "info"}, {"pregunta": "Mi coche es de renting, ¿me atendéis?", "respuesta": "Sí, trabajamos con las principales compañías. ¿Cuál es la tuya y qué necesitas? Así miramos la cobertura antes de que vengas.", "tipo": "info"}], "cita_demo": {"pregunta": "Quiero cita para cambiar las ruedas", "servicio": "cambio de ruedas", "sede": "Rueda Store", "respuesta_intro": "Claro. Estos son los próximos huecos:", "chip": "Pedir cita", "horas": ["9:30", "12:00", "16:30"], "dias": [1, 2, 3, 4, 5]}, "ia": true, "piloto": true, "arranque": {"hora": "22:41", "hora_resp": "22:41", "tipo": "precio", "pregunta": "Buenas noches, ¿qué precio tienen dos ruedas para un Golf?", "respuesta": "¡Hola! Buenas noches. Te lo miro. ¿Me dices la medida, que está en el lateral de la rueda, y si prefieres alguna marca? Trabajamos Hankook, Michelin, Bridgestone y más."}}</script>
+<script src="demo.js?v=1"></script>
+</body>
+</html>

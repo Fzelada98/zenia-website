@@ -134,11 +134,11 @@
     n.esc++; fila('Precio', que, 'Falta tu precio', 'esc');
     var tr = rows.firstChild, c = document.createElement('div'); c.className = 'precio-dia';
     c.innerHTML = '<small>Esto te llega a ti. El cliente no lo ve.</small><b></b><form><label>' + (u ? 'Tu precio de hoy, por rueda' : 'Tu precio de hoy') +
-      '<span><input type="text" inputmode="decimal" autocomplete="off" maxlength="7" placeholder="Ej. 89">€</span></label><button type="submit">Enviar al cliente</button></form>';
+      '<span><input type="text" inputmode="decimal" autocomplete="off" maxlength="10" placeholder="Ej. 89">€</span></label><button type="submit">Enviar al cliente</button></form>';
     c.querySelector('b').textContent = que; body.appendChild(c); scroll();
     c.querySelector('form').onsubmit = function (e) {
       e.preventDefault(); if (busy) return;
-      var i = c.querySelector('input'), v = parseFloat(i.value.replace(',', '.'));
+      var i = c.querySelector('input'), s = i.value.trim(); if (/^\d{1,3}(\.\d{3})+(,|$)/.test(s)) s = s.replace(/\./g, ''); var v = parseFloat(s.replace(',', '.'));   // «1.200» son mil doscientos
       if (!(v > 0)) { i.focus(); return; }
       var eur = function (x) { return x.toFixed(2).replace('.00', '').replace('.', ',') + ' €'; };
       var t = 'Ya tengo tu precio: ' + (u ? eur(v) + ' por rueda' + (u > 1 ? ', ' + eur(v * u) + ' las ' + u : '') + '. ¿Te busco hueco para montar' + (u > 1 ? 'las' : 'la') + '?' : eur(v) + '. ¿Te busco hueco para traerlo?');
